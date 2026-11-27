@@ -6062,5 +6062,430 @@
         }
       }
     }
+  ],
+  "paper-2afb43d616da1b35": [
+    {
+      "version": 1,
+      "at": "2026-11-27T09:50:04.771201+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "73d1e454a3c3f7d3c66288c81b9d94e85bf59cb63481eeb757c36d7f45b31469",
+      "content": {
+        "title": "A Super-Enhancer-Like Element and a Positive Feedback Loop Drive Ultra-High Expression of CCS for Red Pepper Ripening.",
+        "heading": "辣椒CaCCS启动子重复元件、甲基化动态与CaRIN–CaTAGL1反馈共同关联成熟期红色素基因的超高表达",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "摘要报告CaCCS启动子含由22个串联重复构成的SE-like元件，CaRIN–CaTAGL1复合体可按重复拷贝数促进CaCCS表达。研究还提出MITE相关siRNA与DNA甲基化可能参与成熟前抑制，而CaDML2介导的去甲基化与成熟期解除抑制相关。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "摘要描述CaRIN结合并稳定CaTAGL1，二者复合体可激活CaRIN启动子，形成正反馈；CaRIN的无序区还与液-液相分离及富集于CaCCS启动子处的核内凝聚体相关。摘要没有交代具体检测技术或表观标记的全基因组测量，因此不能据此推断其已绘制全基因组甲基化或染色质图谱。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是直接针对辣椒成熟与果实色素形成的研究，为成熟TF网络提供了CaRIN、CaTAGL1及CaCCS间的候选连接，并指出顺式重复元件和甲基化动态可能影响表达时序。研究启示：可把该调控链作为与其他成熟TF及色素通路基因交叉检验的候选模块；其在不同辣椒材料中的普遍性仍待验证。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在果皮和其他果实组织中按成熟阶段比较CaCCS及候选TF的RNA-seq表达，并将启动子区域与ATAC-seq可及性、CUT&Tag（H3K4me1/H3K4me3/H3K27ac/H3K27me3）及WGBS信号整合。摘要本身没有提供这些图谱数据，也没有说明该SE-like区域的组蛋白标记或ATAC-seq表现；这些关联需在辣椒22组织数据中检验。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要将MITE相关siRNA和甲基化描述为提示其可能参与抑制，不能把这一部分当作已确立的因果链；不同材料的重复拷贝结构和基因表达关系也未由摘要说明。液-液相分离与启动子富集是摘要所述机制，但其对辣椒果实性状的可操纵性和代价并未给出。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先阅读启动子22个重复及两个MITE插入的结构、CaRIN/CaTAGL1对CArG-box的识别与拷贝数响应，以及CaDML2相关去甲基化证据。随后重点核对正反馈回路和凝聚体与CaCCS表达的证据边界，以及摘要未说明的材料背景、实验扰动和果实表型。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Pepper CaCCS promoter repeats, methylation dynamics, and a CaRIN–CaTAGL1 feedback loop are jointly associated with exceptionally high ripening-stage expression",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The abstract reports a SE-like element in the CaCCS promoter consisting of 22 tandem repeats, and that the CaRIN–CaTAGL1 complex promotes CaCCS expression in a repeat-copy-number-dependent manner. It also proposes that MITE-associated siRNAs and DNA methylation may contribute to repression before ripening, whereas CaDML2-mediated demethylation is associated with release of repression during ripening."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The abstract describes CaRIN binding to and stabilizing CaTAGL1; the complex can activate the CaRIN promoter, forming a positive feedback loop. The CaRIN disordered region is also associated with liquid–liquid phase separation and nuclear condensates enriched at the CaCCS promoter. The abstract does not specify the particular assays or genome-wide measurements of epigenetic marks, so it does not establish that genome-wide methylation or chromatin maps were generated."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This study directly concerns pepper ripening and fruit pigmentation, and provides candidate connections among CaRIN, CaTAGL1, and CaCCS for the ripening TF network; it also points to possible effects of cis-repeat elements and methylation dynamics on expression timing. Research implication: this regulatory chain could be tested as a candidate module in relation to other ripening TFs and pigment-pathway genes; its generality across pepper materials remains to be tested."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: compare RNA-seq expression of CaCCS and candidate TFs across fruit tissues and ripening stages, and integrate promoter-region signals with ATAC-seq accessibility, CUT&Tag (H3K4me1/H3K4me3/H3K27ac/H3K27me3), and WGBS. The abstract itself provides none of these atlas data and does not state the histone-mark or ATAC-seq profiles of this SE-like region; these associations need to be tested in the 22-tissue pepper data."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract describes MITE-associated siRNAs and methylation as suggesting a possible role in repression; this part should not be treated as an established causal chain. The abstract also does not report how repeat copy number relates to gene expression across different materials. Although the abstract describes liquid–liquid phase separation and promoter enrichment, it does not establish the tractability or costs of manipulating these features for pepper fruit traits."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine the structure of the 22 promoter repeats and two MITE insertions, CaRIN/CaTAGL1 recognition of CArG boxes and copy-number response, and the evidence concerning CaDML2-associated demethylation. Then focus on the evidence and limits for the positive feedback loop and condensates in relation to CaCCS expression, as well as material backgrounds, experimental perturbations, and fruit phenotypes not specified in the abstract."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-11-21",
+        "journal": "The Plant cell",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/plcell/koag364",
+        "doi": "10.1093/plcell/koag364",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "辣椒",
+          "果实成熟",
+          "DNA甲基化",
+          "果实色素",
+          "转录因子网络"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/plcell/koag364",
+          "retrieved_at": "2026-11-27T09:50:04.768833+00:00",
+          "abstract": "The capsanthin-capsorubin synthase (CCS) gene drives red pigment accumulation in pepper fruit through a ripening-specific transcriptional surge. In the pericarp of mature fruit, it is the second most highly expressed gene; however, the regulatory basis for this exceptional activation remains poorly understood. Here, we identified a super-enhancer-like (SE-like) element in the pepper (Capsicum annuum) CCS gene (CaCCS) promoter, composed of 22 tandem repeats partitioned into three groups by two intervening miniature inverted-repeat transposable elements (MITEs) insertions. MITE-associated siRNAs and DNA methylation suggest a potential role for these insertions in CaCCS repression before ripening, whereas CaDML2-mediated demethylation alleviates promoter repression during ripening. CArG-box motifs present in all repeats mediate CaRIN-CaTAGL1 activation of CaCCS in a copy number-dependent manner. Mechanistically, CaRIN binds and stabilizes CaTAGL1, and the resulting heteromeric complex activates the CaRIN promoter, establishing an autoregulatory positive feedback loop that amplifies CaRIN accumulation during ripening. CaRIN further undergoes liquid-liquid phase separation through its C-terminal intrinsically disordered region, forming nuclear condensates that are enriched at the CaCCS promoter and contain CaTAGL1. This study reveals how an SE-like cis-element, MITEs-directed epigenetic dynamics, and a self-reinforcing CaRIN-CaTAGL1 transcriptional circuit and biomolecular condensates work together to drive the ripening-specific increase in CaCCS expression. Our findings reveal the regulatory mechanisms through which quantitative and temporal control of gene expression underlies metabolic innovation in Capsicum species.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
+  ],
+  "paper-628dfb0af7132d63": [
+    {
+      "version": 1,
+      "at": "2026-11-27T09:50:04.777913+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "72244c5229d5634a1927dfe26715be0fefa5a114f167ed58e55a1253c21fa22f",
+      "content": {
+        "title": "Multi-omics analysis reveals the mechanism of systemin-induced chilling tolerance in tomato fruit",
+        "heading": "番茄systemin处理与prosystemin缺失呈相反冷害表型，并伴随磷酸化、转录和代谢变化（预印本）",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "这项预印本报告，采后番茄果实经systemin处理后耐冷性提高，而prosystemin敲除材料冷害症状和冷害指数升高。研究将这一表型与CBF表达、激酶及转录因子变化，以及多类代谢物变化联系起来；预印本结论仍需同行评议和独立验证。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "摘要列出磷酸化组、转录组和代谢组分析，并报告systemin处理关联MAPK级联成员及HY5、ABI5的磷酸化变化；prosys突变体在冷胁迫下MAPK活性受阻。摘要还提到酚丙烷、莽草酸、生物碱、萜类及黄酮、辣椒素生物合成相关变化，但没有提供染色质或DNA甲基化测量。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "番茄与辣椒同属茄科，且摘要涉及采后冷害、转录因子和辣椒素生物合成相关变化，可为辣椒采后胁迫候选网络提供线索。研究启示：可在辣椒中检查对应systemin信号、CBF/MAPK相关表达及代谢响应；摘要没有证明这些响应在辣椒中保守，也未提供辣椒基因的功能证据。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：现有22组织RNA-seq可用于筛选可能参与果实冷胁迫响应的表达候选，但本研究是采后冷处理，不能直接由常规组织图谱推断冷响应。ATAC-seq、CUT&Tag（H3K4me1/H3K4me3/H3K27ac/H3K27me3）和WGBS可作为后续处理实验中检验候选调控状态的方案；摘要未提供这些表观组学数据。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "这是一篇预印本，结论尚未确认；研究对象是番茄采后果实，不是辣椒，也不能将番茄结果直接等同于辣椒冷藏表现。摘要没有给出处理剂量、冷藏条件细节或可直接用于育种的稳定遗传改造结果。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先看systemin处理与prosys敲除对冷害表型的对照证据，再看MAPK、HY5/ABI5磷酸化和CBF表达变化如何与代谢组结果整合。阅读时注意区分处理效应、敲除表型与摘要提出的通路解释，并留意该预印本未报告的辣椒验证和表观组学证据。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Systemin treatment and prosystemin loss show opposing chilling-injury phenotypes in tomato, alongside phosphorylation, transcript, and metabolic changes (preprint)",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "This preprint reports that systemin treatment improves chilling tolerance in postharvest tomato fruit, whereas prosystemin-knockout material shows increased chilling symptoms and chilling-injury index. The study links these phenotypes to changes in CBF expression, kinases and transcription factors, and several metabolite classes; the preprint conclusions still require peer review and independent validation."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The abstract lists phosphoproteomic, transcriptomic, and metabolomic analyses, and reports that systemin treatment is associated with phosphorylation changes in MAPK-cascade members and HY5 and ABI5; MAPK activity is impaired in prosys mutants under chilling stress. It also mentions changes in phenylpropanoids, shikimates, alkaloids, terpenoids, and flavonoid- and capsaicin-biosynthesis-related processes, but reports no chromatin or DNA-methylation measurements."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "Tomato and pepper are both solanaceous crops, and the abstract concerns postharvest chilling injury, transcription factors, and changes related to capsaicin biosynthesis, providing leads for candidate networks in postharvest pepper stress. Research implication: corresponding systemin signaling, CBF/MAPK-related expression, and metabolic responses could be examined in pepper; the abstract does not establish that these responses are conserved in pepper or provide functional evidence for pepper genes."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: the existing 22-tissue RNA-seq data could help screen expression candidates potentially involved in fruit chilling responses, but this study used postharvest cold treatment, so chilling responses cannot be inferred directly from a standard tissue atlas. ATAC-seq, CUT&Tag (H3K4me1/H3K4me3/H3K27ac/H3K27me3), and WGBS could be used in subsequent treatment experiments to test candidate regulatory states; the abstract provides no such epigenomic data."
+              },
+              {
+                "label": "Limitations",
+                "text": "This is a preprint, and its conclusions are not yet confirmed; the study concerns postharvest tomato fruit, not pepper, and the tomato results cannot be equated directly with pepper storage performance. The abstract does not provide treatment-dose or detailed storage-condition information, or a stable genetic-engineering result directly usable in breeding."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine the evidence comparing chilling phenotypes after systemin treatment and prosys knockout, then how MAPK, HY5/ABI5 phosphorylation, and CBF expression are integrated with the metabolomic results. Distinguish treatment effects and knockout phenotypes from the pathway interpretation proposed in the abstract, and note the absence of pepper validation and epigenomic evidence in the report."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-23",
+        "journal": "Europe PMC",
+        "kind": "预印本",
+        "url": "https://doi.org/10.21203/rs.3.rs-11317447/v1",
+        "doi": "10.21203/rs.3.rs-11317447/v1",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "采后",
+          "低温胁迫",
+          "多组学",
+          "预印本"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.21203/rs.3.rs-11317447/v1",
+          "retrieved_at": "2026-11-27T09:50:04.768901+00:00",
+          "abstract": "Abstract    Tomato fruit are susceptible to chilling injury (CI) throughout cold storage, leading to tremendous economic losses. Here, the function of the peptide hormone systemin in chilling response was observed in postharvest tomato fruit. Systemin treatment improved fruit chilling tolerance and the expression of transcription factors (TFs),  CBFs  . In contrast, knockout of the systemin precursor  prosystemin  (  prosys  ) increased CI symptoms and CI index. Phosphoproteomics analysis revealed that systemin induced the phosphorylation of several kinases, such as MAPK cascade members, as well as the TFs HY5 and ABI5. However, the activity of MAPKs was arrested in  prosys  mutants under chilling stress. Through the transcriptomics assay, several kinases and TFs were identified, including four TFs downregulated in the  prosys  mutants. Combined with the metabolomic analysis, prosystemin modulated the accumulation of numerous shikimates and phenylpropanoids, alkaloids, and terpenoids, along with the expression of genes in their biosynthesis pathways. Besides, the activities and expression of enzymes in flavonoid and capsaicin biosynthesis were affected in  prosys  mutants. Consequently, our findings indicated that systemin improved fruit chilling tolerance through signaling transduction, transcriptional and metabolic networks, highlighting its potential in quality preservation of tomato fruit during cold storage.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
+  ],
+  "paper-01bd6ee9fb415ecd": [
+    {
+      "version": 1,
+      "at": "2026-11-27T09:50:04.784006+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "6dbbe1495c3eae38708260b340899c3e77b9dcc292a01427a3daded6b5465f0f",
+      "content": {
+        "title": "Integrated genome-wide association and quantitative trait locus mapping elucidate the genetic basis of fruit yield and quality traits in pepper under water stress.",
+        "heading": "补录｜辣椒水分胁迫下产量与可溶性固形物的关联位点为抗旱育种提供候选标记",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "研究在辣椒多样性群体和种间回交自交系群体中开展水分胁迫表型分析，并报告GWAS得到104个SNP-性状关联、QTL定位得到38个显著QTL。第5和第6染色体区域出现GWAS与QTL重叠；摘要还报告第5染色体单倍型与较高果数和可溶性固形物相关，第6染色体一个G等位基因在果数耐受材料中富集。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究将关联分析与QTL定位结合，在生殖期施加逐步降低灌溉量的水分胁迫，并评估产量组分、可溶性固形物及胁迫指数。候选基因可能涉及生殖发育和胁迫响应，摘要将顺式调控变异作为可能解释，而非已验证机制。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是辣椒自身的育种相关研究，可为果实产量和品质性状提供定位区域及候选标记线索。研究启示：可将这些区域与22组织图谱中的表达和调控信号交叉查询；但摘要没有证明候选基因的功能，也没有显示这些位点与表观修饰存在联系。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：优先在花、幼果及成熟果实组织中检视候选区间基因的RNA-seq表达，再与ATAC-seq、CUT&Tag（H3K4me1/H3K4me3/H3K27ac/H3K27me3）及WGBS数据交叉定位顺式调控候选。摘要没有提供任何此类表观组学结果；图谱重叠只能用于提出候选，不能替代遗传验证或多环境效应评估。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "GWAS/QTL关联和单倍型关系不等同于因果基因或因果变异；摘要提出的顺式调控解释仍待验证。试验群体、地点和水分处理范围也限制了将结果直接外推到不同辣椒品种及生产环境。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先核对第5、6染色体重叠区间的定位、单倍型与果数/可溶性固形物关联，以及研究所用水分处理和性状评价框架。进一步评估候选位点前，应确认其在独立材料和环境中的效应，并对候选基因或变异开展功能验证。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | Association loci for pepper yield and soluble solids under water stress offer candidate markers for drought-oriented breeding",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The study phenotyped a pepper diversity panel and an interspecific backcross inbred-line population under water stress, reporting 104 SNP–trait associations from GWAS and 38 significant QTLs. GWAS and QTL regions overlap on chromosomes 5 and 6; the abstract also reports that a chromosome 5 haplotype is associated with higher fruit number and soluble solids, and that a G allele at one chromosome 6 locus is enriched in lines tolerant for fruit number."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study combines association analysis with QTL mapping, applies progressively reduced irrigation during the reproductive period, and assesses yield components, soluble solids, and stress indices. Candidate genes may be involved in reproductive development and stress responses; the abstract presents cis-regulatory variation as a possible explanation, not as a validated mechanism."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This study in pepper itself provides mapped regions and candidate-marker leads relevant to fruit yield and quality. Research implication: these regions can be cross-checked against expression and regulatory signals in the 22-tissue atlas; however, the abstract does not establish candidate-gene function or show that these loci are associated with epigenetic marks."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: first inspect RNA-seq expression of genes in candidate intervals in flowers, young fruits, and ripening fruits, then cross-reference them with ATAC-seq, CUT&Tag (H3K4me1/H3K4me3/H3K27ac/H3K27me3), and WGBS to identify cis-regulatory candidates. The abstract provides none of these epigenomic results; atlas overlap can nominate candidates but cannot replace genetic validation or assessment of effects across environments."
+              },
+              {
+                "label": "Limitations",
+                "text": "GWAS/QTL associations and haplotype relationships do not establish a causal gene or variant; the proposed cis-regulatory explanation remains to be tested. The study populations, locations, and range of water treatments also limit direct extrapolation to different pepper cultivars and production environments."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the mapping of the chromosome 5 and 6 overlapping intervals, their haplotype associations with fruit number and soluble solids, and the water-treatment and trait-assessment framework. Before evaluating candidate loci, confirm their effects in independent materials and environments and functionally validate candidate genes or variants."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-01",
+        "journal": "Journal of experimental botany",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/jxb/erag385",
+        "doi": "10.1093/jxb/erag385",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "辣椒",
+          "水分胁迫",
+          "产量",
+          "品质",
+          "GWAS",
+          "补录"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/jxb/erag385",
+          "retrieved_at": "2026-11-27T09:50:04.768925+00:00",
+          "abstract": "Water deficit is a major constraint on pepper (Capsicum annuum) yield, yet the genetic architecture of reproductive-stage drought tolerance remains poorly resolved. We phenotyped a Balkan C. annuum diversity panel (n=133) and an interspecific backcross inbred line population (n=76) under well-watered (WW) and water-stress (WS) conditions. WS was applied from anthesis of the second truss as a stepwise reduction in irrigation volume relative to WW (30% for 7 d, then 60% thereafter), maintained for 90 d across the reproductive period. We assessed yield components, soluble solids, and stress-tolerance and stress-susceptibility indices. Genome-wide association study (GWAS) identified 104 single nucleotide polymorphism (SNP)-trait associations (P<1×10-5), and quantitative trait locus (QTL) mapping detected 38 significant QTLs (1000 permutations, α=0.01), with the QTL intervals defined at LOD ≥8. Integrating GWAS and QTL mapping under WS revealed overlapping loci on chromosomes 5 and 6, harboring two consensus intergenic SNPs associated with yield components and soluble solids. Haplotype analysis linked chromosome 5 alleles to higher fruit number and soluble solids. At chromosome 6, the G allele at SNP 6_28348737 was enriched in tolerant lines for fruit number. These regions harbor candidate genes for reproductive development and stress response, possibly through cis-regulatory variation. Together, these results advance understanding of the genetic basis of pepper yield under drought and identify candidate breeding markers.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
+  ],
+  "paper-4fccad8185c6dbaf": [
+    {
+      "version": 1,
+      "at": "2026-11-27T09:50:04.789926+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "c31a3472f6e426313671c0727208a80ffe40a88ced2d61ce0e54c0032833e010",
+      "content": {
+        "title": "Metabolic memory in fruit ripening: bidirectional crosstalk between metabolism and epigenetic regulation.",
+        "heading": "补录｜果实成熟中的代谢—表观双向互作被提出为“代谢记忆”框架，番茄多胺研究提供相符线索",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "这篇综述提出，SAM、乙酰辅酶A和NAD+等代谢物不只是成熟过程的产物，也可能影响DNA甲基转移酶、组蛋白乙酰转移酶及去乙酰化相关过程；表观状态又可能反过来稳定代谢和成熟基因表达。作者将这种持续、自我强化的调控状态定义为可能的“代谢记忆”，并明确将其作为待检验框架，而非已确立的普遍机制。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "综述把乙烯、多胺与SAM代谢枢纽及表观调控联系起来，并汇总番茄、草莓、苹果、香蕉、桃和葡萄等果实研究。摘要称番茄中过量积累亚精胺和精胺的转基因研究与该模型相符，伴随晚期代谢活动恢复及氮/碳信号、能量和葡萄糖代谢相关细胞程序重新激活；但摘要未给出具体表观位点或完整实验细节。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "该框架可帮助组织辣椒果实成熟TF网络与代谢变化之间的候选反馈关系，但综述摘要没有报告辣椒的直接实验。研究启示：将成熟TF表达、代谢物变化和WGBS/CUT&Tag信号按时间或组织联合分析，检验代谢状态与表观状态是否共变；这类关联本身不能证明记忆或因果反馈。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在成熟相关组织中对照RNA-seq、ATAC-seq、CUT&Tag（H3K4me1/H3K4me3/H3K27ac/H3K27me3）和WGBS，关注成熟TF及代谢通路基因附近的调控状态，并结合代谢测量提出候选联系。现有22组织图谱若为单一时间点或缺少代谢数据，无法单独检验作者定义的“信号消退后表观状态仍持续”的记忆标准。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "这是一篇综合性综述，提出的双向反馈框架仍属待验证解释；不同果种和不同代谢物的证据强度并不相同。摘要也强调需要实时代谢流与表观组学联合、单细胞分辨率及跨代研究，不能把关联性结果表述为辣椒中的成熟因果机制。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先看作者对“代谢记忆”的操作性定义，以及其如何区分直接机制证据、功能证据和相关性证据。随后重点阅读SAM、乙酰辅酶A、NAD+与乙烯/多胺关系的证据边界，并留意摘要所述番茄多胺研究不能单独证明该模型适用于辣椒。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | A metabolic–epigenetic feedback framework is proposed as “metabolic memory” in fruit ripening, with a consistent lead from tomato polyamine research",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "This review proposes that metabolites such as SAM, acetyl-CoA, and NAD+ may affect DNA methyltransferases, histone acetyltransferases, and deacetylation-related processes, rather than being only outputs of ripening; epigenetic states may in turn stabilize metabolic and ripening-gene expression. The authors define this persistent, self-reinforcing regulatory state as possible “metabolic memory,” and explicitly present it as a framework to be tested rather than an established general mechanism."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The review connects ethylene and polyamines with the SAM metabolic hub and epigenetic regulation, and synthesizes studies of tomato, strawberry, apple, banana, peach, and grape. The abstract says that transgenic tomato studies accumulating spermidine and spermine are consistent with the model, alongside recovery of late-stage metabolic activity and reactivation of cellular programs related to nitrogen/carbon signaling, energy, and glucose metabolism; however, the abstract does not provide specific epigenetic loci or complete experimental details."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This framework can help organize candidate feedback relationships between the pepper fruit-ripening TF network and metabolic changes, but the review abstract reports no direct experiments in pepper. Research implication: jointly analyze ripening-TF expression, metabolite changes, and WGBS/CUT&Tag signals across time or tissues to test whether metabolic and epigenetic states covary; such associations alone cannot establish memory or causal feedback."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: in ripening-related tissues, compare RNA-seq, ATAC-seq, CUT&Tag (H3K4me1/H3K4me3/H3K27ac/H3K27me3), and WGBS, focusing on regulatory states near ripening TFs and metabolic-pathway genes, and combine these data with metabolite measurements to propose candidate links. If the existing 22-tissue atlas represents a single time point or lacks metabolite data, it cannot by itself test the authors’ criterion of an epigenetic state persisting after the initiating signal has subsided."
+              },
+              {
+                "label": "Limitations",
+                "text": "This is a synthesis review, and the proposed bidirectional-feedback framework remains an explanation to be tested; evidence strength differs among fruit species and metabolites. The abstract also emphasizes the need to combine real-time metabolic flux with epigenomics, achieve single-cell resolution, and study inheritance across generations; associations should not be described as a causal ripening mechanism in pepper."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine the authors’ operational definition of “metabolic memory” and how they distinguish direct mechanistic evidence, functional evidence, and correlative evidence. Then focus on the evidential limits for the relationships among SAM, acetyl-CoA, NAD+, ethylene, and polyamines, and note that the tomato polyamine studies described in the abstract do not alone establish that the model applies to pepper."
+              }
+            ]
+          }
+        },
+        "priority": "背景参考",
+        "date": "2026-11-03",
+        "journal": "Frontiers in plant science",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3389/fpls.2026.2003849",
+        "doi": "10.3389/fpls.2026.2003849",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "果实成熟",
+          "代谢—表观互作",
+          "DNA甲基化",
+          "组蛋白乙酰化",
+          "补录"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3389/fpls.2026.2003849",
+          "retrieved_at": "2026-11-27T09:50:04.768941+00:00",
+          "abstract": "Fruit ripening is a complex developmental process traditionally viewed as being regulated by hormones, transcription factors, and epigenetic modifications in a largely unidirectional manner-with epigenetics acting upstream and metabolism downstream. However, emerging evidence challenges this linear paradigm, revealing that key metabolic intermediates function not merely as outputs of ripening but as critical inputs that shape the epigenetic landscape. This review synthesizes recent advances demonstrating that S-adenosylmethionine (SAM), acetyl-CoA, and NAD+ serve as core metabolic \"fuels,\" with ethylene and polyamines acting as downstream branches and feedback amplifiers within the SAM hub that directly modulate the activity of DNA methyltransferases, histone acetyltransferases, and sirtuin deacetylases, while epigenetic marks may reinforce metabolic states through positive feedback loops. Recent studies have further revealed that metabolic intermediates function as nexus points bridging phytohormone signaling and epigenetic regulation, with SAM, acetyl-CoA, and NAD+ serving dual functions in both hormone biosynthesis and epigenetic modifications. We propose that this metabolic-epigenetic bidirectional crosstalk may constitute a \"metabolic memory\"-like mechanism that contributes to the irreversibility of fruit ripening, rather than providing a fully established explanation. In this review, we operationally define fruit-ripening metabolic memory as a self-reinforcing regulatory state in which metabolic intermediates alter epigenetic marks, and these marks persist beyond the initial metabolic signal and feed back to stabilize metabolic and ripening gene expression programs. Recent transgenic tomato studies engineered to overaccumulate spermidine and spermine provide evidence consistent with this model: metabolic activity was revived even at late developmental stages, with reactivation of cellular programs underlying nitrogen: carbon signaling, energy and glucose metabolism. However, we distinguish direct mechanistic evidence, functional evidence, and correlative evidence throughout the review, and we present the integrated model as a testable framework. By integrating findings from tomato, strawberry, apple, banana, peach, and grape, we present a unified framework in which metabolism and epigenetics operate as an interconnected regulatory network rather than as separate hierarchical layers. We also identify critical knowledge gaps and outline future directions, including the need for real-time metabolic flux analysis coupled with epigenomic profiling, single-cell resolution studies, and exploration of transgenerational inheritance of ripening-related metabolic memory.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
   ]
 }

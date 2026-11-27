@@ -380,5 +380,34 @@
       }
     ],
     "provenance": "Europe PMC; abstract-based commentary; 28-day publication/indexing lookback; full text unverified."
+  },
+  {
+    "date": "2026-11-27",
+    "entry_type": "weekly",
+    "summary": "本期重点包括辣椒果实成熟期CaCCS高表达的顺式元件—甲基化—转录因子反馈机制，以及番茄采后冷害的systemin多组学研究；另补录辣椒水分胁迫产量/品质遗传定位与果实成熟代谢—表观调控综述。对22组织图谱的建议以组织与成熟阶段分层、跨组学候选优先级排序为主；现有记录并未提供可直接替代辣椒图谱数据的证据。",
+    "summary_en": "This issue highlights a cis-element–methylation–transcription-factor feedback mechanism underlying high CaCCS expression during pepper fruit ripening, and a multi-omics study of systemin and chilling injury in postharvest tomato. Backfill items cover genetic mapping of pepper yield and quality under water stress and a review of metabolic–epigenetic regulation during fruit ripening. Implications for the 22-tissue atlas center on tissue- and stage-resolved analysis and cross-omics prioritization; none of these records provides evidence that can directly substitute for data from the pepper atlas.",
+    "entries": [
+      {
+        "paper_id": "paper-2afb43d616da1b35",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-628dfb0af7132d63",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-01bd6ee9fb415ecd",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-4fccad8185c6dbaf",
+        "revision": 1,
+        "priority": "背景参考"
+      }
+    ],
+    "provenance": "Europe PMC; abstract-based commentary; 28-day publication/indexing lookback; full text unverified."
   }
 ]
