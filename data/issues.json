@@ -409,5 +409,34 @@
       }
     ],
     "provenance": "Europe PMC; abstract-based commentary; 28-day publication/indexing lookback; full text unverified."
+  },
+  {
+    "date": "2026-12-04",
+    "entry_type": "weekly",
+    "summary": "本期优先关注番茄果实蓝光—HY5—褪黑素调控及其组蛋白去乙酰化关联、辣椒根际内生微生物与代谢物对根结线虫胁迫的多组学关联，以及番茄ToBRFV耐受位点和育种标记。另收录一项近期藻类表观基因组整合平台，供22组织图谱借鉴数据整合与染色质状态建模思路。除藻类平台外，其余入选论文均为补录；摘要证据不足之处不作机制或跨物种因果推断。",
+    "summary_en": "This issue highlights blue light–HY5–melatonin regulation and its association with histone deacetylation in tomato fruit, multi-omics associations between pepper root endosphere microbes and metabolites under root-knot nematode stress, and a tomato ToBRFV tolerance locus with breeding markers. A recently indexed algal epigenome-integration platform is also included for ideas on data integration and chromatin-state modeling in the 22-tissue atlas. All selected papers except the algal platform are backfill items. Where the abstracts do not provide sufficient evidence, no mechanistic or cross-species causal claim is made.",
+    "entries": [
+      {
+        "paper_id": "paper-fed8e77e2371c196",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-d7ef8d0688502eb5",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-92217979d6c497f1",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-a0e869f775d25a11",
+        "revision": 1,
+        "priority": "快速浏览"
+      }
+    ],
+    "provenance": "Europe PMC; abstract-based commentary; 28-day publication/indexing lookback; full text unverified."
   }
 ]

@@ -6487,5 +6487,430 @@
         }
       }
     }
+  ],
+  "paper-fed8e77e2371c196": [
+    {
+      "version": 1,
+      "at": "2026-12-04T13:36:42.004795+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "b1c50088d459dc9229843faa06ea7d7c14e6c49015280f0b6df947f741410f89",
+      "content": {
+        "title": "Dual Pathways Mediate Blue Light Signaling-Regulated Melatonin Accumulation in Tomato Fruits.",
+        "heading": "补录｜番茄蓝光信号通过HY5协调褪黑素合成与分解，并关联组蛋白去乙酰化",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "摘要报告蓝光一方面促进褪黑素合成基因SlASMT7表达，另一方面抑制分解基因SlM2H；两条调节路径均由SlHY5介导。褪黑素积累还随果实阶段变化：合成在转色期占主导，之后SlM2H介导的分解推动含量下降。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "摘要称SlHY5直接结合SlASMT7启动子并激活其表达；对于SlM2H，SlHY5通过招募组蛋白去乙酰化酶SlHDA4和SlHDA8抑制其表达。摘要支持转录调控与染色质调控共同参与，但没有提供可供本摘要层面判断的具体组学技术或全基因组表观图谱。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这项番茄研究提示，果实品质性状可以同时涉及合成、分解和表观调控，而不只是合成通路表达。研究启示：可在辣椒果实成熟时间序列中检验蓝光响应因子、褪黑素代谢相关基因及组蛋白乙酰化标记是否共同变化；辣椒中对应关系及因果性仍待验证。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "可将果实发育阶段和光照条件作为分层变量，比较RNA-seq中的候选基因表达与ATAC-seq可及性，以及CUT&Tag的H3K27ac、H3K4me3和相关抑制性标记；WGBS可补充检查候选调控区的甲基化状态。摘要没有说明这些技术是否用于原研究，因此这是面向辣椒图谱的研究启示，而非原论文结果。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要报告了番茄中的调控方向，并称多个肉质果实物种存在一致方向趋势，但没有据此证明辣椒中的直系同源基因、调控关系或表型效应。也不应将SlHY5招募去乙酰化酶直接等同于辣椒相同位点的某一特定组蛋白标记变化。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先核对蓝光对SlASMT7与SlM2H的相反调控、SlHY5直接结合与招募去乙酰化酶这两条证据链，以及转色期前后褪黑素变化的时间关系。再关注作者如何支持跨肉质果实的方向一致性；本摘要不提供图号或具体检测细节。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | In tomato, blue light–HY5 signaling coordinates melatonin synthesis and breakdown and is associated with histone deacetylation",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The abstract reports that blue light both promotes expression of the melatonin biosynthesis gene SlASMT7 and represses the catabolic gene SlM2H; both regulatory routes are mediated by SlHY5. Melatonin accumulation also varies with fruit stage: synthesis predominates at the breaker stage, after which SlM2H-mediated catabolism drives a decline."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The abstract states that SlHY5 directly binds the SlASMT7 promoter and activates its expression; for SlM2H, SlHY5 represses expression by recruiting the histone deacetylases SlHDA4 and SlHDA8. The abstract supports joint involvement of transcriptional and chromatin regulation, but does not provide specific genome-wide epigenomic methods or maps that can be assessed here."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This tomato study suggests that fruit-quality traits can involve synthesis, breakdown, and epigenetic regulation together, rather than biosynthetic-pathway expression alone. Research implication: test whether light-responsive factors, melatonin-metabolism genes, and histone-acetylation marks change together across pepper fruit-ripening time courses; the corresponding relationships and causality in pepper remain to be tested."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Fruit developmental stage and light condition could be treated as stratification variables when comparing candidate-gene expression in RNA-seq with accessibility in ATAC-seq, and with CUT&Tag marks such as H3K27ac, H3K4me3, and relevant repressive marks; WGBS could add methylation information for candidate regulatory regions. The abstract does not state that these methods were used in the original study, so this is a research implication for the pepper atlas, not a result of the paper."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract reports regulatory directions in tomato and says that multiple fleshy-fruit species show consistent directional trends, but this does not establish pepper orthologues, regulatory relationships, or phenotypic effects. SlHY5 recruitment of deacetylases should also not be equated directly with a specific histone-mark change at the corresponding pepper loci."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the evidence for the opposing effects of blue light on SlASMT7 and SlM2H, the two evidence chains involving SlHY5 binding and deacetylase recruitment, and the timing of melatonin changes around the breaker stage. Then examine how the authors support directional consistency across fleshy-fruit species; the abstract does not provide figure numbers or specific assay details."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-11-21",
+        "journal": "The Plant cell",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/plcell/koag367",
+        "doi": "10.1093/plcell/koag367",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "果实成熟",
+          "蓝光",
+          "HY5",
+          "组蛋白去乙酰化",
+          "褪黑素"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/plcell/koag367",
+          "retrieved_at": "2026-12-04T13:36:42.002138+00:00",
+          "abstract": "Melatonin is an antioxidant and growth regulator in plants that directly or indirectly influences the yield and quality of vegetable crops. Melatonin accumulation is highly sensitive to light signals. Nevertheless, the biosynthetic route responsible for light response, along with its underlying regulatory architecture, remains elusive. Here, we demonstrate that blue light stimulates the expression of SlASMT7, which encodes an enzyme in the \"serotonin-5-methoxytryptamine\" melatonin biosynthetic pathway, while also repressing melatonin catabolism via SlM2H. Both effects are mediated by the transcription factor SlHY5. SlHY5 activates SlASMT7 by directly binding to its promoter, whereas it represses SlM2H expression by recruiting histone deacetylases SlHDA4 and SlHDA8. Melatonin accumulation is temporally phased-biosynthesis predominates at the breaker stage, whereas SlM2H-mediated catabolism drives its decline and is accompanied by a stage-dependent metabolic transition. The HY5-ASMT7-M2H module shows consistent directional trends across multiple fleshy fruit species, suggesting possible evolutionary conservation. Together, these findings define a blue light-regulated pathway that links transcriptional and epigenetic control to melatonin homeostasis and metabolic reprogramming, providing a molecular framework for improving fruit quality through breeding and light management.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
+  ],
+  "paper-d7ef8d0688502eb5": [
+    {
+      "version": 1,
+      "at": "2026-12-04T13:36:42.011916+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "ce534231f549e67dd25db460cede93b6219bdb6c8ab5860e3ef1aec70ca491c3",
+      "content": {
+        "title": "Differential responses and correlative analysis of root endosphere microbiome and metabolome in three <i>Solanaceou</i>s vegetables under identical root-knot nematode stress.",
+        "heading": "补录｜根结线虫胁迫下辣椒根系呈现黄酮—生防菌—PKS相关的宿主特异性多组学特征",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "研究比较了根结线虫严重侵染下的番茄、辣椒和茄子根系，报告三者根内生微生物群落结构和代谢物谱具有宿主差异。辣椒样本的整合分析关联出“黄酮—生防细菌—聚酮合酶（PKS）”防御路径；这属于多组学关联，不等于已证明该路径具有抗性因果作用。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "摘要列出的技术包括16S rRNA与ITS扩增子测序、宏基因组测序和非靶向LC-MS/MS代谢组，并对微生物、代谢物及功能特征进行整合。摘要还称三种蔬菜中与线虫抗性相关的核心功能基因丰度较保守，但没有报告表观组检测或针对候选微生物、代谢物和基因的功能扰动验证。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "研究直接包含辣椒，可为根系胁迫研究提供宿主特异性参照，并提示根内生微生物和代谢组能补充单看宿主转录组的视角。研究启示：若要把候选防御网络纳入育种或机制研究，应先区分感染程度、宿主基因型与微生物变化的关联，不能把共现网络直接解释为保护作用。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "根组织可与22组织图谱中的RNA-seq、ATAC-seq、CUT&Tag和WGBS进行候选基因层面的后续对照，但本研究摘要未报告这些表观组数据。微生物与代谢组更适合作为图谱之外的补充层，或用于设计独立根系感染实验；不应把其结果误标为辣椒表观调控证据。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "样本为严重感染根系，摘要没有说明在感染前或不同感染阶段是否观察到相同模式，也没有证明辣椒富集的黄酮或相关菌能够降低线虫危害。跨物种共享的功能基因丰度也不意味着表达、功能或宿主防御效果相同。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先检查三种蔬菜的取样与感染背景、辣椒差异代谢物的分析，以及“黄酮—生防细菌—PKS”路径是如何由整合分析得出的。随后关注作者如何区分宿主特异性与共性；摘要未提供图号或可据以确认因果的实验细节。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | Under root-knot nematode stress, pepper roots show a host-specific multi-omics signature associated with flavonoids, biocontrol bacteria, and PKS",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The study compared tomato, pepper, and eggplant roots under severe root-knot nematode infection and reported host-specific differences in root endosphere microbial communities and metabolite profiles. Integrated analysis associated the pepper samples with a “flavonoid–biocontrol bacteria–polyketide synthase (PKS)” defense pathway; this is a multi-omics association, not proof that the pathway causally confers resistance."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The abstract lists 16S rRNA and ITS amplicon sequencing, metagenomic sequencing, and untargeted LC-MS/MS metabolomics, with integration of microbial, metabolite, and functional features. It also states that the abundance of core functional genes associated with nematode resistance was relatively conserved across the three vegetables, but reports neither epigenomic assays nor functional perturbation of candidate microbes, metabolites, or genes."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "The study directly includes pepper and provides a host-specific reference for root-stress research, while suggesting that root endosphere microbes and metabolomics can complement host transcriptomics alone. Research implication: before using the candidate defense network in breeding or mechanistic studies, distinguish associations with infection severity, host genotype, and microbial changes; co-occurrence networks should not be interpreted directly as evidence of protection."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Root tissue can later be compared at candidate-gene level with RNA-seq, ATAC-seq, CUT&Tag, and WGBS in the 22-tissue atlas, but the abstract does not report those epigenomic data. Microbiome and metabolome measurements are better treated as complementary layers beyond the atlas or as part of a separate root-infection experiment; their findings should not be mislabeled as evidence of pepper epigenetic regulation."
+              },
+              {
+                "label": "Limitations",
+                "text": "The samples were severely infected roots. The abstract does not say whether the same patterns occur before infection or at different infection stages, and it does not show that pepper-enriched flavonoids or associated bacteria reduce nematode damage. Shared abundance of functional genes across species also does not imply the same expression, function, or host-defense effect."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the sampling and infection context across the three vegetables, the analysis of differential metabolites in pepper, and how integration yielded the “flavonoid–biocontrol bacteria–PKS” pathway. Then examine how the authors distinguish host-specific from shared features; the abstract gives no figure numbers or experimental details that establish causality."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-17",
+        "journal": "Frontiers in microbiology",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3389/fmicb.2026.1956208",
+        "doi": "10.3389/fmicb.2026.1956208",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "辣椒",
+          "根结线虫",
+          "根内生微生物",
+          "代谢组",
+          "多组学"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3389/fmicb.2026.1956208",
+          "retrieved_at": "2026-12-04T13:36:42.002199+00:00",
+          "abstract": "IntroductionRoot-knot nematodes (RKNs) have caused serious damage to global Solanaceous vegetable production, but the host-specific responses of root endosphere microbes and metabolites to nematode infection in different Solanaceous vegetables remain unclear.MethodsThis study conducted 16S rRNA and ITS amplicon sequencing, metagenomic sequencing, and LC-MS/MS untargeted metabolomics analysis on root samples of severely infected tomato (Solanum lycopersicum, SL), pepper (Capsicum annuum, CA), and eggplant (S. melongena, SM).ResultsThe results indicated significant host-specific differences in the endophytic microbial community structures among the roots of the three vegetables, with distinct modular characteristics in co-occurrence networks. Metagenomic analysis showed that core functional genes associated with nematode resistance were highly conserved in abundance across the three vegetables. Enrichment analysis of the 855 differential metabolites identified by untargeted metabolomics screening showed that SL was mainly enriched in terpenes and lipids, CA was enriched in flavonoids and phenolic acids, and SM was enriched in steroidal alkaloids. Multi-omics integrative analysis confirmed that CA primarily established a \"flavonoid-biocontrol bacteria-polyketide synthase (PKS)\" defense pathway; SL formed a \"terpene-actinomycetes-reactive oxygen species and protease/peptidase\" defense pathway; and SM formed a \"steroidal alkaloid-microbial redundancy-hydrolase\" defense pathway in response to RKN infection.DiscussionThis study provides a theoretical basis for understanding host-driven root endosphere microbial functional differentiation and nematode resistance.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
+  ],
+  "paper-92217979d6c497f1": [
+    {
+      "version": 1,
+      "at": "2026-12-04T13:36:42.018013+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "c3fa968e15ba6e72946c601b3f5a31f6aba4dd37b1cb5eaa569aecccae490a14",
+      "content": {
+        "title": "Identification of a Major-Effect Locus on Tomato Chromosome 8 Associated with Tolerance to Tomato Brown Rugose Fruit Virus (ToBRFV).",
+        "heading": "补录｜番茄ToBRFV耐受定位到8号染色体主效区间，并开发共分离标记",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "在带有野生番茄Solanum habrochaites片段的抗性亲本与感病亲本构建的F2群体中，研究将ToBRFV无症状表型与番茄8号染色体约3.40 Mb区间关联起来。检测显示无症状植株仍有系统感染，因此作者将该表型界定为耐受而非抗性，并报告两个可重复共分离的CAPS标记。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究用甲基化含量敏感的双酶切RAD测序进行基因分型，并以全基因组关联分析定位区间；摘要没有将此描述为WGBS或甲基化机制研究。区间包含若干生物学上合理的候选基因，但摘要未提供候选基因的功能验证。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "该工作可作为茄科病毒耐受遗传定位与标记开发的参考，但其性状、病原和番茄染色体区间不能直接外推到辣椒。若辣椒研究涉及病毒胁迫，可借鉴区分症状耐受与病毒清除，并以独立感染和病毒载量测定验证表型。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "该研究不是辣椒表观组图谱，且其甲基化敏感基因分型不等于WGBS甲基化图谱。对22组织图谱的有限启示是：候选耐受位点若在辣椒中有独立遗传证据，可再用RNA-seq、ATAC-seq、CUT&Tag与WGBS检查相关组织中的调控状态；这属于待验证的后续应用。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "无症状植株仍系统感染，不能将该位点描述为阻止感染的抗性基因。摘要报告的是定位与标记共分离，并未证明区间内哪一个基因造成耐受，也未给出辣椒中的同源位点或抗病毒证据。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先核对耐受与抗性的判定依据、F2分离结果、8号染色体定位区间及CAPS标记在自然感染温室群体中的一致性。再关注作者如何处理候选区间与标记的育种适用范围；摘要未给出可确认因果基因的验证实验。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | A major tomato ToBRFV-tolerance interval was mapped to chromosome 8, and co-segregating markers were developed",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "In an F2 population derived from a susceptible parent and a parent carrying a wild tomato Solanum habrochaites introgression, the study associated an asymptomatic ToBRFV phenotype with an approximately 3.40 Mb interval on tomato chromosome 8. Testing showed that asymptomatic plants were still systemically infected, so the authors classified the phenotype as tolerance rather than resistance, and reported two reproducibly co-segregating CAPS markers."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study used methylation-content-sensitive double-digest RAD sequencing for genotyping and genome-wide association analysis to map the interval; the abstract does not describe this as WGBS or as a study of methylation mechanisms. The interval contains several biologically plausible candidate genes, but the abstract does not report functional validation of those candidates."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This work is a reference for genetic mapping and marker development for virus tolerance in Solanaceae, but its trait, pathogen, and tomato chromosome interval cannot be transferred directly to pepper. If pepper research involves viral stress, the distinction between symptom tolerance and virus clearance could be adopted, with the phenotype tested using independent infection assays and viral-load measurements."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "This is not a pepper epigenome atlas, and methylation-sensitive genotyping is not equivalent to a WGBS methylation map. A limited implication for the 22-tissue atlas is that, if a candidate tolerance locus is independently supported in pepper, RNA-seq, ATAC-seq, CUT&Tag, and WGBS could then be used to examine regulatory states in relevant tissues; this is a proposed application that remains to be tested."
+              },
+              {
+                "label": "Limitations",
+                "text": "Asymptomatic plants remained systemically infected, so the locus should not be described as a resistance gene that prevents infection. The abstract reports mapping and marker co-segregation, but does not establish which gene in the interval causes tolerance or provide evidence for a homologous pepper locus or antiviral effect."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the basis for distinguishing tolerance from resistance, the F2 segregation results, the chromosome 8 interval, and consistency of the CAPS markers in naturally infected greenhouse populations. Then examine how the authors define the breeding applicability of the interval and markers; the abstract reports no experiment that identifies a causal gene."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-20",
+        "journal": "Plants (Basel, Switzerland)",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3390/plants15223632",
+        "doi": "10.3390/plants15223632",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "ToBRFV",
+          "耐受",
+          "遗传定位",
+          "分子标记"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3390/plants15223632",
+          "retrieved_at": "2026-12-04T13:36:42.002219+00:00",
+          "abstract": "Tomato brown rugose fruit virus (ToBRFV) is an emerging threat to tomato (Solanum lycopersicum L.) production worldwide, and new resistance sources are needed for sustainable disease control. We investigated the inheritance and genetic architecture of tolerance to ToBRFV in an F2 population derived from a resistant line carrying an introgression from Solanum habrochaites LA1777. After mechanical inoculation, 94 of 128 F2 plants remained asymptomatic and 34 were susceptible, fitting the 3:1 ratio expected for a single dominant determinant. DAS-ELISA on apical non-inoculated leaves showed that asymptomatic plants carrying the LA1777 allele were systemically infected, indicating tolerance rather than resistance. Genotyping of 110 F2 individuals by methylation-content-sensitive double-digest restriction-site-associated DNA sequencing (MCSeEd) yielded 70,379 high-confidence variants. Genome-wide association analysis identified 78 significant variants defining an approximately 3.40 Mb interval on chromosome 8, with the strongest association at SL4.0ch08_58258671, independently confirmed with TASSEL5, GAPIT3, and PLINK2. The interval contains biologically plausible candidate genes encoding an RPP13-like disease resistance protein, a lectin receptor-like kinase, transcription factors, and a DEAD-box RNA helicase. Of four cleaved amplified polymorphic sequence (CAPS) markers developed, two showed reproducible marker-trait co-segregation and were concordant with phenotypes in naturally infected greenhouse populations. These results provide a major chromosome 8 locus and breeding-ready markers for ToBRFV tolerance in tomato.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
+  ],
+  "paper-a0e869f775d25a11": [
+    {
+      "version": 1,
+      "at": "2026-12-04T13:36:42.024222+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "bc40337ca2dc34c32b286ca10e0a7abbf0fee535892753efc7168fe0018abfbe",
+      "content": {
+        "title": "ChlamytinaTool: An Integrative Epigenomic Platform for Investigating Stress Adaptation in Chlamydomonas reinhardtii.",
+        "heading": "近期｜ChlamytinaTool以11类表观特征建模藻类染色质状态，并整合转录组与蛋白组",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "作者介绍ChlamytinaTool，汇集莱茵衣藻的ChIP-seq、WGBS、MeDIP-seq和MNase-seq等数据，并用11类表观特征构建通用染色质状态模型，再与转录组和蛋白组数据关联。平台用于热与渗透胁迫蛋白组分析，并在两个独立公开数据集中检验了状态模型的适用性。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "这是数据整合平台与分析框架，而非证明某一种表观标记普遍驱动胁迫响应的机制研究。摘要称MNase-ChIP-qPCR在6个候选基因中将H3K4me3富集与胁迫相关转录响应联系起来；DNMT1缺失数据也用于检验与5mC及抑制性染色质状态相关的基因。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "藻类与辣椒的生物学背景不同，平台结果不能直接转化为辣椒果实成熟或TF调控机制。可借鉴的是把多种表观特征先归纳为状态，再与表达和蛋白质层信息相连的分析架构；具体状态定义必须由辣椒数据重新训练和验证。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "可将各组织的WGBS、ATAC-seq与CUT&Tag（H3K4me1、H3K4me3、H3K27ac、H3K27me3）作为状态建模特征，再与RNA-seq及果实成熟TF网络整合，比较组织特异性状态与候选调控模块。该平台用到的标记和数据类型并不等同于辣椒图谱设计，且摘要没有给出可直接套用的状态数或参数。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "研究对象是莱茵衣藻，模型在藻类数据上的表现不能保证适用于辣椒的组织、发育阶段或测序平台。摘要报告的是资源整合和候选关联；H3K4me3与转录响应的联系并不能单独证明该标记造成表达变化。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先看平台如何汇集不同测序数据、以11类表观特征定义染色质状态，以及如何把状态映射到转录组和蛋白组。再关注独立数据集验证和候选基因验证所能支持的结论边界；摘要未提供图号或完整参数细节。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Recent | ChlamytinaTool models algal chromatin states from 11 epigenetic features and integrates transcriptomic and proteomic data",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The authors introduce ChlamytinaTool, which compiles ChIP-seq, WGBS, MeDIP-seq, MNase-seq, and other data for Chlamydomonas reinhardtii, uses 11 epigenetic features to build a universal chromatin-state model, and relates the states to transcriptomic and proteomic data. The platform was applied to a heat-and-osmotic-stress proteome analysis, and the state model was examined using two independent public datasets."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "This is a data-integration platform and analytical framework, not a mechanistic study showing that one epigenetic mark universally drives stress responses. The abstract says MNase-ChIP-qPCR linked H3K4me3 enrichment to stress-associated transcriptional responses at six candidate genes; DNMT1-loss data were also used to examine genes associated with 5mC and repressive chromatin states."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "Algae differ biologically from pepper, so the platform’s results cannot be transferred directly to pepper fruit ripening or TF-regulatory mechanisms. What can be borrowed is the analytical architecture of first summarizing multiple epigenetic features into states and then connecting those states to expression and protein-level information; state definitions must be retrained and validated using pepper data."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "WGBS, ATAC-seq, and CUT&Tag data (H3K4me1, H3K4me3, H3K27ac, and H3K27me3) from each tissue could be used as features for state modeling, then integrated with RNA-seq and fruit-ripening TF networks to compare tissue-specific states with candidate regulatory modules. The platform’s marks and data types are not identical to the pepper atlas design, and the abstract provides no directly reusable number of states or parameters."
+              },
+              {
+                "label": "Limitations",
+                "text": "The study organism is Chlamydomonas reinhardtii; model performance on algal data does not guarantee suitability for pepper tissues, developmental stages, or sequencing platforms. The abstract reports resource integration and candidate associations; an association between H3K4me3 and transcriptional response alone does not prove that the mark causes expression change."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine how the platform compiles different sequencing datasets, defines chromatin states from 11 epigenetic features, and maps states to transcriptomic and proteomic data. Then consider what the independent-dataset tests and candidate-gene validation can support; the abstract provides no figure numbers or full parameter details."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-12-01",
+        "journal": "Plant, cell & environment",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1111/pce.71094",
+        "doi": "10.1111/pce.71094",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "藻类",
+          "表观基因组资源",
+          "染色质状态",
+          "多组学整合",
+          "数据库"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1111/pce.71094",
+          "retrieved_at": "2026-12-04T13:36:42.002235+00:00",
+          "abstract": "Algae thrive or stall depending on how well they cope with suboptimal environments, and epigenetic regulation (DNA methylation, chromatin remodelling, histone modifications) is increasingly seen as a key coordinator of their stress responses. Yet how the epigenome connects to the transcriptome, proteome and environment remains largely unresolved. Here we introduce ChlamytinaTool, an integrative platform compiling ChIP-seq, WGBS, MeDIP-seq and MNase-seq data from the model alga Chlamydomonas reinhardtii. Using ChromHMM, we defined a universal chromatin-state model from eleven epigenetic features and mapped these states onto transcriptomic and proteomic data. Applied to a combined heat and osmotic stress proteome, it uncovered distinct temporal patterns of epigenetic enrichment accompanying proteome remodelling, and MNase-ChIP-qPCR of six candidate genes linked H3K4me3 enrichment to stress-associated transcriptional responses. Validation on two independent public datasets showed that DNMT1 loss affected genes which were enriched in 5mC and repressive chromatin states, in line with reported 5mC depletion, whereas cell-cycle transcriptional changes were associated with H3K4me3 and with active and bivalent states, recovering known dynamic loci and highlighting three new candidates (CAX2, FAP291, HPR2). By placing molecular datasets in their epigenomic context, ChlamytinaTool turns multi-omic data into testable hypotheses on how chromatin shapes the way algae respond to their environment.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    }
   ]
 }
