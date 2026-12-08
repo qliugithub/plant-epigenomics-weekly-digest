@@ -56,9 +56,11 @@ def normalize(title):
     return re.sub(r'\W+', '', title).lower()
 
 def model_json(prompt, data, key, limit):
+    # The API checks the input message itself for a JSON instruction.
+    input_message = 'Return a JSON object for the supplied data.\n\n' + json.dumps(data, ensure_ascii=False)
     result = request('https://api.openai.com/v1/responses',
                      dict(model=os.environ.get('OPENAI_MODEL', 'gpt-4.1-mini'),
-                          instructions=prompt, input=json.dumps(data, ensure_ascii=False),
+                          instructions=prompt, input=input_message,
                           text={'format': {'type': 'json_object'}}, max_output_tokens=limit), key)
     if result.get('status') != 'completed':
         raise RuntimeError('Model response did not complete.')
