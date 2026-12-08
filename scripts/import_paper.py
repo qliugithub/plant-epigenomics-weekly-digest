@@ -22,5 +22,6 @@ def resolve(value,papers):
     r=next((r for r in records if doi(r.get('doi'))==key and plain(r.get('abstractText'))),None)
     if not r:raise ValueError('No matching indexed abstract found for this DOI. Nothing was added; try again after indexing or supply the paper for manual review.')
     record=dict(key=key,doi=key,title=plain(r.get('title')),abstract=plain(r['abstractText']),date=r.get('firstPublicationDate',''),journal=r.get('journalInfo',{}).get('journal',{}).get('title') or 'Europe PMC',kind='预印本' if r.get('source')=='PPR' else '期刊记录（审稿状态请核对原文）',url='https://doi.org/'+key,score=0,lanes=['manual'],recommended=False,last_seen=timestamp(),first_seen=timestamp(),source='Europe PMC')
+    record['full_text_id']=r.get('pmcid') or (r.get('id','') if r.get('source')=='PPR' else '')
     if not record['title']:raise ValueError('Missing source title; nothing added.')
     return record,duplicate(record,papers)
