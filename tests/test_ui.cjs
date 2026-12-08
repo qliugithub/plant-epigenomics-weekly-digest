@@ -46,3 +46,16 @@ assert.equal(run(`window.JournalClub.set('${jcID}',{reason:'Preserve on quota fa
 const sourceRecords=run('JSON.stringify(window.DigestReader.backup().records)');run(`window.JournalClub.set('${jcID}',{state:'priority'})`);assert.equal(run('JSON.stringify(window.DigestReader.backup().records)'),sourceRecords);
 run("lang='zh';view='journalclub';render()");assert(text(document.getElementById('papers')).includes('下一步最小行动'));
 console.log('PASS: Journal Club routes, bilingual cards, project decisions, atomic backup import and isolated local storage.');
+
+run("view='library';lang='zh';render()");
+assert(walk(document.getElementById('navigation')).some(n=>n.textContent==='Zachary Lippman 专刊'&&n.href==='./special-issues/zachary-lippman/'));
+const geneEvidence={status:'found',scope:'open_text',rows:[{gene:'SlWUS',gene_id:'Solyc02g083950',species:'Solanum lycopersicum',
+  type:'expression',phenotype:{zh:'表达不变',en:'Expression unchanged'},
+  source:{url:'https://example.org/article',label:'Results'},figure:{url:'https://example.org/article#Fig1',label:'Fig. 1'}}]};
+const panel=run('renderGeneEvidence('+JSON.stringify(geneEvidence)+',true)');
+assert(panel.open&&text(panel).includes('Solyc02g083950')&&text(panel).includes('表达证据'));
+assert(walk(panel).some(n=>n.href==='https://example.org/article#Fig1'));
+run("lang='en';catalog.papers[0].gene_evidence="+JSON.stringify(geneEvidence)+";query='Solyc02g083950'");
+assert.equal(run('filteredPapers().length'),1);
+assert(text(run('renderPaper(catalog.papers[0],0,true)')).includes('Expression unchanged'));
+console.log('PASS: special-issue navigation, gene search, bilingual evidence and original figure links.');

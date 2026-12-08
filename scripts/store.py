@@ -14,7 +14,7 @@ def write(name,value):
     temp=path.with_suffix('.tmp');temp.write_text(json.dumps(value,ensure_ascii=False,indent=2));temp.replace(path)
 
 def snapshot(p):
-    return {k:p[k] for k in ['title','heading','sections','translations','priority','date','journal','kind','url','doi','classification','tags','evidence'] if k in p}
+    return {k:p[k] for k in ['title','heading','sections','translations','priority','date','journal','kind','url','doi','classification','tags','evidence','gene_evidence'] if k in p}
 
 def record_revision(p,reason):
     revisions=read('revisions.json',{})

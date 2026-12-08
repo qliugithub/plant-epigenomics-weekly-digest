@@ -38,3 +38,46 @@ with tempfile.TemporaryDirectory() as folder:
   return {'resultList':{'result':[{'id':'99','source':'MED','title':'Plant chromatin','doi':'10.test/99','abstractText':'A'}]},'hitCount':1}
  rr.request=mock;out=rr.collect(force=True);assert out['partial'] and any(r['key']=='10.test/42' for r in out['records'])
 print('PASS: metadata mismatch, DOI version handling, bilingual generator validation, idempotence, immutable revisions and partial retrieval preservation.')
+
+# Preserve the distinction between a mutant and a gene measured in that mutant.
+import gene_evidence as ge
+import xml.etree.ElementTree as ET
+source_xml=ET.fromstring('''<article>
+<front><article-meta><article-id pub-id-type="doi">10.1234/plant</article-id></article-meta></front>
+<body><sec><title>Results</title>
+<p>The fab mutant has wider meristems. SlWUS expression is unchanged.</p>
+<fig id="Fig1"><label>Fig. 1</label><caption><p>fab mutant with wider meristems.</p></caption></fig>
+</sec><sec><title>Methods</title><p>The accession of FAB is Solyc04g081590.</p></sec></body>
+</article>''')
+ge.read_xml=lambda _:source_xml
+record={'title':'Plant paper','abstract':'The fab mutant has wider meristems.',
+        'url':'https://doi.org/10.1234/plant','doi':'10.1234/plant','full_text_id':'PMC12345'}
+sources=ge.context(record)
+assert ge.context({**record,'doi':'10.1234/other'}).keys()=={'abstract'}
+assert ge.context({**record,'full_text_id':'../../outside'}).keys()=={'abstract'}
+result_source=next(key for key,row in sources.items() if row['label']=='Results')
+gene={'gene':'FAB','gene_id':'Solyc04g081590','species':'Solanum lycopersicum','allele':'fab',
+      'type':'direct_genetics','phenotype':{'zh':'分生组织更宽','en':'Wider meristems'},
+      'source':result_source,'support':'The fab mutant has wider meristems.','figure':'figure1'}
+expression={**gene,'gene':'SlWUS','type':'expression','support':'SlWUS expression is unchanged.',
+            'phenotype':{'zh':'表达未改变','en':'Expression unchanged'}}
+checked=ge.validate_rows({'gene_rows':[gene,expression,{**gene,'gene':'Nonexistent'}]},sources)
+assert checked['scope']=='open_text' and len(checked['rows'])==2
+a,b=checked['rows']
+assert a['gene_id']=='Solyc04g081590' and a['id_source']['label']=='Gene annotation / accession'
+assert a['figure']['url']=='https://pmc.ncbi.nlm.nih.gov/articles/PMC12345/#Fig1'
+assert b['type']=='expression' and b['gene_id']=='' and 'figure' not in b
+assert 'support' not in a
+assert ge.validate_rows({'gene_status':'not_reported','gene_rows':[]},sources)['status']=='not_reported'
+assert ge.validate_rows({'gene_status':'not_reported','gene_rows':[{'type':[]}]},sources)['status']=='unavailable'
+paper={'id':'paper-regression'}
+u.model_json=lambda *a,**k:{'papers':[{'id':paper['id'],'gene_rows':[gene]}]}
+u.add_gene_evidence([(record,{},paper)],'offline-test')
+assert store.snapshot(paper)['gene_evidence']['rows'][0]['figure']['label']=='Fig. 1'
+def unavailable_model(*args):
+ raise RuntimeError('mocked API outage')
+u.model_json=unavailable_model
+u.add_gene_evidence([(record,{'gene_rows':[{**gene,'source':'abstract'}]},paper)],'offline-test')
+assert paper['gene_evidence']['scope']=='abstract' and paper['gene_evidence']['status']=='found'
+assert 'figure' not in paper['gene_evidence']['rows'][0]
+print('PASS: open-text identity, exact ID and source checks, figures, expression evidence, snapshotting and abstract fallback.')

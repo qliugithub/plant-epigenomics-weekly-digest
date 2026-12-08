@@ -43,7 +43,11 @@ def build():
         for entry in issue['entries']:
             p=by_id[entry['paper_id']]
             revision=next(r for r in revisions[p['id']] if r['version']==entry['revision'])
-            rows.append({**p,**revision['content'],'revision':entry['revision'],'priority':entry['priority']})
+            content=revision['content']
+            row={**p,**content,'revision':entry['revision'],'priority':entry['priority']}
+            if 'gene_evidence' not in content:
+                row.pop('gene_evidence',None)
+            rows.append(row)
         rendered.append({**issue,'papers':rows})
     outputs={'catalog.json':{'taxonomy':TAXONOMY,'papers':papers},'digest.json':{'issues':rendered},'topics.json':read('topics.json',[]),'candidates.json':read('candidates.json',{}),'revisions.json':revisions}
     for name,value in outputs.items():(ROOT/'dist'/name).write_text(json.dumps(value,ensure_ascii=False,indent=2))

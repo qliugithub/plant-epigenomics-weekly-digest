@@ -4,6 +4,16 @@ A bilingual literature workspace for plant epigenomics, fruit development and mu
 
 **Website:** https://qliugithub.github.io/plant-epigenomics-weekly-digest/
 
+## Zachary Lippman 专刊 / Special issue
+
+The [Zachary Lippman special issue](https://qliugithub.github.io/plant-epigenomics-weekly-digest/special-issues/zachary-lippman/) is available in the site sidebar. It contains the 152-record Chinese reading guide with searchable gene identifiers, mutant phenotype evidence, and supplemental-table indexes.
+
+## Gene and phenotype evidence / 基因与表型证据
+
+New weekly recommendations and DOI backfills include a bilingual gene evidence section with the gene symbol, source-backed identifier, species, allele or perturbation, function, and observed phenotype where reported. It labels direct genetic, candidate, expression, and comparative findings.
+
+The main commentary uses abstracts. Gene evidence draws on same-version excerpts and figure captions from Europe PMC when available. A phenotype figure link opens the original article at the cited figure. Missing evidence or identifiers are marked in each entry. The open-text check may make one extra batched model call using the configured repository key.
+
 ## Reading workspace / 文献工作台
 
 - Switch **中文 / English** at the top right. Every archived paper has the same complete six-part commentary in both languages; language, tags and filters have shareable URLs.

@@ -7,6 +7,7 @@ import re
 import urllib.parse
 import urllib.request
 import urllib.error
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -18,9 +19,11 @@ except ImportError:
 try:
     from .store import read, write, record_revision
     from .refresh_resources import collect, verify
+    from . import gene_evidence
 except ImportError:
     from store import read, write, record_revision
     from refresh_resources import collect, verify
+    import gene_evidence
 ROOT = Path(__file__).resolve().parents[1]
 
 def save_status(outcome, **fields):
@@ -51,6 +54,58 @@ def request(url, payload=None, key=None):
 
 def normalize(title):
     return re.sub(r'\W+', '', title).lower()
+
+def model_json(prompt, data, key, limit):
+    result = request('https://api.openai.com/v1/responses',
+                     dict(model=os.environ.get('OPENAI_MODEL', 'gpt-4.1-mini'),
+                          instructions=prompt, input=json.dumps(data, ensure_ascii=False),
+                          text={'format': {'type': 'json_object'}}, max_output_tokens=limit), key)
+    if result.get('status') != 'completed':
+        raise RuntimeError('Model response did not complete.')
+    output = ''.join(c.get('text', '') for o in result.get('output', [])
+                     for c in o.get('content', []) if c.get('type') == 'output_text')
+    response = json.loads(output)
+    if not isinstance(response, dict):
+        raise ValueError('Expected a JSON object from the model.')
+    return response
+
+
+def add_gene_evidence(reviews, key):
+    if not reviews:
+        return
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        contexts = list(executor.map(gene_evidence.context, (record for record, _, _ in reviews)))
+    sources_by_paper = {}
+    inputs = []
+    for (record, analysis, paper), sources in zip(reviews, contexts):
+        paper['gene_evidence'] = gene_evidence.validate_rows(analysis, {'abstract': sources['abstract']})
+        if len(sources) > 1:
+            sources_by_paper[paper['id']] = (paper, sources)
+            inputs.append({'id': paper['id'], 'title': record['title'], 'sources': {
+                name: {k: value[k] for k in ('text', 'label', 'kind')} for name, value in sources.items()}})
+    if not inputs:
+        return
+    prompt = ('Review the supplied source excerpts of these already selected plant papers. '
+              'Return JSON {"papers":[{"id":"supplied id","gene_status":"...","gene_rows":[]}]} '
+              'with one entry per supplied ID. Read captions and results together. ' + gene_evidence.PROMPT)
+    try:
+        result = model_json(prompt, inputs, key, 12000)
+        if not isinstance(result.get('papers'), list):
+            raise ValueError('Gene evidence response has no papers')
+    except (RuntimeError, ValueError, OSError):
+        print('Open-text gene evidence was unavailable; retained any abstract-supported findings.')
+        return
+    handled = set()
+    for analysis in result['papers']:
+        paper_id = analysis.get('id') if isinstance(analysis, dict) else None
+        if not isinstance(paper_id, str) or paper_id not in sources_by_paper or paper_id in handled:
+            continue
+        handled.add(paper_id)
+        paper, sources = sources_by_paper[paper_id]
+        enriched = gene_evidence.validate_rows(analysis, sources)
+        if enriched['status'] != 'unavailable':
+            paper['gene_evidence'] = gene_evidence.merge(paper['gene_evidence'], enriched)
+
 
 def main(import_doi=None):
     now = dt.datetime.now(ZoneInfo('Asia/Singapore')).date()
@@ -105,15 +160,13 @@ def main(import_doi=None):
             from journal_club import PROMPT, TRAITS, FIELDS
         prompt += PROMPT + '\nTRAITS: '+json.dumps(TRAITS)+'\nFIELDS: '+json.dumps(FIELDS)
         if import_doi:prompt += '\nThis is a requested historical import: analyze the one supplied paper regardless of its age. Return exactly one paper. Label it historical backfill, not new research this week.'
-        result=request('https://api.openai.com/v1/responses' ,dict(model=os.environ.get('OPENAI_MODEL','gpt-4.1-mini'),instructions=prompt,input='Return JSON only.\n'+json.dumps(candidates,ensure_ascii=False),text={'format':{'type':'json_object'}},max_output_tokens=12000),key)
-        if result.get('status') != 'completed':
-            raise RuntimeError('Analysis did not complete; archive preserved.')
-        output=''.join(c.get('text','') for o in result.get('output',[]) for c in o.get('content',[]) if c.get('type')=='output_text')
-        selected=json.loads(output)
+        prompt += '\n' + gene_evidence.PROMPT
+        selected = model_json(prompt, candidates, key, 16000)
     assert isinstance(selected.get('summary'),str) and isinstance(selected.get('papers'),list) and len(selected['papers'])<=5
     if not isinstance(selected.get('summary_en'),str) or not selected['summary_en'].strip():raise ValueError('English summary required')
     by_id={r['id']:r for r in candidates}
     papers=[]
+    gene_reviews=[]
     used=set()
     for p in selected['papers']:
         assert p['id'] in by_id and p['id'] not in used
@@ -156,6 +209,7 @@ def main(import_doi=None):
         paper['doi'] = r.get('doi','')
         paper['evidence'] = {'source_type':'abstract','reading_depth':'仅摘要','verification':'待核验','classification_status':'由摘要自动归类，待核验','source_url':r['url'],'retrieved_at':dt.datetime.now(dt.timezone.utc).isoformat(),'abstract':r['abstract'],'note':'AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。'}
         papers.append(enrich_paper(paper))
+        gene_reviews.append((r, p, paper))
     if import_doi and len(papers)!=1:raise ValueError('Import requires one complete bilingual commentary; nothing added.')
     try:
         from .identity import duplicate
@@ -165,6 +219,9 @@ def main(import_doi=None):
     for paper in papers:
         if not duplicate(paper,canonical+unique):unique.append(paper)
     papers=unique
+    if papers:
+        retained={p['id'] for p in papers}
+        add_gene_evidence([review for review in gene_reviews if review[2]['id'] in retained], key)
     for paper in papers:
         paper['entry_type']='backfill' if import_doi or paper.get('date','') < str(now-dt.timedelta(days=7)) else 'weekly'
     # Validate all papers before writing any canonical record or issue.
@@ -173,7 +230,7 @@ def main(import_doi=None):
         revision=record_revision(paper,'Weekly bilingual abstract commentary')
         entries.append({'paper_id':paper['id'],'revision':revision,'priority':paper['priority']})
     issue_date=str(now)+('-backfill-'+papers[0]['id'][6:14] if import_doi else '')
-    issues.append(dict(date=issue_date,entry_type='backfill' if import_doi else 'weekly',summary=selected['summary'],summary_en=selected['summary_en'],entries=entries,provenance='Europe PMC; abstract-based commentary; 28-day publication/indexing lookback; full text unverified.'))
+    issues.append(dict(date=issue_date,entry_type='backfill' if import_doi else 'weekly',summary=selected['summary'],summary_en=selected['summary_en'],entries=entries,provenance='Europe PMC; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback.'))
     write('papers.json',canonical+papers)
     write('issues.json',issues)
     selected_keys={by_id[i]['key'] for i in used}
