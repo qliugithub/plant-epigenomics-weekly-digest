@@ -438,5 +438,29 @@
       }
     ],
     "provenance": "Europe PMC; abstract-based commentary; 28-day publication/indexing lookback; full text unverified."
+  },
+  {
+    "date": "2026-12-08",
+    "entry_type": "weekly",
+    "summary": "本期选出3篇：番茄SlSPL10研究以遗传扰动和靶基因验证支持侧芽生长调控，具有较明确的株型改良线索；两篇辣椒果实研究均为补录，分别报道采后H₂S处理与成熟期挥发物—初级代谢物的协同变化。入选文献没有直接建立辣椒果实成熟转录因子网络或表观修饰机制；对22组织图谱的建议均为待验证的研究启示。",
+    "summary_en": "Three papers are selected: the tomato SlSPL10 study supports lateral-bud regulation through genetic perturbation and target-gene validation, offering a relatively clear lead for architecture improvement; two pepper fruit studies are backfills, reporting postharvest H₂S treatment and coordinated changes in volatiles and primary metabolites during ripening. None of the selected papers directly establishes a pepper fruit-ripening transcription-factor network or an epigenetic mechanism. Recommendations for the 22-tissue atlas are research implications to be tested.",
+    "entries": [
+      {
+        "paper_id": "paper-3a9f21b9d1e17055",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-8ae4f286fb9da9bf",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-aa426fdad84e8299",
+        "revision": 1,
+        "priority": "快速浏览"
+      }
+    ],
+    "provenance": "Europe PMC; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
   }
 ]

@@ -6912,5 +6912,419 @@
         }
       }
     }
+  ],
+  "paper-3a9f21b9d1e17055": [
+    {
+      "version": 1,
+      "at": "2026-12-08T08:34:12.700797+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "ad8e05f25f58b588b42fd7f4f43b5c790112c34bc8407230ea242e1f48142fe6",
+      "content": {
+        "title": "SlSPL10, a transcription factor that suppresses lateral bud outgrowth in tomato.",
+        "heading": "番茄SlSPL10抑制侧芽生长：遗传扰动与靶基因验证支持株型调控",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "番茄SlSPL10敲除与过表达材料呈现相反的侧芽表型：敲除伴随矮化、侧芽增多和芽伸长，过表达则抑制侧芽生长。摘要还报告SlSPL10直接靶向SlARF10a和SlABI3，并且沉默这两个基因分别伴随侧芽表型及不同的IAA或ABA变化。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究结合敲除、过表达和VIGS表型，以及酵母单杂交、双荧光素酶和ChIP-PCR，支持SlSPL10结合靶启动子GTAC基序并转录激活两个靶基因。激素和蔗糖变化与侧芽表型并行出现；摘要支持调控链条，但不足以把每一种代谢变化单独确认为表型原因。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是番茄营养生长和株型研究，不是辣椒果实成熟或表观组学研究；摘要没有报告果实性状、DNA甲基化或组蛋白修饰。研究启示：若辣椒育种目标包括株型，可把相应转录因子—激素调控作为跨物种待验证线索，但需先核实辣椒同源基因、旁系同源关系及功能。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：若22组织图谱覆盖茎、腋芽或相关营养组织，可在RNA-seq中检查候选转录因子及激素响应基因的组织表达，并用ATAC-seq和CUT&Tag（H3K4me1/H3K4me3/H3K27ac/H3K27me3）定位潜在调控区域；WGBS可提供DNA甲基化背景。摘要未提供这些组学数据，因此这些联系及其与果实成熟TF网络的关系均待验证，不能据此推断果实调控作用。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "该研究对象是番茄，侧芽表型不能直接外推到辣椒；摘要也没有给出基因座编号、各独立材料的量化差异或产量改善结果。直接结合和扰动证据增强了该研究的机制支持，但并不证明改变辣椒对应基因一定获得有利株型且没有代价。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先读敲除与过表达材料的侧芽、株高表型对照，再看SlSPL10对SlARF10a和SlABI3的启动子结合与转录激活证据，最后核对VIGS表型及激素测量如何支持作者提出的调控关系。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Tomato SlSPL10 suppresses lateral-bud outgrowth: genetic perturbation and target-gene validation support architecture regulation",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Tomato SlSPL10 knockout and overexpression material showed contrasting lateral-bud phenotypes: knockout was accompanied by dwarfism, more lateral buds, and bud elongation, whereas overexpression suppressed bud outgrowth. The abstract also reports direct targeting of SlARF10a and SlABI3 by SlSPL10, and lateral-bud phenotypes following silencing of either gene, accompanied by distinct changes in IAA or ABA."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study combines knockout, overexpression, and VIGS phenotypes with yeast one-hybrid, dual-luciferase, and ChIP-PCR assays to support SlSPL10 binding to GTAC motifs in target promoters and transcriptionally activating both target genes. Hormone and sucrose changes occurred alongside the lateral-bud phenotypes; the abstract supports the regulatory chain but is insufficient to establish each metabolic change independently as a cause of the phenotype."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This is a tomato vegetative-growth and plant-architecture study, not a pepper fruit-ripening or epigenomics study; the abstract reports no fruit traits, DNA methylation, or histone modifications. Research implication: if pepper breeding includes plant architecture as a target, the related transcription-factor–hormone regulation can be considered a cross-species lead to test, but pepper orthology, paralogy, and function need to be established first."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: if the 22-tissue atlas includes stem, axillary buds, or related vegetative tissues, RNA-seq could be used to examine candidate transcription factors and hormone-response genes, while ATAC-seq and CUT&Tag (H3K4me1/H3K4me3/H3K27ac/H3K27me3) could locate potential regulatory regions; WGBS could provide DNA-methylation context. The abstract provides none of these omics data, so these connections and any relationship to a fruit-ripening TF network remain to be tested; fruit-regulatory roles cannot be inferred from this study."
+              },
+              {
+                "label": "Limitations",
+                "text": "The study is in tomato, and its lateral-bud phenotypes cannot be directly extrapolated to pepper; the abstract also provides no locus identifiers, quantitative differences among individual lines, or yield-improvement result. Binding and perturbation evidence strengthen the mechanistic support in this study, but do not show that modifying the corresponding pepper gene will produce a beneficial architecture without costs."
+              },
+              {
+                "label": "What to read first",
+                "text": "First read the lateral-bud and plant-height comparisons in knockout and overexpression material, then examine the evidence for SlSPL10 binding to and activating the SlARF10a and SlABI3 promoters, and finally check how the VIGS phenotypes and hormone measurements support the proposed regulatory relationships."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-12-01",
+        "journal": "Plant & cell physiology",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/pcp/pcag117",
+        "doi": "10.1093/pcp/pcag117",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "株型",
+          "转录因子",
+          "侧芽",
+          "遗传验证"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/pcp/pcag117",
+          "retrieved_at": "2026-12-08T08:34:12.695273+00:00",
+          "abstract": "Lateral bud outgrowth critically determines tomato plant architecture, canopy structure, photosynthate distribution, and fruit yield. SQUAMOSA promoter binding protein-like (SPL) transcription factors regulate multiple developmental processes; however, the role of Solanum lycopersicum SPL10 (SlSPL10) in controlling lateral bud outgrowth remains unknown. In this study, we used the tomato cultivar Micro-Tom (wild type), SlSPL10 knockout mutants (slspl10#1 and slspl10#2), and overexpression lines (OE-SlSPL10#6 and OE-SlSPL10#7) to assess agronomic traits and phytohormone levels. The slspl10 mutants exhibited dwarfism, an increased lateral bud number, and elongated buds, whereas the OE-SlSPL10 lines suppressed bud outgrowth. Phytohormone and sucrose analyses revealed that the slspl10 mutants displayed elevated levels of zeatin (ZT), gibberellin 3 (GA3), and sucrose, but reduced levels of indole-3-acetic acid (IAA), abscisic acid (ABA), and salicylic acid (SA), whereas the OE-SlSPL10 lines showed the opposite trends. To dissect the underlying molecular mechanism, we demonstrated that SlSPL10 directly binds to GTAC motifs in the promoters of Solanum lycopersicum AUXIN RESPONSE FACTOR 10a (SlARF10a) and Solanum lycopersicum ABA INSENSITIVE 3 (SlABI3) using yeast one-hybrid assays, dual-luciferase reporter assays, and chromatin immunoprecipitation-PCR, thereby transactivating both target genes. Virus-induced gene silencing (VIGS) of SlARF10a or SlABI3 phenocopied the slspl10 mutants, showing an increased lateral bud number and elongation. Hormone measurements in the VIGS lines further indicated that silencing SlARF10a specifically reduced the IAA content, whereas silencing SlABI3 specifically reduced the ABA content; both lines also exhibited increased ZT, GA3, and sucrose, and decreased SA. Collectively, these results demonstrate that SlSPL10 directly targets SlARF10a and SlABI3 to modulate phytohormone and sucrose homeostasis, thereby precisely inhibiting lateral bud outgrowth in tomato.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "SlSPL10",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "slspl10#1",
+              "type": "direct_genetics",
+              "phenotype": {
+                "zh": "摘要将slspl10#1与slspl10#2作为敲除材料整体报告上述表型，未提供该系单独结果。",
+                "en": "The abstract reports the above phenotype for slspl10#1 and slspl10#2 collectively and does not provide a result specific to this line."
+              },
+              "function": {
+                "zh": "敲除材料被报告与矮化、侧芽数增加及芽伸长相关；摘要未区分该表型在两个敲除系中的差异。",
+                "en": "The knockout material was reported to be associated with dwarfism, increased lateral-bud number, and bud elongation; the abstract does not distinguish the phenotype between the two knockout lines."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/pcp/pcag117",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "SlSPL10",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "slspl10#2",
+              "type": "direct_genetics",
+              "phenotype": {
+                "zh": "摘要将slspl10#1与slspl10#2作为敲除材料整体报告上述表型，未提供该系单独结果。",
+                "en": "The abstract reports the above phenotype for slspl10#1 and slspl10#2 collectively and does not provide a result specific to this line."
+              },
+              "function": {
+                "zh": "敲除材料被报告与矮化、侧芽数增加及芽伸长相关；摘要未区分该表型在两个敲除系中的差异。",
+                "en": "The knockout material was reported to be associated with dwarfism, increased lateral-bud number, and bud elongation; the abstract does not distinguish the phenotype between the two knockout lines."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/pcp/pcag117",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "SlSPL10",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "OE-SlSPL10#6",
+              "type": "direct_genetics",
+              "phenotype": {
+                "zh": "摘要将OE-SlSPL10#6与OE-SlSPL10#7整体描述为抑制侧芽生长。",
+                "en": "The abstract collectively describes OE-SlSPL10#6 and OE-SlSPL10#7 as suppressing lateral-bud outgrowth."
+              },
+              "function": {
+                "zh": "过表达材料抑制侧芽萌发；摘要未报告该系单独的表型差异。",
+                "en": "Overexpression material suppressed lateral-bud outgrowth; the abstract does not report a phenotype specific to this line."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/pcp/pcag117",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "SlSPL10",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "OE-SlSPL10#7",
+              "type": "direct_genetics",
+              "phenotype": {
+                "zh": "摘要将OE-SlSPL10#6与OE-SlSPL10#7整体描述为抑制侧芽生长。",
+                "en": "The abstract collectively describes OE-SlSPL10#6 and OE-SlSPL10#7 as suppressing lateral-bud outgrowth."
+              },
+              "function": {
+                "zh": "过表达材料抑制侧芽萌发；摘要未报告该系单独的表型差异。",
+                "en": "Overexpression material suppressed lateral-bud outgrowth; the abstract does not report a phenotype specific to this line."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/pcp/pcag117",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "paper-8ae4f286fb9da9bf": [
+    {
+      "version": 1,
+      "at": "2026-12-08T08:34:12.712074+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "f3fac09febe625feb7aa648a2cb62a70de40dd448f7351bec94d9e106400132d",
+      "content": {
+        "title": "H<sub>2</sub>S fumigation of fresh pepper at 8 C cold storage: dose-response, tissue-specific water redistribution, free sulfide dynamics and multi-omics insights.",
+        "heading": "补录｜采后H₂S熏蒸与辣椒冷藏品质保持相关，转录组—代谢组指向多层次响应",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "在‘Bolong 37-94’鲜食辣椒、8°C冷藏条件下，摘要报告800 μL L⁻¹ H₂S处理2小时在所测处理中保鲜效果最佳，并与腐烂率由39.88%降至13.49%、褪绿和软化延缓及组织水分分布较稳定相关。处理还伴随抗氧化、营养品质和果梗衰老等指标变化。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究整合转录组与代谢组，报告1858个H₂S响应差异表达基因，并指出抗坏血酸—醛酸代谢及苯丙烷生物合成发生相关重编程；PAL转录下调而下游苯丙烷相关基因上调，显示响应并非简单同向。摘要描述的是处理效果与分子变化的关联，不能据此断定某条通路介导了保鲜表型。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是辣椒本种的采后品质研究，可为果实组织、成熟与衰老相关的取样设计提供参考，但研究问题不是采前果实发育或成熟TF网络。摘要没有报告ATAC-seq、CUT&Tag、WGBS或表观遗传机制；H₂S与转录响应的关系不应解读为表观调控证据。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：22组织图谱可将果实和果梗等组织的RNA-seq表达与成熟阶段、组织衰老状态及品质指标对应；若扩展到处理或采后时间序列，可待验证地加入ATAC-seq、四种指定组蛋白标记的CUT&Tag及WGBS，检验候选转录变化是否伴随染色质状态变化。该摘要未提供这些表观组数据，也未建立成熟TF网络。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "记录日期为2026-11-15，距本期2026-12-08超过一周，作为28天检索窗口内的补录。摘要给出了单一品种、冷藏条件和所述最佳处理，但没有提供跨品种验证、长期食用安全或消费者感官结果；多组学相关性不等同于因果机制。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先看不同H₂S处理与腐烂、失水、褪绿和软化等品质指标的对照，再看转录组—代谢组关联及PAL与下游苯丙烷相关基因的方向差异；阅读时把处理效应和通路因果解释区分开。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | Postharvest H₂S fumigation is associated with quality retention during pepper cold storage, with transcriptome–metabolome evidence of multilayer responses",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "For fresh pepper ‘Bolong 37-94’ stored at 8°C, the abstract reports that a 2-hour treatment with 800 μL L⁻¹ H₂S gave the best quality retention among the treatments tested and was associated with a decline in decay incidence from 39.88% to 13.49%, delayed degreening and softening, and more stable tissue water distribution. The treatment was also accompanied by changes in antioxidant, nutritional-quality, and fruit-stalk senescence measures."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study integrates transcriptomics and metabolomics, reporting 1,858 H₂S-responsive differentially expressed genes and associated reprogramming of ascorbate–aldarate metabolism and phenylpropanoid biosynthesis; PAL transcription decreased while downstream phenylpropanoid-related genes increased, showing that the response was not simply in the same direction. The abstract describes associations between treatment effects and molecular changes, which do not establish that a pathway mediated the quality-retention phenotype."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This is a postharvest quality study in pepper itself and can inform sampling of fruit tissues and maturity- or senescence-related states, but its question is not preharvest fruit development or a ripening TF network. The abstract reports no ATAC-seq, CUT&Tag, WGBS, or epigenetic mechanism; the relationship between H₂S and transcriptional responses should not be interpreted as evidence of epigenetic regulation."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: the 22-tissue atlas could relate RNA-seq expression in fruit and fruit-stalk tissues to maturity stage, tissue senescence, and quality measures; if extended to treatment or postharvest time courses, ATAC-seq, CUT&Tag for the four specified histone marks, and WGBS could be added as tests of whether candidate transcriptional changes accompany chromatin-state changes. The abstract provides none of these epigenomic data and does not establish a ripening TF network."
+              },
+              {
+                "label": "Limitations",
+                "text": "The record is dated 2026-11-15, more than a week before this issue dated 2026-12-08, and is included as a backfill within the 28-day retrieval window. The abstract gives one cultivar, cold-storage conditions, and the stated best treatment, but no across-cultivar validation, long-term food-safety assessment, or consumer sensory results; multi-omics associations are not equivalent to causal mechanisms."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine the comparisons of H₂S treatments for quality measures such as decay, water loss, degreening, and softening, then review the transcriptome–metabolome associations and the opposing directions of PAL and downstream phenylpropanoid-related genes; distinguish treatment effects from causal pathway interpretations."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-15",
+        "journal": "Food research international (Ottawa, Ont.)",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1016/j.foodres.2026.121198",
+        "doi": "10.1016/j.foodres.2026.121198",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "补录",
+          "辣椒",
+          "采后",
+          "冷藏",
+          "多组学"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1016/j.foodres.2026.121198",
+          "retrieved_at": "2026-12-08T08:34:12.695349+00:00",
+          "abstract": "We investigated physiological and molecular responses of fresh pepper (Capsicum annuum L. cv. 'Bolong 37-94') to exogenous hydrogen sulfide (H2S) fumigation during 40 d cold storage at 8 °C with 85% relative humidity. Pepper fruits were subjected to 0-1000 μL L-1 H2S fumigation, among which 800 μL L-1 H2S for 2 h achieved optimal quality retention. This treatment reduced decay incidence from 39.88% to 13.49%, retarded peel degreening and flesh softening, and maintained stable tissue water distribution revealed by LF-NMR, together with delayed fruit stalk senescence. It suppressed superoxide anion production and malondialdehyde accumulation, sustained higher antioxidant enzyme activities of POD and APX alongside up-regulated expression of their encoding genes, and alleviated losses of chlorophyll, ascorbic acid, reducing sugars and total flavonoids. A total of 1858 H2S responsive differentially expressed genes were identified. Integrated transcriptome-metabolome analysis highlighted correlated reprogramming of ascorbate-aldarate metabolism and phenylpropanoid biosynthesis, with a decoupled pattern observed between down-regulated PAL transcription and up-regulated downstream phenylpropanoid biosynthetic genes. Transient accumulation of free sulfide (expressed as H2S equivalents) was observed in treated fruits, which declined to control-comparable levels by 40 d. This work demonstrates that appropriate H2S fumigation is correlated with mitigated quality decrease in cold-stored fresh pepper.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "not_reported",
+          "scope": "abstract",
+          "rows": []
+        }
+      }
+    }
+  ],
+  "paper-aa426fdad84e8299": [
+    {
+      "version": 1,
+      "at": "2026-12-08T08:34:12.723062+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "2f5e9f85e09e524cd08730b3c71cc2454403b365c93528f3aa313f2ba71963fe",
+      "content": {
+        "title": "Integrated volatilomics and metabolomics reveal maturation-associated restructuring of volatile profiles during chili pepper ripening.",
+        "heading": "补录｜辣椒成熟期挥发物与初级代谢物同步重塑，但组学一致性主要反映成熟轨迹",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "研究对辣椒未熟、成熟绿、转色和成熟红四阶段开展挥发物及初级代谢物分析，报告成熟过程中甲氧基吡嗪和部分C6候选物下降，而若干花香/果香描述的候选物增加。挥发组与初级代谢组整体一致性很高，但摘要的阶段内置换检验未发现显著一致性，提示整体关联主要反映共同成熟轨迹。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究结合器官层面的挥发组和四阶段果实挥发物、初级代谢物数据，并用共惯量分析和Procrustes分析评估跨组学一致性。候选气味化合物是半定量、推定注释且未做感官验证；该设计显示成熟相关共变，不等同于代谢物间的因果调控。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "该研究直接覆盖辣椒果实成熟，可为成熟分期和风味相关代谢物取样提供参考，但没有报告转录组、TF结合或表观组测定。它不能直接提供果实成熟TF网络，却能帮助22组织图谱确定哪些阶段性代谢性状值得与转录调控候选相联系。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：将RNA-seq、ATAC-seq、H3K4me1/H3K4me3/H3K27ac/H3K27me3 CUT&Tag及WGBS置于与未熟、成熟绿、转色、成熟红相匹配的果实样本，可待验证地筛查与候选风味代谢变化共现的调控区域。应按成熟阶段分层分析，并检验阶段内联系，避免把共享成熟趋势误判为特定TF—代谢物调控。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "记录日期为2026-11-15，作为距本期日期2026-12-08在28天检索窗口内的补录。挥发物为半定量测量，部分化合物仅为推定注释且没有感官验证；摘要明确指出跨组学一致性主要由成熟轨迹驱动，不能把它解释为阶段内可重复耦合或因果关系。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先看四个成熟阶段的挥发物和初级代谢物变化，再检查共惯量与Procrustes分析及阶段内置换检验如何区分共同成熟趋势和阶段内关联；最后核对候选化合物的半定量与未做感官验证限制。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | Volatiles and primary metabolites are remodeled together during pepper ripening, but their multi-omics concordance mainly reflects the ripening trajectory",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The study analyzed volatiles and primary metabolites across four pepper stages—immature, mature green, breaker, and mature red—and reports declines in methoxypyrazines and some C6 candidates during ripening, while several candidates described as floral or fruity increased. Overall concordance between the volatilome and primary metabolome was high, but the abstract reports no significant concordance in within-stage permutation tests, suggesting that the overall association mainly reflects their shared ripening trajectory."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study combines organ-level volatilomics with fruit volatile and primary-metabolite data across four stages, and uses co-inertia and Procrustes analyses to assess cross-omics concordance. Candidate odor compounds were semi-quantitative, putatively annotated, and not sensory-validated; this design identifies ripening-associated covariation, not causal regulation between metabolites."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This study directly covers pepper fruit ripening and can inform ripening-stage and flavor-related metabolite sampling, but reports no transcriptomics, TF binding, or epigenomic assays. It does not directly provide a fruit-ripening TF network, but can help the 22-tissue atlas identify stage-dependent metabolic traits worth relating to transcriptional candidates."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: RNA-seq, ATAC-seq, CUT&Tag for H3K4me1/H3K4me3/H3K27ac/H3K27me3, and WGBS on fruit samples matched to immature, mature-green, breaker, and mature-red stages could be used to screen, as a testable hypothesis, for regulatory regions that co-occur with candidate flavor-metabolite changes. Analyses should be stratified by ripening stage and test within-stage relationships to avoid mistaking shared ripening trends for specific TF–metabolite regulation."
+              },
+              {
+                "label": "Limitations",
+                "text": "The record is dated 2026-11-15 and is included as a backfill within the 28-day retrieval window before this issue date of 2026-12-08. Volatiles were measured semi-quantitatively, some compounds were only putatively annotated, and no sensory validation was performed; the abstract explicitly states that cross-omics concordance was mainly driven by the ripening trajectory, not reproducible within-stage coupling or causality."
+              },
+              {
+                "label": "What to read first",
+                "text": "First review volatile and primary-metabolite changes across the four ripening stages, then examine how co-inertia, Procrustes analysis, and within-stage permutation tests distinguish shared ripening trends from within-stage associations; finally check the limitations arising from semi-quantitative candidate compounds and the absence of sensory validation."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-15",
+        "journal": "Food research international (Ottawa, Ont.)",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1016/j.foodres.2026.121211",
+        "doi": "10.1016/j.foodres.2026.121211",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "补录",
+          "辣椒",
+          "果实成熟",
+          "挥发物",
+          "代谢组"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1016/j.foodres.2026.121211",
+          "retrieved_at": "2026-12-08T08:34:12.695387+00:00",
+          "abstract": "Pepper (Capsicum annuum L.) volatile profiles undergo extensive remodeling during fruit ripening, but their relationship to primary-metabolic reorganization remains unclear. We integrated organ-level volatilomics with paired fruit volatile organic compound (VOC) and primary-metabolite profiling at the immature (IM), mature green (MG), breaker (B), and mature red (MR) stages. The four-stage fruit union contained the broadest detected VOC repertoire and the largest group-restricted subset. Screening by the maximum stage-mean relative odor activity value (Max mean rOAV >1) prioritized 185 VOC annotation entries representing 155 independent quantitative profiles. Methoxypyrazine and lipoxygenase-related six‑carbon (C6) candidates declined during ripening, whereas several VOC candidates carrying floral/fruity odor descriptors, including putatively annotated β-damascenone and (Z)-6-nonen-1-yl acetate, increased toward MR. Eleven of the 12 highlighted candidates showed significant stage effects after Benjamini-Hochberg correction. The 754-feature primary metabolome was extensively reorganized, with increases in late carbon/tricarboxylic-acid-associated metabolites and hydroxylated jasmonate glycosides, decreases in early organic acids and free jasmonic acid, and transient branched-chain amino-acid remodeling. Co-inertia analysis revealed strong cross-omics concordance (RV = 0.969, permutation P = 0.0001; Axis 1 = 86.4%), supported by Procrustes analysis and an rOAV-prioritized sensitivity analysis (RV = 0.960). Nonsignificant within-stage permutation tests indicated that this concordance primarily reflected the shared maturation trajectory rather than reproducible residual coupling within stages. These results define coordinated, selective remodeling of volatile and primary-metabolite profiles during pepper ripening. Because VOC measurements were semi-quantitative and sensory validation was not performed, the highlighted compounds remain putative odor-associated candidates.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "not_reported",
+          "scope": "abstract",
+          "rows": []
+        }
+      }
+    }
   ]
 }
