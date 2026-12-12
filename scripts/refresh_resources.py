@@ -41,7 +41,9 @@ except ImportError:
     from identity import duplicate
 
 def collect(force=False):
-    pool=read('candidates.json',{'records':[],'searches':[]});now=today()
+    pool=read('candidates.json',{'records':[],'searches':[]})
+    observed_at=timestamp()
+    now=dt.date.fromisoformat(observed_at[:10])
     if not force and (pool.get('updated_at') or '')[:10]==str(now) and pool.get('searches') and {s.get('lane') for s in pool['searches']}==set(LANES) and all(s.get('ok') for s in pool['searches']):return pool
     start=now-dt.timedelta(days=28);papers=read('papers.json',[])
     seen_titles={normalize(p['title']) for p in papers};seen_dois={doi_of(p) for p in papers if doi_of(p)}
@@ -59,7 +61,7 @@ def collect(force=False):
                     if not title or not rid:continue
                     key=doi or source+':'+rid;old=existing.get(key,{})
                     abstract=plain(r.get('abstractText',''));text=(title+' '+abstract).lower();weights={'capsicum':8,'tomato':6,'solanaceae':6,'fruit':4,'methylation':4,'chromatin':4,'histone':4,'multi-omics':2}
-                    record=dict(key=key,title=title,doi=doi,date=r.get('firstPublicationDate',''),journal=r.get('journalInfo',{}).get('journal',{}).get('title') or 'Europe PMC',kind='预印本' if source=='PPR' or 'preprint' in json.dumps(r.get('pubTypeList',{})).lower() else '期刊记录（审稿状态请核对原文）',url='https://doi.org/'+doi if doi else 'https://europepmc.org/article/'+urllib.parse.quote(source)+'/'+urllib.parse.quote(rid),abstract=abstract,score=sum(w for term,w in weights.items() if term in text),lanes=sorted(set(old.get('lanes',[])+[lane])),first_seen=old.get('first_seen',timestamp()),last_seen=timestamp(),recommended=bool(duplicate({'doi':doi,'title':title},papers)),source='Europe PMC')
+                    record=dict(key=key,title=title,doi=doi,date=r.get('firstPublicationDate',''),journal=r.get('journalInfo',{}).get('journal',{}).get('title') or 'Europe PMC',kind='预印本' if source=='PPR' or 'preprint' in json.dumps(r.get('pubTypeList',{})).lower() else '期刊记录（审稿状态请核对原文）',url='https://doi.org/'+doi if doi else 'https://europepmc.org/article/'+urllib.parse.quote(source)+'/'+urllib.parse.quote(rid),abstract=abstract,score=sum(w for term,w in weights.items() if term in text),lanes=sorted(set(old.get('lanes',[])+[lane])),first_seen=old.get('first_seen',observed_at),last_seen=observed_at,recommended=bool(duplicate({'doi':doi,'title':title},papers)),source='Europe PMC')
                     record['full_text_id']=r.get('pmcid') or (rid if source=='PPR' else '')
                     existing[key]=record;count+=1
                 nxt=result.get('nextCursorMark')
@@ -69,7 +71,7 @@ def collect(force=False):
         except Exception as exc:searches.append(dict(lane=lane,ok=False,count=count,query=query,at=timestamp(),error=type(exc).__name__))
         total+=count
     records=sorted(existing.values(),key=lambda r:(r.get('date',''),r['score']),reverse=True)
-    pool=dict(updated_at=timestamp(),records=records,searches=searches,retrieved=total,partial=not all(s['ok'] for s in searches))
+    pool=dict(updated_at=observed_at,records=records,searches=searches,retrieved=total,partial=not all(s['ok'] for s in searches))
     write('candidates.json',pool);print(f'Candidate pool: {len(records)} unique retained records; {sum(s["ok"] for s in searches)}/{len(LANES)} complete search lanes.')
     return pool
 

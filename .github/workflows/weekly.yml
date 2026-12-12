@@ -14,6 +14,7 @@ on:
     paths:
       - '.github/workflows/weekly.yml'
       - 'scripts/update_digest.py'
+      - 'scripts/refresh_resources.py'
       - 'tests/**'
   workflow_dispatch:
     inputs:
@@ -81,6 +82,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4.1-mini' }}
           IMPORT_DOI: ${{ inputs.import_doi || '' }}
+          DIGEST_WEEKLY_SLOT: '1'
         run: |
           for attempt in 1 2 3; do
             if python scripts/update_digest.py; then

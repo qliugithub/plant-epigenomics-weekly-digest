@@ -1,4 +1,5 @@
 import sys,json,tempfile,os,copy
+from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0,str(Path.cwd()/'scripts'))
 import store,update_digest as u,refresh_resources as rr,build_site as build
@@ -15,8 +16,11 @@ assert rr.metadata_from(p,{**m,'title':['Completely unrelated study']})['status'
 with tempfile.TemporaryDirectory() as folder:
  store.ROOT=u.ROOT=Path(folder);(store.ROOT/'dist').mkdir()
  store.write('issues.json',[]);store.write('papers.json',[])
- record={'key':'10.test/42','title':'Tomato fruit chromatin','abstract':'Evidence','doi':'10.test/42','date':str(rr.today()),'journal':'Test','kind':'预印本','url':'https://doi.org/10.test/42','score':12,'lanes':['solanaceae'],'recommended':False,'last_seen':str(rr.today())}
- pool={'records':[record],'searches':[{'ok':True}],'retrieved':1,'partial':False}
+ # Friday 19:54 UTC is already Saturday in Singapore.
+ run_at=datetime(2026,12,11,19,54,tzinfo=timezone.utc)
+ run_update=lambda: u.main(run_at=run_at, weekly_slot=True)
+ record={'key':'10.test/42','title':'Tomato fruit chromatin','abstract':'Evidence','doi':'10.test/42','date':run_at.date().isoformat(),'journal':'Test','kind':'预印本','url':'https://doi.org/10.test/42','score':12,'lanes':['solanaceae'],'recommended':False,'last_seen':run_at.date().isoformat()}
+ pool={'updated_at':run_at.isoformat(),'records':[record],'searches':[{'ok':True}],'retrieved':1,'partial':False}
  u.collect=lambda:copy.deepcopy(pool);os.environ['OPENAI_API_KEY']='offline-test'
  result={'summary':'中文','summary_en':'English','papers':[{'id':0,'journal_club':None,'heading':'标题','priority':'全文精读','tags':[],'classification':{k:[] for k in TAXONOMY},'sections':[{'label':v,'text':'Test'} for v in ['真正的新发现','机制或方法上的关键点','与你的辣椒研究关系','对22组织图谱的具体启示','需要注意','建议优先看']],'translations':{'en':{'heading':'Title','sections':[{'label':v,'text':'Evidence'} for v in ['What is new','Mechanistic or methodological key point','Relevance to pepper research','Implications for the 22-tissue atlas','Limitations','What to read first']]}}}]}
  def mock_model_request(url, payload, key):
@@ -25,12 +29,13 @@ with tempfile.TemporaryDirectory() as folder:
   assert 'json' in instruction.lower() and json.loads(data)[0]['title']==record['title']
   return {'status':'completed','output':[{'content':[{'type':'output_text','text':json.dumps(result)}]}]}
  u.request=mock_model_request
- u.main();assert len(store.read('papers.json',[]))==1
+ run_update();assert len(store.read('papers.json',[]))==1
  assert store.read('issues.json',[])[0]['entries'][0]['revision']==1
- before=store.read('issues.json',[]);u.main();assert store.read('issues.json',[])==before
+ assert store.read('issues.json',[])[0]['date']=='2026-12-11'
+ before=store.read('issues.json',[]);run_update();assert store.read('issues.json',[])==before
  # English omissions must fail before adding an issue or changing paper records.
  store.write('issues.json',[]);before=store.read('papers.json',[]);store.write('papers.json',[]);result['papers'][0]['translations']['en']['sections'].pop()
- try:u.main();raise AssertionError('Missing English accepted')
+ try:run_update();raise AssertionError('Missing English accepted')
  except ValueError:pass
  assert store.read('papers.json',[])==[] and store.read('issues.json',[])==[]
  # A revision leaves the prior snapshot intact.

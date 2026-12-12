@@ -109,8 +109,11 @@ def add_gene_evidence(reviews, key):
             paper['gene_evidence'] = gene_evidence.merge(paper['gene_evidence'], enriched)
 
 
-def main(import_doi=None):
-    now = dt.datetime.now(ZoneInfo('Asia/Singapore')).date()
+def main(import_doi=None, *, run_at=None, weekly_slot=False):
+    run_at = run_at or dt.datetime.now(dt.timezone.utc)
+    now = run_at.astimezone(ZoneInfo('Asia/Singapore')).date()
+    # A delayed/retried Friday workflow still belongs to that Friday's issue.
+    issue_day = now - dt.timedelta(days=(now.weekday()-4) % 7) if weekly_slot and not import_doi else now
     issues=read('issues.json',[])
     canonical=read('papers.json',[])
     if import_doi:
@@ -124,14 +127,15 @@ def main(import_doi=None):
         pool={'records':[record],'searches':[{'ok':True}],'retrieved':1,'partial':False}
     else:
         pool=collect()
-    if not import_doi and any(i['date']==str(now) for i in issues):
+    if not import_doi and any(i['date']==str(issue_day) for i in issues):
         save_status('existing_issue_skipped')
         print('Issue already exists; candidate pool refreshed; archive preserved.')
         return
     if not any(s.get('ok') for s in pool['searches']):
         raise RuntimeError('All search lanes failed; no empty issue published.')
-    recent=now-dt.timedelta(days=28)
-    eligible=[r for r in pool['records'] if not r['recommended'] and r.get('abstract') and r.get('last_seen','')[:10]==str(now)]
+    # Europe PMC collection/cache timestamps are UTC, independent of the issue date.
+    search_day=(pool.get('updated_at') or run_at.astimezone(dt.timezone.utc).isoformat())[:10]
+    eligible=[r for r in pool['records'] if not r['recommended'] and r.get('abstract') and r.get('last_seen','')[:10]==search_day]
     try:
         from .identity import duplicate
     except ImportError:
@@ -231,7 +235,7 @@ def main(import_doi=None):
     for paper in papers:
         revision=record_revision(paper,'Weekly bilingual abstract commentary')
         entries.append({'paper_id':paper['id'],'revision':revision,'priority':paper['priority']})
-    issue_date=str(now)+('-backfill-'+papers[0]['id'][6:14] if import_doi else '')
+    issue_date=str(issue_day)+('-backfill-'+papers[0]['id'][6:14] if import_doi else '')
     issues.append(dict(date=issue_date,entry_type='backfill' if import_doi else 'weekly',summary=selected['summary'],summary_en=selected['summary_en'],entries=entries,provenance='Europe PMC; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback.'))
     write('papers.json',canonical+papers)
     write('issues.json',issues)
@@ -240,11 +244,12 @@ def main(import_doi=None):
         if r['key'] in selected_keys:r['recommended']=True
     if not import_doi:write('candidates.json',pool)
     save_status('imported' if import_doi else 'generated' if papers else 'no_recommendations',retrieved=pool['retrieved'],candidates=candidate_count,analyzed=len(candidates),recommended=len(papers),partial=pool['partial'])
-    print(f'Archived {len(papers)} papers for {now}.')
+    print(f'Archived {len(papers)} papers for {issue_date}.')
 
 if __name__=='__main__':
     try:
-        main(os.environ.get('IMPORT_DOI','').strip() or None)
+        main(os.environ.get('IMPORT_DOI','').strip() or None,
+             weekly_slot=os.environ.get('DIGEST_WEEKLY_SLOT') == '1')
     except Exception:
         save_status('failed')
         raise
