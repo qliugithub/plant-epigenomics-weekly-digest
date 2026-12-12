@@ -462,5 +462,29 @@
       }
     ],
     "provenance": "Europe PMC; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
+  },
+  {
+    "date": "2026-12-11",
+    "entry_type": "weekly",
+    "summary": "本期从记录中选出两篇与果实及多组学工作较相关的补录：一篇报道海藻糖处理对樱桃番茄采后品质的影响，另一篇介绍植物单核RNA-seq的MF-PENS核提取方法。另有一篇植物胁迫记忆综述可作表观调控背景参考。所选记录均未提供辣椒22组织图谱数据；对辣椒成熟TF网络或表观组的联系均为研究启示，不能视作已验证结果。",
+    "summary_en": "This issue selects two relevant backfills: a study of trehalose treatment and postharvest quality in cherry tomato, and a plant single-nucleus RNA-seq extraction method, MF-PENS. A review of plant stress memory is included as background on epigenetic regulation. None of the selected records provides data from a 22-tissue pepper atlas; links to pepper ripening TF networks or epigenomes are research implications, not established findings.",
+    "entries": [
+      {
+        "paper_id": "paper-e4b8e62351f43121",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-d92e0129946fb94f",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-38ceed0e9d919932",
+        "revision": 1,
+        "priority": "背景参考"
+      }
+    ],
+    "provenance": "Europe PMC; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
   }
 ]

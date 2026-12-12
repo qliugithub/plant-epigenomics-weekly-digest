@@ -169,7 +169,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:16.002044+00:00",
+        "checked_at": "2026-12-12T05:56:38.178084+00:00",
         "source_url": "https://api.crossref.org/works?query.title=iCUT%26Tag-based+pan-fruit+epigenomic+profiling+identifies+recurrent+H3K9+acetylation+enrichment+during+fleshy+fruit+ripening&rows=1",
         "update_check": "completed"
       },
@@ -258,8 +258,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:42.649619+00:00",
-        "source_updated_at": "2026-11-16T12:05:36.265796",
+        "checked_at": "2026-12-12T05:52:48.748345+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7204867699",
         "doi": "10.1016/j.xplc.2026.102078",
         "cited_by_count": 1,
@@ -437,7 +437,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:17.385848+00:00",
+        "checked_at": "2026-12-12T05:56:39.588410+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.25.747117",
         "update_check": "completed"
       },
@@ -526,8 +526,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:42.887380+00:00",
-        "source_updated_at": "2026-11-26T09:34:50.682384",
+        "checked_at": "2026-12-12T05:52:48.816639+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7204246348",
         "doi": "10.64898/2026.08.25.747117",
         "cited_by_count": 2,
@@ -726,7 +726,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:18.577648+00:00",
+        "checked_at": "2026-12-12T05:56:39.764275+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag182",
         "update_check": "completed"
       },
@@ -815,8 +815,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:43.102468+00:00",
-        "source_updated_at": "2026-11-25T09:40:18.809321",
+        "checked_at": "2026-12-12T05:52:48.887179+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7164754159",
         "doi": "10.1093/plcell/koag182",
         "cited_by_count": 7,
@@ -975,9 +975,10 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:19.738112+00:00",
+        "checked_at": "2026-12-12T05:56:39.868724+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.14.744917",
-        "update_check": "completed"
+        "update_check": "unavailable",
+        "update_error": "HTTPError 429"
       },
       "novelty": "讨论植物 Fiber-seq 实验设计与分析陷阱，在单条 DNA 长分子上解析 ACR、核小体和 TF footprint。",
       "priority": "全文精读",
@@ -1105,7 +1106,7 @@
         "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/19/2026.08.14.744917.full.pdf",
         "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/19/2026.08.14.744917.full.pdf",
         "is_retracted": false,
-        "last_attempt_at": "2026-12-04T13:36:43.337663+00:00",
+        "last_attempt_at": "2026-12-12T05:52:48.948384+00:00",
         "last_error": "conflict"
       }
     },
@@ -1201,7 +1202,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:21.019247+00:00",
+        "checked_at": "2026-12-12T05:56:40.928494+00:00",
         "source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-75947-0",
         "update_check": "completed"
       },
@@ -1290,8 +1291,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:43.582554+00:00",
-        "source_updated_at": "2026-12-01T09:48:08.866793",
+        "checked_at": "2026-12-12T05:52:49.032213+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7172383872",
         "doi": "10.1038/s41467-026-75947-0",
         "cited_by_count": 3,
@@ -1470,7 +1471,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:22.160123+00:00",
+        "checked_at": "2026-12-12T05:56:41.297733+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.19.745791",
         "update_check": "completed"
       },
@@ -1559,8 +1560,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:43.823794+00:00",
-        "source_updated_at": "2026-11-25T09:40:18.809321",
+        "checked_at": "2026-12-12T05:52:49.093287+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7203826908",
         "doi": "10.64898/2026.08.19.745791",
         "cited_by_count": 2,
@@ -1747,7 +1748,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:23.273880+00:00",
+        "checked_at": "2026-12-12T05:56:41.417877+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.12.744101",
         "update_check": "completed"
       },
@@ -1836,8 +1837,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:44.049076+00:00",
-        "source_updated_at": "2026-11-24T14:10:38.155754",
+        "checked_at": "2026-12-12T05:52:49.177315+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7202349180",
         "doi": "10.64898/2026.08.12.744101",
         "cited_by_count": 0,
@@ -2016,7 +2017,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:24.374845+00:00",
+        "checked_at": "2026-12-12T05:56:41.647453+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.13.744595",
         "update_check": "completed"
       },
@@ -2105,8 +2106,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:44.278474+00:00",
-        "source_updated_at": "2026-11-25T09:40:18.809321",
+        "checked_at": "2026-12-12T05:52:49.232795+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7202363539",
         "doi": "10.64898/2026.08.13.744595",
         "cited_by_count": 0,
@@ -2248,7 +2249,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:25.442060+00:00",
+        "checked_at": "2026-12-12T05:56:42.931498+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fhr%2Fuhag076",
         "update_check": "completed",
         "history": [
@@ -2356,7 +2357,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:44.513027+00:00",
+        "checked_at": "2026-12-12T05:52:49.297402+00:00",
         "source_updated_at": "2026-11-29T10:15:13.290424",
         "id": "https://openalex.org/W7133733891",
         "doi": "10.1093/hr/uhag076",
@@ -2562,7 +2563,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:26.732880+00:00",
+        "checked_at": "2026-12-12T05:56:44.080115+00:00",
         "source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-73180-3",
         "update_check": "completed",
         "history": [
@@ -2659,8 +2660,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:44.794640+00:00",
-        "source_updated_at": "2026-12-01T09:48:08.866793",
+        "checked_at": "2026-12-12T05:52:49.381649+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7164880810",
         "doi": "10.1038/s41467-026-73180-3",
         "cited_by_count": 2,
@@ -2956,7 +2957,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:28.088917+00:00",
+        "checked_at": "2026-12-12T05:56:45.371400+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.07.22.740070",
         "update_check": "completed"
       },
@@ -3045,8 +3046,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:45.046119+00:00",
-        "source_updated_at": "2026-12-03T09:09:56.398399",
+        "checked_at": "2026-12-12T05:52:49.461969+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7170093169",
         "doi": "10.64898/2026.07.22.740070",
         "cited_by_count": 1,
@@ -3184,7 +3185,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:29.338668+00:00",
+        "checked_at": "2026-12-12T05:56:45.477323+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.07.15.738754",
         "update_check": "completed"
       },
@@ -3273,8 +3274,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:45.287655+00:00",
-        "source_updated_at": "2026-11-27T09:11:17.138145",
+        "checked_at": "2026-12-12T05:52:49.526657+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7169856371",
         "doi": "10.64898/2026.07.15.738754",
         "cited_by_count": 0,
@@ -3424,7 +3425,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:30.741411+00:00",
+        "checked_at": "2026-12-12T05:56:46.689189+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.07.09.737558",
         "update_check": "completed"
       },
@@ -3513,8 +3514,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:45.579054+00:00",
-        "source_updated_at": "2026-11-27T09:11:17.138145",
+        "checked_at": "2026-12-12T05:52:49.602056+00:00",
+        "source_updated_at": "2026-12-10T08:27:13.731797",
         "id": "https://openalex.org/W7167934589",
         "doi": "10.64898/2026.07.09.737558",
         "cited_by_count": 0,
@@ -3783,8 +3784,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:45.754412+00:00",
-        "source_updated_at": "2026-11-25T09:40:18.809321",
+        "checked_at": "2026-12-12T05:52:49.673955+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7170598721",
         "doi": "10.3390/plants15152266",
         "cited_by_count": 0,
@@ -3896,7 +3897,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:33.069828+00:00",
+        "checked_at": "2026-12-12T05:56:46.914503+00:00",
         "source_url": "https://api.crossref.org/works/10.3390%2Fplants15152266",
         "update_check": "completed"
       },
@@ -4019,8 +4020,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:45.916468+00:00",
-        "source_updated_at": "2026-11-22T12:46:00.618207",
+        "checked_at": "2026-12-12T05:52:49.759173+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7212121768",
         "doi": "10.1007/s00299-026-03965-9",
         "cited_by_count": 0,
@@ -4129,7 +4130,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:34.728805+00:00",
+        "checked_at": "2026-12-12T05:56:47.226758+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-03965-9",
         "update_check": "completed"
       },
@@ -4250,7 +4251,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:46.090990+00:00",
+        "checked_at": "2026-12-12T05:52:49.826550+00:00",
         "source_updated_at": "2026-11-29T10:15:13.290424",
         "id": "https://openalex.org/W7204174654",
         "doi": "10.1016/j.plaphy.2026.111692",
@@ -4350,7 +4351,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:36.151933+00:00",
+        "checked_at": "2026-12-12T05:56:48.415816+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.plaphy.2026.111692",
         "update_check": "completed"
       },
@@ -4473,8 +4474,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:46.320905+00:00",
-        "source_updated_at": "2026-11-25T09:40:18.809321",
+        "checked_at": "2026-12-12T05:52:49.888629+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7203636572",
         "doi": "10.3390/plants15162475",
         "cited_by_count": 0,
@@ -4545,7 +4546,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:37.371078+00:00",
+        "checked_at": "2026-12-12T05:56:49.832888+00:00",
         "source_url": "https://api.crossref.org/works/10.3390%2Fplants15162475",
         "update_check": "completed"
       },
@@ -4670,7 +4671,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:46.555116+00:00",
+        "checked_at": "2026-12-12T05:52:49.956093+00:00",
         "source_updated_at": "2026-11-25T09:40:18.809321",
         "id": "https://openalex.org/W7203840859",
         "doi": "10.1111/pce.70807",
@@ -4784,9 +4785,10 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:38.719134+00:00",
+        "checked_at": "2026-12-12T05:56:49.931386+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70807",
-        "update_check": "completed"
+        "update_check": "unavailable",
+        "update_error": "HTTPError 429"
       },
       "issues": [
         "2026-09-11"
@@ -4931,8 +4933,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:46.908445+00:00",
-        "source_updated_at": "2026-11-26T09:34:50.682384",
+        "checked_at": "2026-12-12T05:52:50.013619+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7204155339",
         "doi": "10.3389/fpls.2026.1916999",
         "cited_by_count": 0,
@@ -4985,7 +4987,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:39.938213+00:00",
+        "checked_at": "2026-12-12T05:56:51.063980+00:00",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.1916999",
         "update_check": "completed"
       },
@@ -5109,13 +5111,18 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:47.243088+00:00",
-        "source_updated_at": "2026-11-20T13:11:24.684918",
+        "checked_at": "2026-12-12T05:52:50.084383+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7208793033",
         "doi": "10.3390/plants15172715",
-        "cited_by_count": 0,
+        "cited_by_count": 1,
         "referenced_works_count": 225,
-        "counts_by_year": [],
+        "counts_by_year": [
+          {
+            "year": 2026,
+            "cited_by_count": 1
+          }
+        ],
         "authors": [
           {
             "name": "Vandana Thakur",
@@ -5225,11 +5232,6 @@
             "country": "IN"
           },
           {
-            "name": "Indian Council of Agricultural Research",
-            "url": "https://openalex.org/I179420787",
-            "country": "IN"
-          },
-          {
             "name": "Indian Agricultural Research Institute",
             "url": "https://openalex.org/I45509622",
             "country": "IN"
@@ -5312,7 +5314,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:40.918742+00:00",
+        "checked_at": "2026-12-12T05:56:51.354811+00:00",
         "source_url": "https://api.crossref.org/works/10.3390%2Fplants15172715",
         "update_check": "completed"
       },
@@ -5434,8 +5436,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:47.526305+00:00",
-        "source_updated_at": "2026-12-01T09:48:08.866793",
+        "checked_at": "2026-12-12T05:52:50.163491+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7204491876",
         "doi": "10.3390/plants15172620",
         "cited_by_count": 0,
@@ -5629,7 +5631,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:42.157657+00:00",
+        "checked_at": "2026-12-12T05:56:51.487029+00:00",
         "source_url": "https://api.crossref.org/works/10.3390%2Fplants15172620",
         "update_check": "completed"
       },
@@ -5754,8 +5756,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:47.863769+00:00",
-        "source_updated_at": "2026-12-04T08:57:22.847569",
+        "checked_at": "2026-12-12T05:52:50.229860+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7206191766",
         "doi": "10.1007/s00299-026-03960-0",
         "cited_by_count": 1,
@@ -5790,8 +5792,8 @@
             "country": "CN"
           },
           {
-            "name": "Ministry of Agriculture and Rural Affairs",
-            "url": "https://openalex.org/I4210151987",
+            "name": "Fruit Research Institute",
+            "url": "https://openalex.org/I4210126088",
             "country": "CN"
           },
           {
@@ -5832,7 +5834,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:43.247534+00:00",
+        "checked_at": "2026-12-12T05:56:52.618094+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-03960-0",
         "update_check": "completed"
       },
@@ -5962,8 +5964,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:48.033709+00:00",
-        "source_updated_at": "2026-11-21T10:27:49.728292",
+        "checked_at": "2026-12-12T05:52:50.295107+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7213498349",
         "doi": "10.64898/2026.09.15.751767",
         "cited_by_count": 0,
@@ -6035,7 +6037,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:44.095473+00:00",
+        "checked_at": "2026-12-12T05:56:52.801977+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.09.15.751767",
         "update_check": "completed",
         "history": [
@@ -6198,7 +6200,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:48.207174+00:00",
+        "checked_at": "2026-12-12T05:52:50.435330+00:00",
         "source_updated_at": "2026-11-30T10:53:49.223530",
         "id": "https://openalex.org/W7214329449",
         "doi": "10.21203/rs.3.rs-10699801/v1",
@@ -6379,7 +6381,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:46.712994+00:00",
+        "checked_at": "2026-12-12T05:56:54.177458+00:00",
         "source_url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-10699801%2Fv1",
         "update_check": "completed"
       },
@@ -6515,13 +6517,18 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:48.443649+00:00",
-        "source_updated_at": "2026-11-29T10:15:13.290424",
+        "checked_at": "2026-12-12T05:52:50.496543+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7214014298",
         "doi": "10.3390/cimb48090965",
-        "cited_by_count": 0,
+        "cited_by_count": 1,
         "referenced_works_count": 48,
-        "counts_by_year": [],
+        "counts_by_year": [
+          {
+            "year": 2026,
+            "cited_by_count": 1
+          }
+        ],
         "authors": [
           {
             "name": "Jingyi Lyu",
@@ -6642,7 +6649,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:47.620769+00:00",
+        "checked_at": "2026-12-12T05:56:54.258454+00:00",
         "source_url": "https://api.crossref.org/works/10.3390%2Fcimb48090965",
         "update_check": "completed"
       },
@@ -6779,8 +6786,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:48.665568+00:00",
-        "source_updated_at": "2026-11-22T12:46:00.618207",
+        "checked_at": "2026-12-12T05:52:50.557282+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7214210840",
         "doi": "10.1007/s00299-026-03981-9",
         "cited_by_count": 0,
@@ -6906,7 +6913,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:49.655268+00:00",
+        "checked_at": "2026-12-12T05:56:55.589346+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-03981-9",
         "update_check": "completed"
       },
@@ -7042,8 +7049,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:48.886754+00:00",
-        "source_updated_at": "2026-11-22T12:46:00.618207",
+        "checked_at": "2026-12-12T05:52:50.619602+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7214038376",
         "doi": "10.1007/s00425-026-05169-7",
         "cited_by_count": 0,
@@ -7128,7 +7135,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:51.867278+00:00",
+        "checked_at": "2026-12-12T05:56:56.706423+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00425-026-05169-7",
         "update_check": "completed"
       },
@@ -7241,7 +7248,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:49.301075+00:00",
+        "checked_at": "2026-12-12T05:52:50.677844+00:00",
         "source_updated_at": "2026-11-29T10:15:13.290424",
         "id": "https://openalex.org/W7167547493",
         "doi": "10.1039/d6np00009f",
@@ -7370,7 +7377,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:53.213650+00:00",
+        "checked_at": "2026-12-12T05:56:57.827434+00:00",
         "source_url": "https://api.crossref.org/works/10.1039%2Fd6np00009f",
         "update_check": "completed"
       },
@@ -7483,7 +7490,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:49.527956+00:00",
+        "checked_at": "2026-12-12T05:52:50.754406+00:00",
         "source_updated_at": "2026-12-01T09:48:08.866793",
         "id": "https://openalex.org/W7214073317",
         "doi": "10.1093/plcell/koag298",
@@ -7560,7 +7567,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:54.284487+00:00",
+        "checked_at": "2026-12-12T05:56:58.057806+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag298",
         "update_check": "completed"
       },
@@ -7696,7 +7703,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:49.771590+00:00",
+        "checked_at": "2026-12-12T05:52:50.833905+00:00",
         "source_updated_at": "2026-11-29T10:15:13.290424",
         "id": "https://openalex.org/W7160068250",
         "doi": "10.1093/hr/uhag181",
@@ -7869,7 +7876,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:55.370630+00:00",
+        "checked_at": "2026-12-12T05:56:59.591141+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fhr%2Fuhag181",
         "update_check": "completed"
       },
@@ -8005,8 +8012,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:50.093499+00:00",
-        "source_updated_at": "2026-11-27T09:11:17.138145",
+        "checked_at": "2026-12-12T05:52:50.928544+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7213536178",
         "doi": "10.1111/tpj.71129",
         "cited_by_count": 0,
@@ -8118,7 +8125,7 @@
         ],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:56.544214+00:00",
+        "checked_at": "2026-12-12T05:56:59.758272+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Ftpj.71129",
         "update_check": "completed"
       },
@@ -8254,8 +8261,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:50.319292+00:00",
-        "source_updated_at": "2026-11-22T12:46:00.618207",
+        "checked_at": "2026-12-12T05:52:50.990251+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7218709698",
         "doi": "10.1007/s00299-026-04002-5",
         "cited_by_count": 0,
@@ -8364,7 +8371,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:57.550388+00:00",
+        "checked_at": "2026-12-12T05:56:59.878185+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-04002-5",
         "update_check": "completed"
       },
@@ -8500,7 +8507,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:50.541152+00:00",
+        "checked_at": "2026-12-12T05:52:51.062238+00:00",
         "source_updated_at": "2026-11-29T10:15:13.290424",
         "id": "https://openalex.org/W7214434271",
         "doi": "10.1016/j.plantsci.2026.113473",
@@ -8631,7 +8638,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:58.510080+00:00",
+        "checked_at": "2026-12-12T05:57:00.961962+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.plantsci.2026.113473",
         "update_check": "completed"
       },
@@ -8767,7 +8774,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:50.873211+00:00",
+        "checked_at": "2026-12-12T05:52:51.138674+00:00",
         "source_updated_at": "2026-12-02T15:51:56.393564",
         "id": "https://openalex.org/W7223101067",
         "doi": "10.1111/pce.70978",
@@ -8880,7 +8887,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:39:59.381343+00:00",
+        "checked_at": "2026-12-12T05:57:01.049401+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70978",
         "update_check": "completed"
       },
@@ -9016,8 +9023,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:51.107823+00:00",
-        "source_updated_at": "2026-12-02T15:51:56.393564",
+        "checked_at": "2026-12-12T05:52:52.231430+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7144122856",
         "doi": "10.1007/s00299-026-04024-z",
         "cited_by_count": 1,
@@ -9081,9 +9088,10 @@
           }
         ],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:00.878354+00:00",
+        "checked_at": "2026-12-12T05:57:01.153273+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-04024-z",
-        "update_check": "completed"
+        "update_check": "unavailable",
+        "update_error": "HTTPError 429"
       },
       "issues": [
         "2026-10-23"
@@ -9217,7 +9225,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:51.408937+00:00",
+        "checked_at": "2026-12-12T05:52:52.298978+00:00",
         "source_updated_at": "2026-12-02T15:51:56.393564",
         "id": "https://openalex.org/W7221824106",
         "doi": "10.1111/pce.70979",
@@ -9289,9 +9297,10 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:03.291363+00:00",
+        "checked_at": "2026-12-12T05:57:02.256434+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70979",
-        "update_check": "completed"
+        "update_check": "unavailable",
+        "update_error": "HTTPError 429"
       },
       "issues": [
         "2026-10-23"
@@ -9424,8 +9433,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:51.663313+00:00",
-        "source_updated_at": "2026-11-20T13:11:24.684918",
+        "checked_at": "2026-12-12T05:52:52.369089+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7221616358",
         "doi": "10.1093/jxb/erag512",
         "cited_by_count": 0,
@@ -9532,7 +9541,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:06.543837+00:00",
+        "checked_at": "2026-12-12T05:57:03.307542+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fjxb%2Ferag512",
         "update_check": "completed",
         "history": [
@@ -9715,8 +9724,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:51.947165+00:00",
-        "source_updated_at": "2026-11-29T10:15:13.290424",
+        "checked_at": "2026-12-12T05:52:52.447203+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7221028613",
         "doi": "10.1111/pbi.70761",
         "cited_by_count": 0,
@@ -9946,7 +9955,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:07.928338+00:00",
+        "checked_at": "2026-12-12T05:57:03.648058+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpbi.70761",
         "update_check": "completed"
       },
@@ -10081,8 +10090,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:52.169991+00:00",
-        "source_updated_at": "2026-11-30T10:53:49.223530",
+        "checked_at": "2026-12-12T05:52:52.509147+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7223372600",
         "doi": "10.1007/s00122-026-05413-4",
         "cited_by_count": 0,
@@ -10180,7 +10189,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:09.111828+00:00",
+        "checked_at": "2026-12-12T05:57:03.907298+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00122-026-05413-4",
         "update_check": "completed"
       },
@@ -10316,8 +10325,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:52.397310+00:00",
-        "source_updated_at": "2026-11-30T10:53:49.223530",
+        "checked_at": "2026-12-12T05:52:52.591135+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7223443370",
         "doi": "10.1016/j.plantsci.2026.113544",
         "cited_by_count": 0,
@@ -10420,7 +10429,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:10.568690+00:00",
+        "checked_at": "2026-12-12T05:57:04.978066+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.plantsci.2026.113544",
         "update_check": "completed"
       },
@@ -10557,8 +10566,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:52.700390+00:00",
-        "source_updated_at": "2026-12-04T08:57:22.847569",
+        "checked_at": "2026-12-12T05:52:52.656475+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7224251713",
         "doi": "10.1111/nph.71672",
         "cited_by_count": 0,
@@ -10721,7 +10730,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:11.684332+00:00",
+        "checked_at": "2026-12-12T05:57:05.049279+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fnph.71672",
         "update_check": "completed"
       },
@@ -10857,7 +10866,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:52.922959+00:00",
+        "checked_at": "2026-12-12T05:52:52.737987+00:00",
         "source_updated_at": "2026-11-20T13:11:24.684918",
         "id": "https://openalex.org/W7225040716",
         "doi": "10.1002/advs.78518",
@@ -11029,7 +11038,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:12.869175+00:00",
+        "checked_at": "2026-12-12T05:57:06.150400+00:00",
         "source_url": "https://api.crossref.org/works/10.1002%2Fadvs.78518",
         "update_check": "completed"
       },
@@ -11165,8 +11174,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:53.153436+00:00",
-        "source_updated_at": "2026-11-29T10:15:13.290424",
+        "checked_at": "2026-12-12T05:52:52.813134+00:00",
+        "source_updated_at": "2026-12-09T08:50:49.936800",
         "id": "https://openalex.org/W7224134878",
         "doi": "10.1111/pbi.70782",
         "cited_by_count": 0,
@@ -11278,7 +11287,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:14.274029+00:00",
+        "checked_at": "2026-12-12T05:57:06.304450+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpbi.70782",
         "update_check": "completed"
       },
@@ -11391,12 +11400,12 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:53.320541+00:00",
-        "source_updated_at": "2026-11-30T10:53:49.223530",
+        "checked_at": "2026-12-12T05:52:52.877229+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7224757714",
         "doi": "10.1016/j.xplc.2026.102165",
         "cited_by_count": 0,
-        "referenced_works_count": 0,
+        "referenced_works_count": 165,
         "counts_by_year": [],
         "authors": [
           {
@@ -11506,14 +11515,14 @@
       "metadata": {
         "status": "matched",
         "bibliography": {
-          "title": "Multi-Layered Regulation of Anthocyanin Biosynthesis: Emerging Mechanisms and Implications for Nutritional and Stress-Resilient Crops",
+          "title": "Multi-layered regulation of anthocyanin biosynthesis: Emerging mechanisms and implications for nutritional and stress-resilient crops",
           "doi": "10.1016/j.xplc.2026.102165",
           "journal": "Plant Communications",
           "date": "2026-10",
           "authors": [
             {
-              "family": "Ahad Baig",
-              "given": "Mirza Muhammad"
+              "family": "Baig",
+              "given": "Mirza Muhammad Ahad"
             },
             {
               "family": "Abid",
@@ -11561,7 +11570,7 @@
             },
             {
               "family": "Qu",
-              "given": "Minnan"
+              "given": "Mingnan"
             },
             {
               "family": "Liang",
@@ -11573,9 +11582,80 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:16.036995+00:00",
+        "checked_at": "2026-12-12T05:57:07.667007+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.xplc.2026.102165",
-        "update_check": "completed"
+        "update_check": "completed",
+        "history": [
+          {
+            "at": "2026-12-04T13:40:16.036995+00:00",
+            "status": "matched",
+            "bibliography": {
+              "title": "Multi-Layered Regulation of Anthocyanin Biosynthesis: Emerging Mechanisms and Implications for Nutritional and Stress-Resilient Crops",
+              "doi": "10.1016/j.xplc.2026.102165",
+              "journal": "Plant Communications",
+              "date": "2026-10",
+              "authors": [
+                {
+                  "family": "Ahad Baig",
+                  "given": "Mirza Muhammad"
+                },
+                {
+                  "family": "Abid",
+                  "given": "Muhammad Ali"
+                },
+                {
+                  "family": "Liao",
+                  "given": "Zhaoyi"
+                },
+                {
+                  "family": "Zhou",
+                  "given": "Tao"
+                },
+                {
+                  "family": "Wang",
+                  "given": "Hongzhe"
+                },
+                {
+                  "family": "Zhou",
+                  "given": "Qi"
+                },
+                {
+                  "family": "Li",
+                  "given": "Yanyan"
+                },
+                {
+                  "family": "Wen",
+                  "given": "Ting"
+                },
+                {
+                  "family": "Malik",
+                  "given": "Waqas"
+                },
+                {
+                  "family": "Meng",
+                  "given": "Zhigang"
+                },
+                {
+                  "family": "Wang",
+                  "given": "Yuan"
+                },
+                {
+                  "family": "Guo",
+                  "given": "Sandui"
+                },
+                {
+                  "family": "Qu",
+                  "given": "Minnan"
+                },
+                {
+                  "family": "Liang",
+                  "given": "Chengzhen"
+                }
+              ],
+              "type": "journal-article"
+            }
+          }
+        ]
       },
       "issues": [
         "2026-11-06"
@@ -11710,7 +11790,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:53.657712+00:00",
+        "checked_at": "2026-12-12T05:52:52.941772+00:00",
         "source_updated_at": "2026-12-04T08:57:22.847569",
         "id": "https://openalex.org/W7225702329",
         "doi": "10.1111/pce.71044",
@@ -11856,7 +11936,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:17.394685+00:00",
+        "checked_at": "2026-12-12T05:57:08.742620+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpce.71044",
         "update_check": "completed"
       },
@@ -11969,8 +12049,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:53.906053+00:00",
-        "source_updated_at": "2026-11-25T09:40:18.809321",
+        "checked_at": "2026-12-12T05:52:53.001887+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7223180826",
         "doi": "10.3389/fpls.2026.1926954",
         "cited_by_count": 0,
@@ -12110,7 +12190,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:18.822508+00:00",
+        "checked_at": "2026-12-12T05:57:08.824084+00:00",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.1926954",
         "update_check": "completed"
       },
@@ -12223,8 +12303,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:54.158460+00:00",
-        "source_updated_at": "2026-12-03T09:09:56.398399",
+        "checked_at": "2026-12-12T05:52:53.058058+00:00",
+        "source_updated_at": "2026-12-10T08:27:13.731797",
         "id": "https://openalex.org/W7222933457",
         "doi": "10.1016/j.plaphy.2026.111851",
         "cited_by_count": 0,
@@ -12377,7 +12457,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:20.055797+00:00",
+        "checked_at": "2026-12-12T05:57:10.047302+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.plaphy.2026.111851",
         "update_check": "completed"
       },
@@ -12490,8 +12570,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:54.393801+00:00",
-        "source_updated_at": "2026-11-21T10:27:49.728292",
+        "checked_at": "2026-12-12T05:52:53.127746+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7223153727",
         "doi": "10.3389/fgeed.2026.1927877",
         "cited_by_count": 0,
@@ -12529,9 +12609,10 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:21.421362+00:00",
+        "checked_at": "2026-12-12T05:57:11.215255+00:00",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffgeed.2026.1927877",
-        "update_check": "completed"
+        "update_check": "unavailable",
+        "update_error": "HTTPError 429"
       },
       "issues": [
         "2026-11-13"
@@ -12642,8 +12723,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:54.760865+00:00",
-        "source_updated_at": "2026-11-29T10:15:13.290424",
+        "checked_at": "2026-12-12T05:52:53.216919+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7223016123",
         "doi": "10.3389/fpls.2026.1945830",
         "cited_by_count": 0,
@@ -12737,7 +12818,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:22.715672+00:00",
+        "checked_at": "2026-12-12T05:57:12.267868+00:00",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.1945830",
         "update_check": "completed"
       },
@@ -12874,7 +12955,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:54.975245+00:00",
+        "checked_at": "2026-12-12T05:52:53.305072+00:00",
         "source_updated_at": "2026-11-30T10:53:49.223530",
         "id": "https://openalex.org/W7234570746",
         "doi": "10.1016/j.plaphy.2026.111974",
@@ -12933,7 +13014,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:24.213162+00:00",
+        "checked_at": "2026-12-12T05:57:12.319244+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.plaphy.2026.111974",
         "update_check": "completed"
       },
@@ -13046,8 +13127,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:55.258947+00:00",
-        "source_updated_at": "2026-12-02T15:51:56.393564",
+        "checked_at": "2026-12-12T05:52:53.381131+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W4416589464",
         "doi": "10.1038/s42003-026-11289-3",
         "cited_by_count": 0,
@@ -13256,7 +13337,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:25.401211+00:00",
+        "checked_at": "2026-12-12T05:57:12.396821+00:00",
         "source_url": "https://api.crossref.org/works/10.1038%2Fs42003-026-11289-3",
         "update_check": "completed"
       },
@@ -13393,7 +13474,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:55.482280+00:00",
+        "checked_at": "2026-12-12T05:52:53.446780+00:00",
         "source_updated_at": "2026-11-20T13:11:24.684918",
         "id": "https://openalex.org/W7225328522",
         "doi": "10.1093/plphys/kiag823",
@@ -13515,7 +13596,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:26.883406+00:00",
+        "checked_at": "2026-12-12T05:57:13.485479+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fplphys%2Fkiag823",
         "update_check": "completed"
       },
@@ -13651,7 +13732,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:55.646124+00:00",
+        "checked_at": "2026-12-12T05:52:53.514733+00:00",
         "source_updated_at": "2026-11-24T14:10:38.155754",
         "id": "https://openalex.org/W7237365182",
         "doi": "10.1093/plcell/koag364",
@@ -13759,9 +13840,10 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:28.509253+00:00",
+        "checked_at": "2026-12-12T05:57:13.572200+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag364",
-        "update_check": "completed"
+        "update_check": "unavailable",
+        "update_error": "HTTPError 429"
       },
       "issues": [
         "2026-11-27"
@@ -13872,7 +13954,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:55.879486+00:00",
+        "checked_at": "2026-12-12T05:52:53.592110+00:00",
         "source_updated_at": "2026-11-26T09:34:50.682384",
         "id": "https://openalex.org/W7238797936",
         "doi": "10.21203/rs.3.rs-11317447/v1",
@@ -13976,7 +14058,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:29.984983+00:00",
+        "checked_at": "2026-12-12T05:57:14.620664+00:00",
         "source_url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-11317447%2Fv1",
         "update_check": "completed"
       },
@@ -14115,7 +14197,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:56.208768+00:00",
+        "checked_at": "2026-12-12T05:52:53.657561+00:00",
         "source_updated_at": "2026-12-02T15:51:56.393564",
         "id": "https://openalex.org/W7171790036",
         "doi": "10.1093/jxb/erag385",
@@ -14298,7 +14380,7 @@
         ],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:31.263376+00:00",
+        "checked_at": "2026-12-12T05:57:14.738981+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fjxb%2Ferag385",
         "update_check": "completed"
       },
@@ -14411,12 +14493,12 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:56.441076+00:00",
-        "source_updated_at": "2026-11-26T09:34:50.682384",
+        "checked_at": "2026-12-12T05:52:53.741181+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7225186094",
         "doi": "10.3389/fpls.2026.2003849",
         "cited_by_count": 0,
-        "referenced_works_count": 96,
+        "referenced_works_count": 97,
         "counts_by_year": [],
         "authors": [
           {
@@ -14502,7 +14584,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:32.412301+00:00",
+        "checked_at": "2026-12-12T05:57:15.838216+00:00",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.2003849",
         "update_check": "completed"
       },
@@ -14639,8 +14721,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:56.654935+00:00",
-        "source_updated_at": "2026-11-24T14:10:38.155754",
+        "checked_at": "2026-12-12T05:52:53.898916+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7237343630",
         "doi": "10.1093/plcell/koag367",
         "cited_by_count": 0,
@@ -14740,6 +14822,11 @@
             "country": "CN"
           },
           {
+            "name": "Research Institute of Subtropical Foresty",
+            "url": "https://openalex.org/I4210161772",
+            "country": "CN"
+          },
+          {
             "name": "Institute of Vegetables and Flowers",
             "url": "https://openalex.org/I4210119469",
             "country": "CN"
@@ -14830,7 +14917,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:33.732586+00:00",
+        "checked_at": "2026-12-12T05:57:16.011950+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag367",
         "update_check": "completed"
       },
@@ -14966,8 +15053,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:57.002792+00:00",
-        "source_updated_at": "2026-12-03T09:09:56.398399",
+        "checked_at": "2026-12-12T05:52:53.963013+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7235547879",
         "doi": "10.3389/fmicb.2026.1956208",
         "cited_by_count": 0,
@@ -15107,7 +15194,7 @@
           }
         ],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:36.794305+00:00",
+        "checked_at": "2026-12-12T05:57:17.164366+00:00",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffmicb.2026.1956208",
         "update_check": "completed"
       },
@@ -15220,8 +15307,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:57.319624+00:00",
-        "source_updated_at": "2026-12-04T08:57:22.847569",
+        "checked_at": "2026-12-12T05:52:54.119122+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7165899379",
         "doi": "10.3390/plants15223632",
         "cited_by_count": 0,
@@ -15348,7 +15435,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:37.916211+00:00",
+        "checked_at": "2026-12-12T05:57:17.256258+00:00",
         "source_url": "https://api.crossref.org/works/10.3390%2Fplants15223632",
         "update_check": "completed"
       },
@@ -15461,7 +15548,7 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-04T13:36:57.491408+00:00",
+        "checked_at": "2026-12-12T05:52:54.186933+00:00",
         "source_updated_at": "2026-12-04T08:57:22.847569",
         "id": "https://openalex.org/W7080229062",
         "doi": "10.1111/pce.71094",
@@ -15605,7 +15692,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-04T13:40:39.281079+00:00",
+        "checked_at": "2026-12-12T05:57:18.400860+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpce.71094",
         "update_check": "completed"
       },
@@ -16456,6 +16543,785 @@
       },
       "issues": [
         "2026-12-08"
+      ],
+      "related_papers": []
+    },
+    {
+      "title": "Integrated multi-omics uncovers the mechanism of trehalose in shelf life extension and quality improvement of postharvest cherry tomato fruits.",
+      "date": "2026-11-15",
+      "journal": "Food research international (Ottawa, Ont.)",
+      "kind": "期刊记录（审稿状态请核对原文）",
+      "url": "https://doi.org/10.1016/j.foodres.2026.121239",
+      "priority": "快速浏览",
+      "tags": [
+        "番茄",
+        "采后",
+        "果实成熟",
+        "多组学",
+        "果实品质"
+      ],
+      "heading": "【补录】樱桃番茄海藻糖处理延缓采后衰老，并兼顾多项品质指标",
+      "sections": [
+        {
+          "label": "真正的新发现",
+          "text": "摘要报告，在所测试的海藻糖浓度中，10%处理使樱桃番茄果实着色和软化延迟、腐烂发生率降低，较对照延长货架期7天。处理还与可溶性固形物和抗坏血酸增加、挥发物谱改善相关。",
+          "kind": "reported"
+        },
+        {
+          "label": "机制或方法上的关键点",
+          "text": "研究先比较不同浓度处理，再对选定的10%处理进行转录组和代谢组分析；摘要称其抑制乙烯生成、乙烯信号及细胞壁修饰相关基因，并改变若干香气相关成分。摘要未提供具体基因符号、表观组测定或足以证明这些分子变化是品质效应必要原因的证据。",
+          "kind": "reported"
+        },
+        {
+          "label": "与你的辣椒研究关系",
+          "text": "这是番茄采后处理而非辣椒成熟遗传机制研究，可为辣椒果实采后品质试验提供候选处理思路；将结果迁移到辣椒属于研究启示，尚未验证。对辣椒成熟TF网络而言，可把乙烯、细胞壁和色素变化作为待检验的关联层，而不能据此指定辣椒调控因子。",
+          "kind": "application"
+        },
+        {
+          "label": "对22组织图谱的具体启示",
+          "text": "可在图谱中将果实发育或成熟阶段的RNA-seq与ATAC-seq、H3K4me1/H3K4me3/H3K27ac/H3K27me3 CUT&Tag及WGBS分层整合，观察乙烯、细胞壁和色素相关候选模块是否具有组织或阶段特异的调控信号。该研究本身没有这些表观组数据，且其采后处理设计不能替代辣椒发育期取样。",
+          "kind": "application"
+        },
+        {
+          "label": "需要注意",
+          "text": "摘要仅说明10%处理在该樱桃番茄试验条件下表现最突出，不能推断其他果实或辣椒也有相同最适浓度或效果。转录和代谢变化支持处理响应的组学关联，但摘要没有报告具体基因、遗传验证或辣椒成熟TF网络。",
+          "kind": "limitation"
+        },
+        {
+          "label": "建议优先看",
+          "text": "先看不同处理浓度的品质与腐烂结果、10%处理的货架期比较，再看转录组和代谢组所报告的乙烯、细胞壁及挥发物变化。重点核对处理条件与品质终点之间的对应关系；摘要没有提供可据以指定的图号。",
+          "kind": "reading"
+        }
+      ],
+      "classification": {
+        "species": [],
+        "process": [],
+        "regulation": [],
+        "methods": [],
+        "evidence_type": [],
+        "article_type": []
+      },
+      "translations": {
+        "en": {
+          "heading": "【Backfill】Trehalose treatment delays postharvest deterioration in cherry tomato while maintaining several quality measures",
+          "sections": [
+            {
+              "label": "What is new",
+              "text": "The abstract reports that, among the trehalose concentrations tested, 10% treatment delayed coloration and softening, reduced decay incidence, and extended shelf life by 7 days compared with the control. Treatment was also associated with increased soluble solids and ascorbic acid and an improved volatile profile."
+            },
+            {
+              "label": "Mechanistic or methodological key point",
+              "text": "The study first compared treatments at different concentrations, then used transcriptomic and metabolomic analyses for the selected 10% treatment; the abstract says it suppressed genes related to ethylene production, ethylene signaling, and cell-wall modification, and altered several aroma-related compounds. The abstract does not provide specific gene symbols or epigenomic measurements, or evidence sufficient to show that these molecular changes are necessary causes of the quality effects."
+            },
+            {
+              "label": "Relevance to pepper research",
+              "text": "This is a postharvest treatment study in tomato, not a study of pepper ripening genetics, and may provide a candidate treatment idea for postharvest pepper-quality trials; transfer to pepper is a research implication and remains untested. For a pepper ripening TF network, ethylene, cell-wall, and pigment changes could be treated as layers to test for associations, but the study does not identify pepper regulators."
+            },
+            {
+              "label": "Implications for the 22-tissue atlas",
+              "text": "The atlas could integrate RNA-seq from fruit development or ripening stages with ATAC-seq, CUT&Tag for H3K4me1/H3K4me3/H3K27ac/H3K27me3, and WGBS to examine whether candidate ethylene, cell-wall, and pigment modules have tissue- or stage-specific regulatory signals. This study itself has no such epigenomic data, and its postharvest treatment design cannot substitute for pepper developmental-stage sampling."
+            },
+            {
+              "label": "Limitations",
+              "text": "The abstract only reports that 10% treatment performed best under the conditions of this cherry tomato experiment; it does not establish the same optimal concentration or effect in other fruits or pepper. Transcriptomic and metabolomic changes support associations with the treatment response, but the abstract reports no specific genes, genetic validation, or pepper ripening TF network."
+            },
+            {
+              "label": "What to read first",
+              "text": "First inspect the quality and decay results across treatment concentrations, the shelf-life comparison for the 10% treatment, and then the reported ethylene, cell-wall, and volatile changes in the transcriptomic and metabolomic analyses. Focus on how treatment conditions correspond to quality endpoints; the abstract does not provide figure numbers that can be specified."
+            }
+          ]
+        }
+      },
+      "journal_club": {
+        "traits": [
+          "fruit_quality"
+        ],
+        "kind": "transfer",
+        "origin": "literature",
+        "conservation": "unverified",
+        "zh": {
+          "goal": "改善辣椒采后果实品质，重点考察延缓软化、着色变化和腐烂，同时保持营养与风味指标。",
+          "strategy_results": "原研究对象为樱桃番茄；摘要报告10%海藻糖处理较对照延长货架期7天，并延缓着色和软化、降低腐烂，且可溶性固形物、抗坏血酸及挥发物谱有所改善。",
+          "pepper_basis": "番茄与辣椒均为茄科果实作物，采后品质终点可供比较；但摘要未提供相关基因的辣椒同源性、旁系同源关系或辣椒处理功能证据。",
+          "engineering_outcome": "可将采后海藻糖处理作为辣椒品质改良的候选处理进行验证，预期可能延缓品质衰退；该效果在辣椒中尚未测试，也不是已证实的基因工程结果。",
+          "tradeoffs_metrics": "需评估果面或风味改变、处理成本及不同成熟度下的效果；以货架期、腐烂率、硬度、色度、可溶性固形物、抗坏血酸和挥发物指标衡量成效。",
+          "next_step": "先做小规模辣椒果实处理比较，确认处理是否可行以及品质和腐烂终点是否出现一致响应。"
+        },
+        "en": {
+          "goal": "Improve postharvest pepper fruit quality, focusing on delayed softening, changes in coloration, and decay while maintaining nutritional and flavor measures.",
+          "strategy_results": "The source study used cherry tomato; the abstract reports that 10% trehalose treatment extended shelf life by 7 days compared with the control, delayed coloration and softening, reduced decay, and improved soluble solids, ascorbic acid, and the volatile profile.",
+          "pepper_basis": "Tomato and pepper are both Solanaceae fruit crops, so their postharvest quality endpoints can be compared; however, the abstract provides no evidence on pepper orthology, paralogy, or function of relevant genes, nor on treatment effects in pepper.",
+          "engineering_outcome": "Postharvest trehalose treatment could be tested as a candidate approach to improve pepper quality, with delayed quality decline as a possible outcome; this has not been tested in pepper and is not an established genetic-engineering result.",
+          "tradeoffs_metrics": "Assess possible changes to fruit surface or flavor, treatment cost, and effects across maturity stages; measure shelf life, decay rate, firmness, color, soluble solids, ascorbic acid, and volatile compounds.",
+          "next_step": "First conduct a small-scale comparison of treated pepper fruits to determine whether the treatment is workable and whether quality and decay endpoints respond consistently."
+        }
+      },
+      "doi": "10.1016/j.foodres.2026.121239",
+      "evidence": {
+        "source_type": "abstract",
+        "reading_depth": "仅摘要",
+        "verification": "待核验",
+        "classification_status": "由摘要自动归类，待核验",
+        "source_url": "https://doi.org/10.1016/j.foodres.2026.121239",
+        "retrieved_at": "2026-12-12T05:52:48.122697+00:00",
+        "abstract": "Postharvest storage of cherry tomato fruits is challenging because extending shelf life often compromises nutritional and flavor quality. Trehalose, a natural food-grade disaccharide, has emerged as a promising postharvest regulator. Here, trehalose treatments (5%, 10%, 15%, and 20%) were applied to cherry tomato fruits stored at room temperature to evaluate their effects on ripening and quality. 10% trehalose showed the most pronounced delay in fruit coloration and the lowest decay incidence among the concentrations tested, extending shelf life by 7 days compared with the control while reducing decay and improving fruit quality; thus, it was selected for transcriptomic and metabolomic analyses. Trehalose delayed fruit coloration and softening and suppressed climacteric ethylene production by downregulating key ripening regulators, ethylene biosynthesis and signaling genes, and cell wall-modifying genes. Meanwhile, trehalose increased soluble solids and ascorbic acid and improved volatile profiles by promoting carotenoid-derived aroma compounds while reducing methyl salicylate, highlighting its potential as a natural postharvest preservative for cherry tomato fruits.",
+        "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+      },
+      "id": "paper-e4b8e62351f43121",
+      "gene_evidence": {
+        "status": "not_reported",
+        "scope": "abstract",
+        "rows": []
+      },
+      "entry_type": "backfill",
+      "revision": 1,
+      "openalex": {
+        "status": "matched",
+        "match_method": "doi_title",
+        "checked_at": "2026-12-12T05:52:54.303293+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
+        "id": "https://openalex.org/W7233545627",
+        "doi": "10.1016/j.foodres.2026.121239",
+        "cited_by_count": 0,
+        "referenced_works_count": 24,
+        "counts_by_year": [],
+        "authors": [
+          {
+            "name": "Fanliang Meng",
+            "url": "https://openalex.org/A5043493237",
+            "orcid": null
+          },
+          {
+            "name": "Jiaxin Yang",
+            "url": "https://openalex.org/A5162129096",
+            "orcid": null
+          },
+          {
+            "name": "Yuxin Chen",
+            "url": "https://openalex.org/A5162122364",
+            "orcid": null
+          },
+          {
+            "name": "Yanting Zhao",
+            "url": "https://openalex.org/A5162110039",
+            "orcid": null
+          },
+          {
+            "name": "Jiayao Lin",
+            "url": "https://openalex.org/A5045247279",
+            "orcid": null
+          },
+          {
+            "name": "刘丽红",
+            "url": "https://openalex.org/A5062858601",
+            "orcid": null
+          },
+          {
+            "name": "Qiaomei Wang",
+            "url": "https://openalex.org/A5162149608",
+            "orcid": null
+          }
+        ],
+        "institutions": [
+          {
+            "name": "Zhejiang University",
+            "url": "https://openalex.org/I76130692",
+            "country": "CN"
+          },
+          {
+            "name": "ZheJiang Academy of Agricultural Sciences",
+            "url": "https://openalex.org/I4210126939",
+            "country": "CN"
+          },
+          {
+            "name": "Hangzhou Academy of Agricultural Sciences",
+            "url": "https://openalex.org/I4210123679",
+            "country": "CN"
+          }
+        ],
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "pdf_url": null,
+        "is_retracted": false
+      },
+      "metadata": {
+        "status": "matched",
+        "bibliography": {
+          "title": "Integrated multi-omics uncovers the mechanism of trehalose in shelf life extension and quality improvement of postharvest cherry tomato fruits",
+          "doi": "10.1016/j.foodres.2026.121239",
+          "journal": "Food Research International",
+          "date": "2027-01",
+          "authors": [
+            {
+              "family": "Meng",
+              "given": "Fanliang"
+            },
+            {
+              "family": "Yang",
+              "given": "Jiaxin"
+            },
+            {
+              "family": "Chen",
+              "given": "Yuxin"
+            },
+            {
+              "family": "Zhao",
+              "given": "Yanting"
+            },
+            {
+              "family": "Lin",
+              "given": "Jiayao"
+            },
+            {
+              "family": "Liu",
+              "given": "Lihong"
+            },
+            {
+              "family": "Wang",
+              "given": "Qiaomei"
+            }
+          ],
+          "type": "journal-article"
+        },
+        "differences": [],
+        "relations": [],
+        "updates": [],
+        "checked_at": "2026-12-12T05:57:18.526101+00:00",
+        "source_url": "https://api.crossref.org/works/10.1016%2Fj.foodres.2026.121239",
+        "update_check": "completed"
+      },
+      "issues": [
+        "2026-12-11"
+      ],
+      "related_papers": []
+    },
+    {
+      "title": "MF-PENS: An Efficient and Versatile Nuclear Extraction Method for Plant Single-cell Sequencing.",
+      "date": "2026-11-19",
+      "journal": "Genomics, proteomics & bioinformatics",
+      "kind": "期刊记录（审稿状态请核对原文）",
+      "url": "https://doi.org/10.1093/gpbjnl/qzag113",
+      "priority": "快速浏览",
+      "tags": [
+        "方法",
+        "单核RNA-seq",
+        "番茄果实",
+        "多物种植物"
+      ],
+      "heading": "【补录】MF-PENS以甲醇固定和Percoll富集改进植物单核RNA-seq核制备",
+      "sections": [
+        {
+          "label": "真正的新发现",
+          "text": "摘要介绍MF-PENS，即甲醇固定并结合Percoll富集的细胞核制备与分选策略，并称其在水稻、豆类材料及番茄果实等样本中得到验证。作者报告该方法可减少RNA泄漏，并提升基因捕获、细胞簇聚和细胞类型注释表现。",
+          "kind": "reported"
+        },
+        {
+          "label": "机制或方法上的关键点",
+          "text": "该方法面向植物细胞壁和复杂代谢物造成的细胞核制备困难，摘要强调其无需荧光激活细胞核分选（FANS）。这是单核RNA-seq制样和性能评估方法，不是对染色质调控机制的生物学发现；摘要没有给出具体性能数值。",
+          "kind": "reported"
+        },
+        {
+          "label": "与你的辣椒研究关系",
+          "text": "番茄果实被列为验证样本，因此该方法可作为辣椒果实或其他难处理组织尝试单核转录组的参考。辣椒中的核回收率、组织适用性和批次稳定性均待验证，不能据摘要认定它已适用于辣椒。",
+          "kind": "application"
+        },
+        {
+          "label": "对22组织图谱的具体启示",
+          "text": "若22组织中部分组织难以获得完整细胞，可研究启用单核RNA-seq补充细胞类型分辨率，并将细胞核分群结果与组织整体RNA-seq对照。该方法本身不测ATAC-seq、H3K4me1/H3K4me3/H3K27ac/H3K27me3 CUT&Tag或WGBS；这些图谱层仍需独立建库与质量评估。",
+          "kind": "application"
+        },
+        {
+          "label": "需要注意",
+          "text": "摘要只报告水稻、豆类样本和番茄果实等验证范围，没有说明辣椒验证，也未提供可直接比较的详细组织清单或数值。单核RNA表达数据不等同于ATAC或组蛋白标记数据，不能单独推断成熟TF网络的调控因果关系。",
+          "kind": "limitation"
+        },
+        {
+          "label": "建议优先看",
+          "text": "先看方法的核提取与富集逻辑、与常规方案的比较指标，以及番茄果实样本的验证内容。再核对作者如何评估RNA泄漏、基因捕获和细胞类型注释；摘要没有提供可指定的图号。",
+          "kind": "reading"
+        }
+      ],
+      "classification": {
+        "species": [],
+        "process": [],
+        "regulation": [],
+        "methods": [],
+        "evidence_type": [],
+        "article_type": []
+      },
+      "translations": {
+        "en": {
+          "heading": "【Backfill】MF-PENS improves plant single-nucleus RNA-seq nuclei preparation using methanol fixation and Percoll enrichment",
+          "sections": [
+            {
+              "label": "What is new",
+              "text": "The abstract presents MF-PENS, a nuclei preparation and sorting strategy combining methanol fixation with Percoll enrichment, and says it was validated in samples including rice, legumes, and tomato fruits. The authors report that the method reduces RNA leakage and improves gene capture, cell clustering, and cell-type annotation."
+            },
+            {
+              "label": "Mechanistic or methodological key point",
+              "text": "The method addresses difficulties in nuclei preparation caused by plant cell walls and complex metabolites, and the abstract emphasizes that it does not require fluorescence-activated nuclei sorting (FANS). This is a sample-preparation and performance-evaluation method for single-nucleus RNA-seq, not a biological discovery about chromatin regulation; the abstract does not provide specific performance values."
+            },
+            {
+              "label": "Relevance to pepper research",
+              "text": "Tomato fruit is listed among the validation samples, so the method may be a reference for attempting single-nucleus transcriptomics in pepper fruits or other difficult tissues. Nuclei recovery, tissue suitability, and batch consistency in pepper remain to be tested; the abstract does not establish that it is already suitable for pepper."
+            },
+            {
+              "label": "Implications for the 22-tissue atlas",
+              "text": "If intact cells are difficult to obtain from some of the 22 tissues, single-nucleus RNA-seq could be investigated as a way to add cell-type resolution, with nuclear clusters compared against bulk tissue RNA-seq. The method itself does not measure ATAC-seq, CUT&Tag for H3K4me1/H3K4me3/H3K27ac/H3K27me3, or WGBS; these atlas layers still require independent library preparation and quality assessment."
+            },
+            {
+              "label": "Limitations",
+              "text": "The abstract reports validation in rice, legume samples, and tomato fruit, but does not mention pepper validation or provide a detailed tissue list or values for direct comparison. Single-nucleus RNA expression data are not equivalent to ATAC or histone-mark data and cannot by themselves establish causal regulation in a ripening TF network."
+            },
+            {
+              "label": "What to read first",
+              "text": "First inspect the nuclei extraction and enrichment rationale, the comparison metrics against conventional methods, and the validation in tomato fruit. Then check how the authors assessed RNA leakage, gene capture, and cell-type annotation; the abstract does not provide figure numbers that can be specified."
+            }
+          ]
+        }
+      },
+      "journal_club": null,
+      "doi": "10.1093/gpbjnl/qzag113",
+      "evidence": {
+        "source_type": "abstract",
+        "reading_depth": "仅摘要",
+        "verification": "待核验",
+        "classification_status": "由摘要自动归类，待核验",
+        "source_url": "https://doi.org/10.1093/gpbjnl/qzag113",
+        "retrieved_at": "2026-12-12T05:52:48.122768+00:00",
+        "abstract": "The widespread adoption of single-cell transcriptomics in plants remains constrained by the challenges of isolating high-quality nuclei from tissues with rigid cell walls and complex metabolomes. Here, we present methanol fixation and percoll-enriched nuclei sorting (MF-PENS), a robust strategy designed to tackle these limitations. Distinct from conventional protocols, MF-PENS circumvents the need for fluorescence activated nuclei sorting (FANS) and effectively reduces RNA leakage, consistently yielding high-quality single-nucleus RNA sequencing (snRNA-seq) data. MF-PENS has been validated across various plant tissues, including fresh and frozen rice roots and leaves, as well as recalcitrant samples such as soybean root nodules, soybean seeds, and tomato fruits. Benchmarking results demonstrate that MF-PENS significantly enhances gene capture efficiency, cell clustering performance, and cell type annotation accuracy. With its broad applicability and superior performance, MF-PENS represents a robust and versatile tool for plant single-cell research, facilitating deeper insights into plant development and biological processes.",
+        "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+      },
+      "id": "paper-d92e0129946fb94f",
+      "gene_evidence": {
+        "status": "not_reported",
+        "scope": "abstract",
+        "rows": []
+      },
+      "entry_type": "backfill",
+      "revision": 1,
+      "openalex": {
+        "status": "matched",
+        "match_method": "doi_title",
+        "checked_at": "2026-12-12T05:52:54.377321+00:00",
+        "source_updated_at": "2026-12-10T08:27:13.731797",
+        "id": "https://openalex.org/W4408426124",
+        "doi": "10.1093/gpbjnl/qzag113",
+        "cited_by_count": 2,
+        "referenced_works_count": 82,
+        "counts_by_year": [
+          {
+            "year": 2026,
+            "cited_by_count": 1
+          },
+          {
+            "year": 2025,
+            "cited_by_count": 1
+          }
+        ],
+        "authors": [
+          {
+            "name": "Lin Du",
+            "url": null,
+            "orcid": "https://orcid.org/0009-0006-7669-5728"
+          },
+          {
+            "name": "Qing Liu",
+            "url": "https://openalex.org/A5042845292",
+            "orcid": "https://orcid.org/0000-0003-3173-9492"
+          },
+          {
+            "name": "Hongling Zhou",
+            "url": "https://openalex.org/A5101065576",
+            "orcid": "https://orcid.org/0000-0001-8379-4333"
+          },
+          {
+            "name": "Mengyue Zhao",
+            "url": "https://openalex.org/A5084340265",
+            "orcid": "https://orcid.org/0000-0003-2097-9896"
+          },
+          {
+            "name": "Fuyan Liu",
+            "url": "https://openalex.org/A5101494057",
+            "orcid": "https://orcid.org/0000-0002-9905-7052"
+          },
+          {
+            "name": "Tong Cheng",
+            "url": "https://openalex.org/A5104047344",
+            "orcid": "https://orcid.org/0009-0001-2154-4096"
+          },
+          {
+            "name": "Mengjiao Zhang",
+            "url": "https://openalex.org/A5009795328",
+            "orcid": "https://orcid.org/0009-0007-5487-1230"
+          },
+          {
+            "name": "Hao Yu",
+            "url": "https://openalex.org/A5143209089",
+            "orcid": "https://orcid.org/0000-0002-9778-8855"
+          },
+          {
+            "name": "Zhe Liang",
+            "url": "https://openalex.org/A5101046988",
+            "orcid": "https://orcid.org/0000-0001-6872-6463"
+          },
+          {
+            "name": "Jingmin Kang",
+            "url": "https://openalex.org/A5020191914",
+            "orcid": "https://orcid.org/0009-0006-5901-5268"
+          }
+        ],
+        "institutions": [
+          {
+            "name": "University of Chinese Academy of Sciences",
+            "url": "https://openalex.org/I4210165038",
+            "country": "CN"
+          },
+          {
+            "name": "Hebei Agricultural University",
+            "url": "https://openalex.org/I108160477",
+            "country": "CN"
+          },
+          {
+            "name": "Agricultural Genomics Institute at Shenzhen",
+            "url": "https://openalex.org/I4210088191",
+            "country": "CN"
+          },
+          {
+            "name": "Chinese Academy of Agricultural Sciences",
+            "url": "https://openalex.org/I4210138501",
+            "country": "CN"
+          },
+          {
+            "name": "Ministry of Agriculture and Rural Affairs",
+            "url": "https://openalex.org/I4210151987",
+            "country": "CN"
+          },
+          {
+            "name": "Chinese Academy of Sciences",
+            "url": "https://openalex.org/I19820366",
+            "country": "CN"
+          },
+          {
+            "name": "Institute of Genetics and Developmental Biology",
+            "url": "https://openalex.org/I4210124606",
+            "country": "CN"
+          },
+          {
+            "name": "Biotechnology Research Institute",
+            "url": "https://openalex.org/I4210167153",
+            "country": "CN"
+          },
+          {
+            "name": "Yangzhou University",
+            "url": "https://openalex.org/I78978612",
+            "country": "CN"
+          },
+          {
+            "name": "Temasek Life Sciences Laboratory",
+            "url": "https://openalex.org/I162266279",
+            "country": "SG"
+          },
+          {
+            "name": "National University of Singapore",
+            "url": "https://openalex.org/I165932596",
+            "country": "SG"
+          },
+          {
+            "name": "Anhui Agricultural University",
+            "url": "https://openalex.org/I140221134",
+            "country": "CN"
+          }
+        ],
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://doi.org/10.1093/gpbjnl/qzag113",
+        "pdf_url": null,
+        "is_retracted": false
+      },
+      "metadata": {
+        "status": "matched",
+        "bibliography": {
+          "title": "MF-PENS: An Efficient and Versatile Nuclear Extraction Method for Plant Single-cell Sequencing",
+          "doi": "10.1093/gpbjnl/qzag113",
+          "journal": "Genomics, Proteomics & Bioinformatics",
+          "date": "2026-11-19",
+          "authors": [
+            {
+              "family": "Du",
+              "given": "Lin"
+            },
+            {
+              "family": "Liu",
+              "given": "Qing"
+            },
+            {
+              "family": "Zhou",
+              "given": "Hongling"
+            },
+            {
+              "family": "Zhao",
+              "given": "Mengyue"
+            },
+            {
+              "family": "Liu",
+              "given": "Fuyan"
+            },
+            {
+              "family": "Tong",
+              "given": "Cheng"
+            },
+            {
+              "family": "Zhang",
+              "given": "Mengjiao"
+            },
+            {
+              "family": "Yu",
+              "given": "Hao"
+            },
+            {
+              "family": "Liang",
+              "given": "Zhe"
+            },
+            {
+              "family": "Kang",
+              "given": "Jing-Min"
+            }
+          ],
+          "type": "journal-article"
+        },
+        "differences": [],
+        "relations": [],
+        "updates": [],
+        "checked_at": "2026-12-12T05:57:19.638544+00:00",
+        "source_url": "https://api.crossref.org/works/10.1093%2Fgpbjnl%2Fqzag113",
+        "update_check": "completed"
+      },
+      "issues": [
+        "2026-12-11"
+      ],
+      "related_papers": []
+    },
+    {
+      "title": "Stress memory and adaptive intelligence in plants from signaling networks to crop improvement under climate change.",
+      "date": "2026-11-15",
+      "journal": "Plant science : an international journal of experimental plant biology",
+      "kind": "期刊记录（审稿状态请核对原文）",
+      "url": "https://doi.org/10.1016/j.plantsci.2026.113596",
+      "priority": "背景参考",
+      "tags": [
+        "胁迫响应",
+        "DNA甲基化",
+        "染色质重塑",
+        "综述"
+      ],
+      "heading": "【补录】植物胁迫记忆综述梳理表观层、信号网络与作物转化的主要缺口",
+      "sections": [
+        {
+          "label": "真正的新发现",
+          "text": "这是一篇综述，不是新的单一物种实验。摘要归纳胁迫记忆可能涉及DNA甲基化、染色质重塑、组蛋白翻译后修饰和非编码RNA，并指出因果关系、跨代稳定性及从实验室到农业应用的转化仍是主要难题。",
+          "kind": "reported"
+        },
+        {
+          "label": "机制或方法上的关键点",
+          "text": "综述把胁迫后的持续或增强表达模式、激素与其他快速信号、代谢调整和表观层联系起来，并讨论多组学、CRISPR/dCas9靶向表观编辑及机器学习等研究方向。摘要未提供某一具体作物、位点或编辑实验的结果，因此不能把这些方向当作已验证的作物改良方案。",
+          "kind": "reported"
+        },
+        {
+          "label": "与你的辣椒研究关系",
+          "text": "可用作辣椒胁迫响应与成熟调控交叉研究的概念背景，帮助提出重复胁迫前后比较的假设；但摘要没有辣椒数据，也没有果实成熟TF网络的直接证据。将胁迫记忆机制纳入辣椒果实或其他组织研究，应标为待验证。",
+          "kind": "application"
+        },
+        {
+          "label": "对22组织图谱的具体启示",
+          "text": "研究启示是将组织与处理条件作为分层因素，联合RNA-seq、ATAC-seq、H3K4me1/H3K4me3/H3K27ac/H3K27me3 CUT&Tag及WGBS，考察重复胁迫下表达、开放染色质、组蛋白标记和甲基化是否共同变化。现有摘要并未提供这种辣椒图谱，也未证明跨组织或跨代的因果调控。",
+          "kind": "application"
+        },
+        {
+          "label": "需要注意",
+          "text": "文中论点来自综述所汇总的广泛植物研究，不能直接视为辣椒中特定机制或稳定遗传的证据。摘要明确提示表观变化与表型之间的因果性、跨代记忆稳定性和田间实用性尚待解决；其所提工具是研究方向而非本文实验方法。",
+          "kind": "limitation"
+        },
+        {
+          "label": "建议优先看",
+          "text": "优先看胁迫记忆的不同持续表达模式、DNA甲基化与组蛋白/染色质层的证据边界，以及作者提出的多环境验证和适合度权衡问题。阅读时区分综述归纳的已有证据与作者提出的转化方向；摘要没有提供可指定的图号。",
+          "kind": "reading"
+        }
+      ],
+      "classification": {
+        "species": [],
+        "process": [],
+        "regulation": [],
+        "methods": [],
+        "evidence_type": [],
+        "article_type": []
+      },
+      "translations": {
+        "en": {
+          "heading": "【Backfill】Review of plant stress memory outlines epigenetic layers, signaling networks, and key gaps in crop translation",
+          "sections": [
+            {
+              "label": "What is new",
+              "text": "This is a review, not a new experiment in a single species. The abstract synthesizes evidence that stress memory may involve DNA methylation, chromatin remodeling, post-translational histone modifications, and non-coding RNAs, and identifies causal relationships, transgenerational stability, and translation from laboratory to agriculture as major challenges."
+            },
+            {
+              "label": "Mechanistic or methodological key point",
+              "text": "The review connects sustained or enhanced expression patterns after stress with hormonal and other rapid signals, metabolic adjustments, and epigenetic layers, and discusses multi-omics, CRISPR/dCas9-targeted epigenome editing, and machine learning as research directions. The abstract gives no result from a specific crop, locus, or editing experiment, so these directions should not be treated as validated crop-improvement strategies."
+            },
+            {
+              "label": "Relevance to pepper research",
+              "text": "The review can serve as conceptual background for studies at the intersection of pepper stress responses and ripening regulation, including hypotheses comparing conditions before and after repeated stress; however, the abstract contains no pepper data or direct evidence about a fruit-ripening TF network. Incorporating stress-memory mechanisms into studies of pepper fruits or other tissues should be labeled as requiring validation."
+            },
+            {
+              "label": "Implications for the 22-tissue atlas",
+              "text": "A research implication is to stratify by tissue and treatment condition and jointly analyze RNA-seq, ATAC-seq, CUT&Tag for H3K4me1/H3K4me3/H3K27ac/H3K27me3, and WGBS to examine whether expression, chromatin accessibility, histone marks, and methylation change together under repeated stress. The abstract does not provide such a pepper atlas or establish causal regulation across tissues or generations."
+            },
+            {
+              "label": "Limitations",
+              "text": "The review's arguments draw on studies across plants and should not be treated as evidence for a specific mechanism or stable inheritance in pepper. The abstract explicitly identifies causality between epigenetic changes and phenotypes, stability of transgenerational memory, and field applicability as unresolved; the tools it discusses are research directions rather than methods used in this review."
+            },
+            {
+              "label": "What to read first",
+              "text": "Prioritize the different sustained expression patterns in stress memory, the boundaries of evidence for DNA methylation and histone/chromatin layers, and the authors' discussion of multi-environment validation and fitness trade-offs. Distinguish evidence summarized from previous studies from the authors' proposed translational directions; the abstract does not provide figure numbers that can be specified."
+            }
+          ]
+        }
+      },
+      "journal_club": null,
+      "doi": "10.1016/j.plantsci.2026.113596",
+      "evidence": {
+        "source_type": "abstract",
+        "reading_depth": "仅摘要",
+        "verification": "待核验",
+        "classification_status": "由摘要自动归类，待核验",
+        "source_url": "https://doi.org/10.1016/j.plantsci.2026.113596",
+        "retrieved_at": "2026-12-12T05:52:48.122804+00:00",
+        "abstract": "Plants, as sessile organisms, have evolved sophisticated decentralized signaling networks that enable perception, integration, and memory of environmental stresses despite lacking a nervous system. This review examines current understanding of plant intelligence, stress memory, and adaptive plasticity, highlighting how these processes enhance survival and productivity under increasingly variable climates. Key mechanisms include sensory receptors for diverse stimuli, rapid signaling via calcium, reactive oxygen species (ROS), electrical, and hydraulic waves, and extensive hormonal crosstalk Abscisic acid (ABA), Jasmonic acid (JA), Salicylic acid (SA), Ethylene (E). Stress memory operates through epigenetic modifications (DNA methylation, histone changes, chromatin remodeling), transcriptional reprogramming (Type I sustained and Type II hyper-induced patterns), and metabolic adjustments that create primed states for faster responses upon recurrent stress. These processes underpin cross-tolerance, systemic acquired resistance (SAR), induced systemic resistance (ISR), and transgenerational inheritance. In crops, priming, microbiome recruitment, and phenotypic plasticity, such as root foraging, shade avoidance, improve resilience to combined abiotic and biotic stresses. Advances in multi-omics, AI-driven phenomics, and systems biology are accelerating the identification of memory-associated genes and regulatory networks. Translational strategies such as seed priming, CRISPR-based editing, and epigenetic-informed breeding offer promising tools for developing climate-resilient varieties with enhanced yield stability. Integrating stress memory and adaptive intelligence concepts offers a comprehensive framework for sustainable agriculture. Future research should prioritize multi-environment field validation, quantification of fitness trade-offs, and integration of multi-stress networks to translate these mechanisms into robust crop improvement strategies.",
+        "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+      },
+      "id": "paper-38ceed0e9d919932",
+      "gene_evidence": {
+        "status": "not_reported",
+        "scope": "abstract",
+        "rows": []
+      },
+      "entry_type": "backfill",
+      "revision": 1,
+      "openalex": {
+        "status": "matched",
+        "match_method": "doi_title",
+        "checked_at": "2026-12-12T05:52:54.438486+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
+        "id": "https://openalex.org/W7233542088",
+        "doi": "10.1016/j.plantsci.2026.113596",
+        "cited_by_count": 0,
+        "referenced_works_count": 179,
+        "counts_by_year": [],
+        "authors": [
+          {
+            "name": "Jyoti Chauhan",
+            "url": "https://openalex.org/A5009642161",
+            "orcid": "https://orcid.org/0000-0002-7115-1709"
+          },
+          {
+            "name": "Partha Pratim Behera",
+            "url": "https://openalex.org/A5012023187",
+            "orcid": "https://orcid.org/0000-0001-5050-5400"
+          },
+          {
+            "name": "Rintu Jha",
+            "url": "https://openalex.org/A5008083418",
+            "orcid": null
+          },
+          {
+            "name": "Amit Singh Rana",
+            "url": "https://openalex.org/A5056841809",
+            "orcid": "https://orcid.org/0000-0002-2792-0961"
+          },
+          {
+            "name": "Rajesh Kumar Singhal",
+            "url": "https://openalex.org/A5050299591",
+            "orcid": "https://orcid.org/0000-0003-2685-6299"
+          },
+          {
+            "name": "Shahid Ahmed",
+            "url": "https://openalex.org/A5162117796",
+            "orcid": null
+          },
+          {
+            "name": "Masochon Zimik",
+            "url": "https://openalex.org/A5055916923",
+            "orcid": "https://orcid.org/0009-0009-3570-1003"
+          }
+        ],
+        "institutions": [
+          {
+            "name": "Indian Grassland and Fodder Research Institute",
+            "url": "https://openalex.org/I1296611117",
+            "country": "IN"
+          },
+          {
+            "name": "Indian Council of Agricultural Research",
+            "url": "https://openalex.org/I179420787",
+            "country": "IN"
+          }
+        ],
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "pdf_url": null,
+        "is_retracted": false
+      },
+      "metadata": {
+        "status": "matched",
+        "bibliography": {
+          "title": "Stress memory and adaptive intelligence in plants from signaling networks to crop improvement under climate change",
+          "doi": "10.1016/j.plantsci.2026.113596",
+          "journal": "Plant Science",
+          "date": "2027-02",
+          "authors": [
+            {
+              "family": "Chauhan",
+              "given": "Jyoti"
+            },
+            {
+              "family": "Behera",
+              "given": "Partha Pratim"
+            },
+            {
+              "family": "Jha",
+              "given": "Rintu"
+            },
+            {
+              "family": "Rana",
+              "given": "Amit"
+            },
+            {
+              "family": "Singhal",
+              "given": "Rajesh Kumar"
+            },
+            {
+              "family": "Ahmed",
+              "given": "Shahid"
+            },
+            {
+              "family": "Zimik",
+              "given": "Masochon"
+            }
+          ],
+          "type": "journal-article"
+        },
+        "differences": [],
+        "relations": [],
+        "updates": [],
+        "checked_at": "2026-12-12T05:57:20.790477+00:00",
+        "source_url": "https://api.crossref.org/works/10.1016%2Fj.plantsci.2026.113596",
+        "update_check": "unavailable",
+        "update_error": "HTTPError 429"
+      },
+      "issues": [
+        "2026-12-11"
       ],
       "related_papers": []
     }

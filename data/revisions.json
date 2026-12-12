@@ -7326,5 +7326,336 @@
         }
       }
     }
+  ],
+  "paper-e4b8e62351f43121": [
+    {
+      "version": 1,
+      "at": "2026-12-12T05:52:48.127526+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "3361399d602bc15739459f7de6653a216d9c97ac9899a0c947b869bee4f20f72",
+      "content": {
+        "title": "Integrated multi-omics uncovers the mechanism of trehalose in shelf life extension and quality improvement of postharvest cherry tomato fruits.",
+        "heading": "【补录】樱桃番茄海藻糖处理延缓采后衰老，并兼顾多项品质指标",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "摘要报告，在所测试的海藻糖浓度中，10%处理使樱桃番茄果实着色和软化延迟、腐烂发生率降低，较对照延长货架期7天。处理还与可溶性固形物和抗坏血酸增加、挥发物谱改善相关。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究先比较不同浓度处理，再对选定的10%处理进行转录组和代谢组分析；摘要称其抑制乙烯生成、乙烯信号及细胞壁修饰相关基因，并改变若干香气相关成分。摘要未提供具体基因符号、表观组测定或足以证明这些分子变化是品质效应必要原因的证据。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是番茄采后处理而非辣椒成熟遗传机制研究，可为辣椒果实采后品质试验提供候选处理思路；将结果迁移到辣椒属于研究启示，尚未验证。对辣椒成熟TF网络而言，可把乙烯、细胞壁和色素变化作为待检验的关联层，而不能据此指定辣椒调控因子。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "可在图谱中将果实发育或成熟阶段的RNA-seq与ATAC-seq、H3K4me1/H3K4me3/H3K27ac/H3K27me3 CUT&Tag及WGBS分层整合，观察乙烯、细胞壁和色素相关候选模块是否具有组织或阶段特异的调控信号。该研究本身没有这些表观组数据，且其采后处理设计不能替代辣椒发育期取样。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要仅说明10%处理在该樱桃番茄试验条件下表现最突出，不能推断其他果实或辣椒也有相同最适浓度或效果。转录和代谢变化支持处理响应的组学关联，但摘要没有报告具体基因、遗传验证或辣椒成熟TF网络。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先看不同处理浓度的品质与腐烂结果、10%处理的货架期比较，再看转录组和代谢组所报告的乙烯、细胞壁及挥发物变化。重点核对处理条件与品质终点之间的对应关系；摘要没有提供可据以指定的图号。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "【Backfill】Trehalose treatment delays postharvest deterioration in cherry tomato while maintaining several quality measures",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The abstract reports that, among the trehalose concentrations tested, 10% treatment delayed coloration and softening, reduced decay incidence, and extended shelf life by 7 days compared with the control. Treatment was also associated with increased soluble solids and ascorbic acid and an improved volatile profile."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study first compared treatments at different concentrations, then used transcriptomic and metabolomic analyses for the selected 10% treatment; the abstract says it suppressed genes related to ethylene production, ethylene signaling, and cell-wall modification, and altered several aroma-related compounds. The abstract does not provide specific gene symbols or epigenomic measurements, or evidence sufficient to show that these molecular changes are necessary causes of the quality effects."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This is a postharvest treatment study in tomato, not a study of pepper ripening genetics, and may provide a candidate treatment idea for postharvest pepper-quality trials; transfer to pepper is a research implication and remains untested. For a pepper ripening TF network, ethylene, cell-wall, and pigment changes could be treated as layers to test for associations, but the study does not identify pepper regulators."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "The atlas could integrate RNA-seq from fruit development or ripening stages with ATAC-seq, CUT&Tag for H3K4me1/H3K4me3/H3K27ac/H3K27me3, and WGBS to examine whether candidate ethylene, cell-wall, and pigment modules have tissue- or stage-specific regulatory signals. This study itself has no such epigenomic data, and its postharvest treatment design cannot substitute for pepper developmental-stage sampling."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract only reports that 10% treatment performed best under the conditions of this cherry tomato experiment; it does not establish the same optimal concentration or effect in other fruits or pepper. Transcriptomic and metabolomic changes support associations with the treatment response, but the abstract reports no specific genes, genetic validation, or pepper ripening TF network."
+              },
+              {
+                "label": "What to read first",
+                "text": "First inspect the quality and decay results across treatment concentrations, the shelf-life comparison for the 10% treatment, and then the reported ethylene, cell-wall, and volatile changes in the transcriptomic and metabolomic analyses. Focus on how treatment conditions correspond to quality endpoints; the abstract does not provide figure numbers that can be specified."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-15",
+        "journal": "Food research international (Ottawa, Ont.)",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1016/j.foodres.2026.121239",
+        "doi": "10.1016/j.foodres.2026.121239",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "采后",
+          "果实成熟",
+          "多组学",
+          "果实品质"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1016/j.foodres.2026.121239",
+          "retrieved_at": "2026-12-12T05:52:48.122697+00:00",
+          "abstract": "Postharvest storage of cherry tomato fruits is challenging because extending shelf life often compromises nutritional and flavor quality. Trehalose, a natural food-grade disaccharide, has emerged as a promising postharvest regulator. Here, trehalose treatments (5%, 10%, 15%, and 20%) were applied to cherry tomato fruits stored at room temperature to evaluate their effects on ripening and quality. 10% trehalose showed the most pronounced delay in fruit coloration and the lowest decay incidence among the concentrations tested, extending shelf life by 7 days compared with the control while reducing decay and improving fruit quality; thus, it was selected for transcriptomic and metabolomic analyses. Trehalose delayed fruit coloration and softening and suppressed climacteric ethylene production by downregulating key ripening regulators, ethylene biosynthesis and signaling genes, and cell wall-modifying genes. Meanwhile, trehalose increased soluble solids and ascorbic acid and improved volatile profiles by promoting carotenoid-derived aroma compounds while reducing methyl salicylate, highlighting its potential as a natural postharvest preservative for cherry tomato fruits.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "not_reported",
+          "scope": "abstract",
+          "rows": []
+        }
+      }
+    }
+  ],
+  "paper-d92e0129946fb94f": [
+    {
+      "version": 1,
+      "at": "2026-12-12T05:52:48.139421+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "1494462e320e56c1a77e0a8ea64b90cbbb8cd5b2efe13111213dba1233f9da56",
+      "content": {
+        "title": "MF-PENS: An Efficient and Versatile Nuclear Extraction Method for Plant Single-cell Sequencing.",
+        "heading": "【补录】MF-PENS以甲醇固定和Percoll富集改进植物单核RNA-seq核制备",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "摘要介绍MF-PENS，即甲醇固定并结合Percoll富集的细胞核制备与分选策略，并称其在水稻、豆类材料及番茄果实等样本中得到验证。作者报告该方法可减少RNA泄漏，并提升基因捕获、细胞簇聚和细胞类型注释表现。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "该方法面向植物细胞壁和复杂代谢物造成的细胞核制备困难，摘要强调其无需荧光激活细胞核分选（FANS）。这是单核RNA-seq制样和性能评估方法，不是对染色质调控机制的生物学发现；摘要没有给出具体性能数值。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "番茄果实被列为验证样本，因此该方法可作为辣椒果实或其他难处理组织尝试单核转录组的参考。辣椒中的核回收率、组织适用性和批次稳定性均待验证，不能据摘要认定它已适用于辣椒。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "若22组织中部分组织难以获得完整细胞，可研究启用单核RNA-seq补充细胞类型分辨率，并将细胞核分群结果与组织整体RNA-seq对照。该方法本身不测ATAC-seq、H3K4me1/H3K4me3/H3K27ac/H3K27me3 CUT&Tag或WGBS；这些图谱层仍需独立建库与质量评估。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要只报告水稻、豆类样本和番茄果实等验证范围，没有说明辣椒验证，也未提供可直接比较的详细组织清单或数值。单核RNA表达数据不等同于ATAC或组蛋白标记数据，不能单独推断成熟TF网络的调控因果关系。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先看方法的核提取与富集逻辑、与常规方案的比较指标，以及番茄果实样本的验证内容。再核对作者如何评估RNA泄漏、基因捕获和细胞类型注释；摘要没有提供可指定的图号。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "【Backfill】MF-PENS improves plant single-nucleus RNA-seq nuclei preparation using methanol fixation and Percoll enrichment",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The abstract presents MF-PENS, a nuclei preparation and sorting strategy combining methanol fixation with Percoll enrichment, and says it was validated in samples including rice, legumes, and tomato fruits. The authors report that the method reduces RNA leakage and improves gene capture, cell clustering, and cell-type annotation."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The method addresses difficulties in nuclei preparation caused by plant cell walls and complex metabolites, and the abstract emphasizes that it does not require fluorescence-activated nuclei sorting (FANS). This is a sample-preparation and performance-evaluation method for single-nucleus RNA-seq, not a biological discovery about chromatin regulation; the abstract does not provide specific performance values."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "Tomato fruit is listed among the validation samples, so the method may be a reference for attempting single-nucleus transcriptomics in pepper fruits or other difficult tissues. Nuclei recovery, tissue suitability, and batch consistency in pepper remain to be tested; the abstract does not establish that it is already suitable for pepper."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "If intact cells are difficult to obtain from some of the 22 tissues, single-nucleus RNA-seq could be investigated as a way to add cell-type resolution, with nuclear clusters compared against bulk tissue RNA-seq. The method itself does not measure ATAC-seq, CUT&Tag for H3K4me1/H3K4me3/H3K27ac/H3K27me3, or WGBS; these atlas layers still require independent library preparation and quality assessment."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract reports validation in rice, legume samples, and tomato fruit, but does not mention pepper validation or provide a detailed tissue list or values for direct comparison. Single-nucleus RNA expression data are not equivalent to ATAC or histone-mark data and cannot by themselves establish causal regulation in a ripening TF network."
+              },
+              {
+                "label": "What to read first",
+                "text": "First inspect the nuclei extraction and enrichment rationale, the comparison metrics against conventional methods, and the validation in tomato fruit. Then check how the authors assessed RNA leakage, gene capture, and cell-type annotation; the abstract does not provide figure numbers that can be specified."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-19",
+        "journal": "Genomics, proteomics & bioinformatics",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/gpbjnl/qzag113",
+        "doi": "10.1093/gpbjnl/qzag113",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "方法",
+          "单核RNA-seq",
+          "番茄果实",
+          "多物种植物"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/gpbjnl/qzag113",
+          "retrieved_at": "2026-12-12T05:52:48.122768+00:00",
+          "abstract": "The widespread adoption of single-cell transcriptomics in plants remains constrained by the challenges of isolating high-quality nuclei from tissues with rigid cell walls and complex metabolomes. Here, we present methanol fixation and percoll-enriched nuclei sorting (MF-PENS), a robust strategy designed to tackle these limitations. Distinct from conventional protocols, MF-PENS circumvents the need for fluorescence activated nuclei sorting (FANS) and effectively reduces RNA leakage, consistently yielding high-quality single-nucleus RNA sequencing (snRNA-seq) data. MF-PENS has been validated across various plant tissues, including fresh and frozen rice roots and leaves, as well as recalcitrant samples such as soybean root nodules, soybean seeds, and tomato fruits. Benchmarking results demonstrate that MF-PENS significantly enhances gene capture efficiency, cell clustering performance, and cell type annotation accuracy. With its broad applicability and superior performance, MF-PENS represents a robust and versatile tool for plant single-cell research, facilitating deeper insights into plant development and biological processes.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "not_reported",
+          "scope": "abstract",
+          "rows": []
+        }
+      }
+    }
+  ],
+  "paper-38ceed0e9d919932": [
+    {
+      "version": 1,
+      "at": "2026-12-12T05:52:48.150827+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "ac7a216fe6409be72548aedb27fae04bf1c8d293d05a32158783cef31e10f370",
+      "content": {
+        "title": "Stress memory and adaptive intelligence in plants from signaling networks to crop improvement under climate change.",
+        "heading": "【补录】植物胁迫记忆综述梳理表观层、信号网络与作物转化的主要缺口",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "这是一篇综述，不是新的单一物种实验。摘要归纳胁迫记忆可能涉及DNA甲基化、染色质重塑、组蛋白翻译后修饰和非编码RNA，并指出因果关系、跨代稳定性及从实验室到农业应用的转化仍是主要难题。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "综述把胁迫后的持续或增强表达模式、激素与其他快速信号、代谢调整和表观层联系起来，并讨论多组学、CRISPR/dCas9靶向表观编辑及机器学习等研究方向。摘要未提供某一具体作物、位点或编辑实验的结果，因此不能把这些方向当作已验证的作物改良方案。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "可用作辣椒胁迫响应与成熟调控交叉研究的概念背景，帮助提出重复胁迫前后比较的假设；但摘要没有辣椒数据，也没有果实成熟TF网络的直接证据。将胁迫记忆机制纳入辣椒果实或其他组织研究，应标为待验证。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示是将组织与处理条件作为分层因素，联合RNA-seq、ATAC-seq、H3K4me1/H3K4me3/H3K27ac/H3K27me3 CUT&Tag及WGBS，考察重复胁迫下表达、开放染色质、组蛋白标记和甲基化是否共同变化。现有摘要并未提供这种辣椒图谱，也未证明跨组织或跨代的因果调控。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "文中论点来自综述所汇总的广泛植物研究，不能直接视为辣椒中特定机制或稳定遗传的证据。摘要明确提示表观变化与表型之间的因果性、跨代记忆稳定性和田间实用性尚待解决；其所提工具是研究方向而非本文实验方法。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先看胁迫记忆的不同持续表达模式、DNA甲基化与组蛋白/染色质层的证据边界，以及作者提出的多环境验证和适合度权衡问题。阅读时区分综述归纳的已有证据与作者提出的转化方向；摘要没有提供可指定的图号。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "【Backfill】Review of plant stress memory outlines epigenetic layers, signaling networks, and key gaps in crop translation",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "This is a review, not a new experiment in a single species. The abstract synthesizes evidence that stress memory may involve DNA methylation, chromatin remodeling, post-translational histone modifications, and non-coding RNAs, and identifies causal relationships, transgenerational stability, and translation from laboratory to agriculture as major challenges."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The review connects sustained or enhanced expression patterns after stress with hormonal and other rapid signals, metabolic adjustments, and epigenetic layers, and discusses multi-omics, CRISPR/dCas9-targeted epigenome editing, and machine learning as research directions. The abstract gives no result from a specific crop, locus, or editing experiment, so these directions should not be treated as validated crop-improvement strategies."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "The review can serve as conceptual background for studies at the intersection of pepper stress responses and ripening regulation, including hypotheses comparing conditions before and after repeated stress; however, the abstract contains no pepper data or direct evidence about a fruit-ripening TF network. Incorporating stress-memory mechanisms into studies of pepper fruits or other tissues should be labeled as requiring validation."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "A research implication is to stratify by tissue and treatment condition and jointly analyze RNA-seq, ATAC-seq, CUT&Tag for H3K4me1/H3K4me3/H3K27ac/H3K27me3, and WGBS to examine whether expression, chromatin accessibility, histone marks, and methylation change together under repeated stress. The abstract does not provide such a pepper atlas or establish causal regulation across tissues or generations."
+              },
+              {
+                "label": "Limitations",
+                "text": "The review's arguments draw on studies across plants and should not be treated as evidence for a specific mechanism or stable inheritance in pepper. The abstract explicitly identifies causality between epigenetic changes and phenotypes, stability of transgenerational memory, and field applicability as unresolved; the tools it discusses are research directions rather than methods used in this review."
+              },
+              {
+                "label": "What to read first",
+                "text": "Prioritize the different sustained expression patterns in stress memory, the boundaries of evidence for DNA methylation and histone/chromatin layers, and the authors' discussion of multi-environment validation and fitness trade-offs. Distinguish evidence summarized from previous studies from the authors' proposed translational directions; the abstract does not provide figure numbers that can be specified."
+              }
+            ]
+          }
+        },
+        "priority": "背景参考",
+        "date": "2026-11-15",
+        "journal": "Plant science : an international journal of experimental plant biology",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1016/j.plantsci.2026.113596",
+        "doi": "10.1016/j.plantsci.2026.113596",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "胁迫响应",
+          "DNA甲基化",
+          "染色质重塑",
+          "综述"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1016/j.plantsci.2026.113596",
+          "retrieved_at": "2026-12-12T05:52:48.122804+00:00",
+          "abstract": "Plants, as sessile organisms, have evolved sophisticated decentralized signaling networks that enable perception, integration, and memory of environmental stresses despite lacking a nervous system. This review examines current understanding of plant intelligence, stress memory, and adaptive plasticity, highlighting how these processes enhance survival and productivity under increasingly variable climates. Key mechanisms include sensory receptors for diverse stimuli, rapid signaling via calcium, reactive oxygen species (ROS), electrical, and hydraulic waves, and extensive hormonal crosstalk Abscisic acid (ABA), Jasmonic acid (JA), Salicylic acid (SA), Ethylene (E). Stress memory operates through epigenetic modifications (DNA methylation, histone changes, chromatin remodeling), transcriptional reprogramming (Type I sustained and Type II hyper-induced patterns), and metabolic adjustments that create primed states for faster responses upon recurrent stress. These processes underpin cross-tolerance, systemic acquired resistance (SAR), induced systemic resistance (ISR), and transgenerational inheritance. In crops, priming, microbiome recruitment, and phenotypic plasticity, such as root foraging, shade avoidance, improve resilience to combined abiotic and biotic stresses. Advances in multi-omics, AI-driven phenomics, and systems biology are accelerating the identification of memory-associated genes and regulatory networks. Translational strategies such as seed priming, CRISPR-based editing, and epigenetic-informed breeding offer promising tools for developing climate-resilient varieties with enhanced yield stability. Integrating stress memory and adaptive intelligence concepts offers a comprehensive framework for sustainable agriculture. Future research should prioritize multi-environment field validation, quantification of fitness trade-offs, and integration of multi-stress networks to translate these mechanisms into robust crop improvement strategies.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "not_reported",
+          "scope": "abstract",
+          "rows": []
+        }
+      }
+    }
   ]
 }
