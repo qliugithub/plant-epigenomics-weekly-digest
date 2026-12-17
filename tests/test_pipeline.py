@@ -91,3 +91,12 @@ u.add_gene_evidence([(record,{'gene_rows':[{**gene,'source':'abstract'}]},paper)
 assert paper['gene_evidence']['scope']=='abstract' and paper['gene_evidence']['status']=='found'
 assert 'figure' not in paper['gene_evidence']['rows'][0]
 print('PASS: open-text identity, exact ID and source checks, figures, expression evidence, snapshotting and abstract fallback.')
+
+# Late results, long paragraphs, supplementary tables and figure captions.
+source_xml=ET.fromstring('<article><front><article-meta><article-id pub-id-type="doi">10.1234/plant</article-id></article-meta></front><body><sec><title>Results</title>'+ '<p>Fruit phenotype.</p>'*30+'<p>'+'x '*2500+'LateOutcome</p>'+ '<fig id="a"><caption>Evidence</caption></fig>'*13 + '<supplementary-material><table-wrap><label>Table S1</label><table><tr><td>ZLC01G1234567</td></tr></table></table-wrap></supplementary-material></sec></body></article>')
+all_sources=ge.context(record)
+blocks=list(ge.batches(all_sources,1000))
+assert len(blocks)>1 and 'figure13' in all_sources
+assert any('LateOutcome' in x['text'] for block in blocks for x in block.values())
+assert any(x['label']=='Table S1' and ge.LOCUS.search(x['text']) for x in all_sources.values())
+assert sum(map(len,blocks))==len(all_sources)-1
