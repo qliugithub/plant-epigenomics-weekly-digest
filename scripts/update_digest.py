@@ -73,41 +73,55 @@ def model_json(prompt, data, key, limit):
 
 
 def add_gene_evidence(reviews, key):
-    if not reviews:
-        return
+    def fetch(record):
+        return gene_evidence.context(gene_evidence.resolve_open(record))
     with ThreadPoolExecutor(max_workers=4) as executor:
-        contexts = list(executor.map(gene_evidence.context, (record for record, _, _ in reviews)))
-    sources_by_paper = {}
-    inputs = []
-    for (record, analysis, paper), sources in zip(reviews, contexts):
-        paper['gene_evidence'] = gene_evidence.validate_rows(analysis, {'abstract': sources['abstract']})
-        if len(sources) > 1:
-            sources_by_paper[paper['id']] = (paper, sources)
-            inputs.append({'id': paper['id'], 'title': record['title'], 'sources': {
-                name: {k: value[k] for k in ('text', 'label', 'kind')} for name, value in sources.items()}})
-    if not inputs:
-        return
-    prompt = ('Review the supplied source excerpts of these already selected plant papers. '
-              'Return JSON {"papers":[{"id":"supplied id","gene_status":"...","gene_rows":[]}]} '
-              'with one entry per supplied ID. Read captions and results together. ' + gene_evidence.PROMPT)
-    try:
-        result = model_json(prompt, inputs, key, 12000)
-        if not isinstance(result.get('papers'), list):
-            raise ValueError('Gene evidence response has no papers')
-    except (RuntimeError, ValueError, OSError):
-        print('Open-text gene evidence was unavailable; retained any abstract-supported findings.')
-        return
-    handled = set()
-    for analysis in result['papers']:
-        paper_id = analysis.get('id') if isinstance(analysis, dict) else None
-        if not isinstance(paper_id, str) or paper_id not in sources_by_paper or paper_id in handled:
-            continue
-        handled.add(paper_id)
-        paper, sources = sources_by_paper[paper_id]
-        enriched = gene_evidence.validate_rows(analysis, sources)
-        if enriched['status'] != 'unavailable':
-            paper['gene_evidence'] = gene_evidence.merge(paper['gene_evidence'], enriched)
+        contexts=list(executor.map(fetch,(r for r,_,_ in reviews)))
+    prompt = ('Review the one article segment in the input array. Return a JSON object with gene_status and gene_rows. '
+              'Only report the authors own results. Ignore cited findings and background. '
+              'Methods and identifier listings can support IDs only. Distinguish observed phenotypes '
+              'from hypotheses. Never infer phenotype from expression. Cite the specific paragraph, '
+              'table row or caption that contains the result. '+gene_evidence.PROMPT)
+    for (record,analysis,paper),sources in zip(reviews,contexts):
+        old=(paper.get('gene_evidence') if not analysis else None) or gene_evidence.validate_rows(analysis,{'abstract':sources['abstract']})
+        parts=list(gene_evidence.batches(sources))
+        completed=0
+        combined=old
+        for group in parts:
+            try:
+                result=model_json(prompt,[{'title':record['title'],'sources':group}],key,12000)
+                if isinstance(result,dict) and isinstance(result.get('papers'),list) and len(result['papers'])==1:
+                    result=result['papers'][0]
+                if not isinstance(result,dict) or not isinstance(result.get('gene_rows'),list):
+                    continue
+                valid=[row for row in result['gene_rows'] if isinstance(row,dict)
+                       and isinstance(row.get('source'),str) and row['source'] in group
+                       and group[row['source']]['role']!='context' and row.get('type')!='reported_elsewhere']
+                checked=gene_evidence.validate_rows({**result,'gene_rows':valid},sources)
+                if checked['status']=='unavailable':
+                    continue
+                completed+=1
+                combined=gene_evidence.merge(combined,checked)
+            except (RuntimeError,ValueError,OSError):
+                print('Gene review incomplete:',paper['id'])
+        paper['gene_evidence']={**combined,'reviewed_parts':completed,'total_parts':len(parts),
+                                'checked_on':str(dt.date.today())}
 
+
+def refresh_archive(canonical,key):
+    # Rotate existing papers without changing the archived weekly snapshots.
+    cutoff=str(dt.date.today()-dt.timedelta(days=60))
+    pending=[p for p in canonical if (p.get('gene_evidence') or {}).get('checked_on','')<cutoff
+             and not (p.get('gene_evidence') or {}).get('reviewed_parts',0)==(p.get('gene_evidence') or {}).get('total_parts',-1)>0]
+    pending.sort(key=lambda p:(p.get('gene_evidence') or {}).get('checked_on',''))
+    reviews=[]
+    for paper in pending[:3]:
+        meta=paper.get('metadata') or {}
+        doi=paper.get('doi') or ((meta.get('bibliography') or {}).get('doi') if meta.get('status')=='matched' else '') or ''
+        if not doi and paper['url'].startswith('https://doi.org/'):
+            doi=paper['url'].split('doi.org/',1)[1]
+        reviews.append((dict(title=paper['title'],url=paper['url'],doi=doi),{},paper))
+    add_gene_evidence(reviews,key)
 
 def main(import_doi=None, *, run_at=None, weekly_slot=False):
     run_at = run_at or dt.datetime.now(dt.timezone.utc)
@@ -237,6 +251,8 @@ def main(import_doi=None, *, run_at=None, weekly_slot=False):
         entries.append({'paper_id':paper['id'],'revision':revision,'priority':paper['priority']})
     issue_date=str(issue_day)+('-backfill-'+papers[0]['id'][6:14] if import_doi else '')
     issues.append(dict(date=issue_date,entry_type='backfill' if import_doi else 'weekly',summary=selected['summary'],summary_en=selected['summary_en'],entries=entries,provenance='Europe PMC; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback.'))
+    if not import_doi and os.getenv('GITHUB_EVENT_NAME')=='schedule' and os.getenv('OPENAI_API_KEY'):
+        refresh_archive(canonical,os.environ['OPENAI_API_KEY'])
     write('papers.json',canonical+papers)
     write('issues.json',issues)
     selected_keys={by_id[i]['key'] for i in used}
