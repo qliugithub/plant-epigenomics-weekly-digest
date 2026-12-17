@@ -8,11 +8,13 @@ window.JournalClub=(()=>{
  let records={},persistent=true,traitFilter='',stateFilter='',kindFilter='',search='';
  const idOK=id=>/^(paper-[a-f0-9]{16}|idea-[a-z0-9-]{8,80})$/.test(id),urlOK=s=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
  function valid(r){if(!r||typeof r!=='object'||!states[r.state]||typeof r.tracked!=='boolean'||!Number.isFinite(Date.parse(r.updated_at)))return false;for(const k of ['owner','due','reason','action'])if(typeof r[k]!=='string'||r[k].length>10000)return false;if(r.custom){const c=r.custom;if(typeof c.url!=='string'||!urlOK(c.url)||typeof c.title!=='string'||!c.title.trim()||c.title.length>10000||!['transfer','hypothesis'].includes(c.kind)||!traits[c.trait]||!['zh','en'].includes(c.language)||fields.some(k=>typeof c[k]!=='string'||!c[k].trim()||c[k].length>10000))return false;}return true;}
- try{const value=JSON.parse(localStorage.getItem(KEY)||'{}');if(value&&typeof value==='object'&&!Array.isArray(value))records=Object.fromEntries(Object.entries(value).filter(([id,r])=>idOK(id)&&valid(r)));}catch{persistent=false;}
+ let active=false;
+ function unlock(){active=true;try{const value=JSON.parse(localStorage.getItem(KEY)||'{}');if(value&&typeof value==='object'&&!Array.isArray(value))records=Object.fromEntries(Object.entries(value).filter(([id,r])=>idOK(id)&&valid(r)));}catch{persistent=false;}}
+ function lock(){active=false;records={};traitFilter=stateFilter=kindFilter=search="";}
  function get(id){return records[id]||{tracked:false,state:'discussion',owner:'',due:'',reason:'',action:'',updated_at:new Date().toISOString()};}
- function set(id,patch){const next={...get(id),...patch,updated_at:new Date().toISOString()};if(!idOK(id)||!valid(next))throw Error('Invalid record');records[id]=next;try{localStorage.setItem(KEY,JSON.stringify(records));persistent=true;}catch{persistent=false;}return persistent;}
+ function set(id,patch){if(!active)return false;const next={...get(id),...patch,updated_at:new Date().toISOString()};if(!idOK(id)||!valid(next))throw Error('Invalid record');records[id]=next;try{localStorage.setItem(KEY,JSON.stringify(records));persistent=true;}catch{persistent=false;}return persistent;}
  function backup(){return {format:'pepper-improvement-journal-club',version:1,records};}
- function restore(value){if(value?.format!=='pepper-improvement-journal-club'||value.version!==1||!value.records||typeof value.records!=='object'||Array.isArray(value.records))throw Error('Invalid backup');const entries=Object.entries(value.records);if(entries.length>5000||entries.some(([id,r])=>!idOK(id)||!valid(r)))throw Error('Invalid records');const merged={...records};for(const[id,r]of entries)if(!merged[id]||Date.parse(r.updated_at)>Date.parse(merged[id].updated_at))merged[id]=r;records=merged;try{localStorage.setItem(KEY,JSON.stringify(records));persistent=true;}catch{persistent=false;}return persistent;}
+ function restore(value){if(!active)throw Error("Locked");if(value?.format!=='pepper-improvement-journal-club'||value.version!==1||!value.records||typeof value.records!=='object'||Array.isArray(value.records))throw Error('Invalid backup');const entries=Object.entries(value.records);if(entries.length>5000||entries.some(([id,r])=>!idOK(id)||!valid(r)))throw Error('Invalid records');const merged={...records};for(const[id,r]of entries)if(!merged[id]||Date.parse(r.updated_at)>Date.parse(merged[id].updated_at))merged[id]=r;records=merged;try{localStorage.setItem(KEY,JSON.stringify(records));persistent=true;}catch{persistent=false;}return persistent;}
  function ideas(papers,lang){return [...papers.filter(p=>p.journal_club?.origin==='literature').map(p=>({id:p.id,title:p.title,url:p.url,paper:true,traits:p.journal_club.traits,kind:p.journal_club.kind,...p.journal_club[lang]})),...Object.entries(records).filter(([,r])=>r.custom).map(([id,r])=>({id,...r.custom,traits:[r.custom.trait]}))];}
  const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
  function mount(root,{lang,papers,projectOnly,paperHref,download}){
@@ -41,5 +43,5 @@ window.JournalClub=(()=>{
    root.append(card);
   }
  }
- return {mount,get,set,backup,restore,ideas,valid};
+ return {unlock,lock,mount,get,set,backup,restore,ideas,valid};
 })();
