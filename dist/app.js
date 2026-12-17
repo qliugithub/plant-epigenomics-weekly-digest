@@ -60,62 +60,152 @@ function journalControls(rows){
  $('tools').append(toggle);
 }
 
-// Explicit two-way sync. Never save the credential or send it to a redirect.
-async function syncReading(repo,token){
- if(!/^[a-z0-9-]+\/[a-z0-9_.-]+$/i.test(repo)||/\/\.{1,2}$/.test(repo)||!token.startsWith('github_pat_'))throw Error('config');
- const root='https://api.github.com/repos/'+repo;
- const request=(path,body)=>fetch(root+path,{redirect:'error',cache:'no-store',credentials:'omit',
-  method:body?'PUT':'GET',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json',...(body?{'Content-Type':'application/json'}:{})},
-  body:body?JSON.stringify(body):undefined});
- const info=await request('');
- if(!info.ok)throw Error('access');
- const meta=await info.json();
- if(meta.private!==true||meta.visibility!=='private'||meta.full_name.toLowerCase()!==repo.toLowerCase())throw Error('private');
- const path='/contents/digest-reading-v1.json',res=await request(path);
- let sha,remote;
- if(res.ok){
-  const file=await res.json();
-  if(file.type!=='file'||file.encoding!=='base64'||!file.sha)throw Error('format');
-  sha=file.sha;
-  remote=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(file.content),c=>c.charCodeAt(0))));
-  if(!R.restore(remote))throw Error('storage');
- }else if(res.status!==404)throw Error('access');
- const snapshot=R.backup(),before=JSON.stringify(snapshot.records);
- if(remote&&Object.keys(remote.records).length===Object.keys(snapshot.records).length&&Object.entries(remote.records).every(([id,row])=>JSON.stringify(row)===JSON.stringify(snapshot.records[id])))return;
- const bytes=new TextEncoder().encode(JSON.stringify(snapshot));
- if(bytes.length>1000000)throw Error('size');
- let raw='';
- for(let i=0;i<bytes.length;i+=8192)raw+=String.fromCharCode(...bytes.subarray(i,i+8192));
- const put=await request(path,{message:'Sync private reading records',content:btoa(raw),sha});
- if(!put.ok)throw Error(put.status===409||put.status===422?'conflict':'access');
- if(before!==JSON.stringify(R.backup().records))throw Error('conflict');
+// Public configuration only. Empty settings leave the private UI locked.
+const authURL='https://zbyovmlwkuimvnzphljv.supabase.co', publishableKey='sb_publishable_HyMMhPz4Rvm6RPOVKJIYlQ_RWXq0bM_';
+const sessionKey='digest-auth-v2', verifierKey='digest-pkce-v2';
+let session=null, unlocked=false, versionNo=0, dirty=false, saving=false, delay, notice='', expiry;
+let words='', project='', label='';
+const states={todo:['待读','To read'],reading:['阅读中','Reading'],read:['已读','Read'],deep:['精读','Close reading'],star:['⭐ 重要文献','⭐ Important']};
+const projects=['Pepper 22-tissue Epigenome','Fruit Development & Ripening','Postharvest','DNA Methylation & DMR','Chromatin Accessibility','AI & Multi-omics'];
+const configured=()=>/^https:\/\/[a-z0-9]+\.supabase\.co$/.test(authURL)&&publishableKey.startsWith('sb_publishable_');
+function message(value){
+ notice=value;
+ document.querySelectorAll('[data-cloud-message]').forEach(n=>n.textContent=value);
 }
-function syncPanel(){
- const panel=el('details'),repo=el('input'),key=el('input'),msg=el('p');
- panel.setAttribute('style','flex-basis:100%;padding:12px;background:#edf6f3;border-radius:8px');
- panel.append(el('summary','',bilingual('☁ 私有云同步 · GitHub','☁ Private sync · GitHub')),
- el('p','',bilingual('每台设备使用同一个专用私有仓库（创建时添加 README）。仅授权该仓库 Contents 读写。点击同步会合并全部收藏、状态和笔记，同篇以较新整条记录为准。请先导出备份。仓库成员可查看历史版本。','Use the same dedicated private repository initialized with a README. Grant Contents read/write only there. Back up first. Sync merges all stars, states and notes. Newest whole record wins per paper. Collaborators can see history.')),
- external(bilingual('创建私有仓库','Create private repo'),'https://github.com/new'),el('span','',' · '),external(bilingual('创建细粒度令牌','Create fine-grained token'),'https://github.com/settings/personal-access-tokens/new'),el('br'));
- repo.placeholder='owner/private-repo';key.type='password';key.autocomplete='off';key.placeholder='github_pat_…';
- for(const input of [repo,key]){input.setAttribute('aria-label',input.placeholder);input.setAttribute('style','padding:8px;margin:6px 6px 6px 0;max-width:95%');}
- msg.setAttribute('role','status');
- const go=button(bilingual('立即双向同步','Sync both ways'),async()=>{
-  go.disabled=true;msg.textContent=bilingual('同步中…','Syncing…');
-  const token=key.value.trim();key.value='';
-  try{
-   await syncReading(repo.value.trim(),token);
-   render();$('tools').prepend(el('strong','',bilingual('同步成功 · ','Synced · ')+new Date().toLocaleString()));
-  }catch(e){
-   msg.textContent=({private:bilingual('已阻止上传，仅允许私有仓库。','Upload blocked. Private repositories only.'),
-    conflict:bilingual('记录有变化，请重新同步。','Records changed. Please sync again.'),
-    size:bilingual('超过 1 MB，请导出备份。','Over 1 MB. Export a backup.'),
-    storage:t('saveFailed')})[e.message]||bilingual('同步未完成。请检查仓库名、令牌权限、网络及备份格式。','Sync incomplete. Check repository, token permissions, connection and backup format.');
-  }finally{go.disabled=false;}
- });
- panel.append(repo,key,go,msg);return panel;
+async function api(path,method='GET',body,extra={}){
+ const res=await fetch(authURL+path,{method,redirect:'error',cache:'no-store',credentials:'omit',
+ headers:{apikey:publishableKey,'Content-Type':'application/json',...(session?{Authorization:'Bearer '+session.access_token}:{}),...extra},
+ body:body===undefined?undefined:JSON.stringify(body)});
+ if(!res.ok)throw Error(String(res.status));
+ return res.status===204?null:res.json();
+}
+const b64url=bytes=>btoa(String.fromCharCode(...bytes)).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
+async function login(){
+ const verifier=b64url(crypto.getRandomValues(new Uint8Array(48)));
+ const challenge=b64url(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier))));
+ sessionStorage.setItem(verifierKey,verifier);
+ const target=new URL(base,location.href);
+ location.assign(authURL+'/auth/v1/authorize?'+new URLSearchParams({provider:'github',redirect_to:target.href,code_challenge:challenge,code_challenge_method:'s256'}));
+}
+function keep(result){
+ session={access_token:result.access_token,refresh_token:result.refresh_token,expires_at:Date.now()+result.expires_in*1000};
+ sessionStorage.setItem(sessionKey,JSON.stringify(session));
+ clearTimeout(expiry);
+ expiry=setTimeout(refresh,Math.max(1000,session.expires_at-Date.now()-60000));
+}
+async function refresh(){
+ const previous=session;
+ try{
+  const renewed=await api('/auth/v1/token?grant_type=refresh_token','POST',{refresh_token:previous.refresh_token});
+  if(previous===session)keep(renewed);
+ }catch{if(previous===session)lock('登录已过期，请重新登录。');}
+}
+function lock(reason=''){
+ clearTimeout(delay);clearTimeout(expiry);
+ session=null;unlocked=dirty=false;versionNo=0;words=project=label=reading=query='';
+ R.clear();sessionStorage.removeItem(sessionKey);notice=reason;
+ render();
+}
+async function logout(){
+ if(dirty&&!confirm('仍有未同步的修改。确定放弃并退出？ Discard unsaved edits?'))return;
+ const revoke=api('/auth/v1/logout?scope=local','POST').catch(()=>{});
+ lock();await revoke;
+}
+async function startPrivate(){
+ if(!configured()||typeof sessionStorage==="undefined")return;
+ try{
+  const code=params.get('code');
+  if(code){
+   const verifier=sessionStorage.getItem(verifierKey);
+   sessionStorage.removeItem(verifierKey);
+   history.replaceState(null,'',location.pathname+'?view=personal');view='personal';
+   if(!verifier)throw Error('pkce');
+   keep(await api('/auth/v1/token?grant_type=pkce','POST',{auth_code:code,code_verifier:verifier}));
+  }else{
+   session=JSON.parse(sessionStorage.getItem(sessionKey)||'null');
+   if(!session)return;
+   if(session.expires_at<Date.now()+60000)await refresh();
+   else expiry=setTimeout(refresh,session.expires_at-Date.now()-60000);
+  }
+  if(!session||await api('/rest/v1/rpc/digest_owner','POST',{})!==true)throw Error('owner');
+  const [row]=await api('/rest/v1/digest_reading?select=records,revision');
+  if(row){R.restore({...R.backup(),records:row.records});versionNo=row.revision;}
+  unlocked=true;notice='';render();
+ }catch{lock(bilingual('登录或数据验证失败，仅限站点所有者。','Sign-in or data verification failed. Owner only.'));}
+}
+function scheduleSave(){
+ dirty=true;message(bilingual('待同步…','Pending…'));clearTimeout(delay);delay=setTimeout(saveCloud,650);
+}
+async function saveCloud(){
+ if(!unlocked||!dirty||saving)return;
+ saving=true;
+ const payload=JSON.stringify(R.backup().records);
+ try{
+  const rows=await api('/rest/v1/digest_reading?select=revision'+(versionNo?'&revision=eq.'+versionNo:''),versionNo?'PATCH':'POST',
+    {records:JSON.parse(payload),...(versionNo?{revision:versionNo+1}:{})},{Prefer:'return=representation'});
+  if(!unlocked||!session)return;
+  if(rows.length!==1)throw Error('409');
+  versionNo=rows[0].revision;
+  dirty=payload!==JSON.stringify(R.backup().records);
+  if(dirty)scheduleSave();else message(bilingual('✓ 已同步','✓ Saved'));
+ }catch(e){
+  if(unlocked)message(e.message==='409'?bilingual('另一设备已修改，请先导出备份再刷新。','Conflict. Export before reloading.'):bilingual('保存失败，请重试或导出备份。','Save failed. Retry or export.'));
+ }finally{saving=false;}
+}
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
+function cloudStatus(){
+ const n=el('small','',notice);n.dataset.cloudMessage='';n.setAttribute('role','status');return n;
+}
+function matchesPrivate(r){
+ return !!(r.star||r.state||r.note||r.idea||r.tags?.length||r.projects?.length)
+ &&(!project||r.projects?.includes(project))&&(!label||r.tags?.includes(label))
+ &&words.trim().toLowerCase().split(/\s+/).every(w=>[r.note,r.idea,...(r.tags||[]),...(r.projects||[])].join(' ').toLowerCase().includes(w));
+}
+function renderReader(p){
+ if(!unlocked)return link(bilingual('登录后记录笔记','Sign in to annotate'),route({view:'personal'}));
+ const r=R.get(p.id),box=el('details','reader'),summary=el('summary'),state=el('select'),star=el('input');
+ const preview=()=>{const v=R.get(p.id);summary.textContent=[v.star?'⭐':'',v.state?bilingual(...states[v.state]):t('seeNotes'),...(v.tags||[]),...(v.projects||[]),v.note?.slice(0,90),v.idea?'💡 '+v.idea.slice(0,80):''].filter(Boolean).join(' · ');};
+ const edit=patch=>{if(!unlocked)return;R.set(p.id,patch);preview();scheduleSave();};
+ preview();box.append(summary);
+ option(state,'',t('unread'));for(const k of ['todo','reading','read','deep'])option(state,k,bilingual(...states[k]));
+ state.value=r.state;state.onchange=()=>edit({state:state.value});star.type='checkbox';star.checked=r.star;star.onchange=()=>edit({star:star.checked});
+ const flag=el('label','',bilingual(...states.star));flag.prepend(star);box.append(flag,state);
+ const check=el('fieldset');check.append(el('legend','',bilingual('科研项目','Projects')));
+ for(const name of projects){
+  const input=el('input'),item=el('label','',name);input.type='checkbox';input.checked=r.projects?.includes(name)||false;
+  input.onchange=()=>{const values=new Set(R.get(p.id).projects||[]);if(input.checked)values.add(name);else values.delete(name);edit({projects:[...values]});};
+  item.prepend(input);item.setAttribute('style','display:block');check.append(item);
+ }
+ box.append(check);
+ for(const [key,title] of [['tags',bilingual('标签（逗号分隔）','Tags, comma separated')],['note',t('notes')],['idea',bilingual('💡 实验灵感与待验证假设','💡 Ideas and hypotheses')]]){
+  const field=el(key==='tags'?'input':'textarea'),wrap=el('label','',title);
+  field.value=key==='tags'?(r.tags||[]).join(', '):r[key]||'';field.maxLength=50000;
+  field.setAttribute('style','display:block;width:100%;padding:9px;margin:6px 0 14px');
+  field.oninput=()=>edit({[key]:key==='tags'?[...new Set(field.value.split(/[,，]/).map(x=>x.trim()).filter(Boolean))]:field.value});
+  wrap.append(field);box.append(wrap);
+ }
+ box.append(cloudStatus(),button(bilingual('重试','Retry'),saveCloud));return box;
+}
+function privateTools(){
+ const box=$('tools'),search=el('input');search.type='search';search.placeholder=bilingual('全文搜索笔记、标签和灵感','Search notes, tags and ideas');search.value=words;
+ function apply(){words=search.value;render();}
+ search.onkeydown=e=>{if(e.key==='Enter')apply();};
+ box.append(search,button(bilingual('搜索','Search'),apply));
+ const allTags=new Set(Object.values(R.backup().records).flatMap(r=>r.tags||[]));
+ for(const [values,title,current,set] of [[projects,bilingual('所有项目','All projects'),project,v=>project=v],[[...allTags].sort(),bilingual('所有标签','All tags'),label,v=>label=v]]){
+  const select=el('select');option(select,'',title);for(const name of values)option(select,name,name);
+  select.value=current;select.onchange=()=>{set(select.value);render();};box.append(select);
+ }
+ box.append(button(bilingual('迁移本机旧记录','Import legacy records'),()=>{
+  try{const old=localStorage.getItem('plant-epigenomics-weekly-digest:reading:v1');
+   if(!old){message(bilingual('本机没有旧记录','No legacy data'));return;}
+   R.restore({...R.backup(),records:JSON.parse(old)});render();scheduleSave();
+  }catch{message(t('invalidBackup'));}
+ }),button(bilingual('重试同步','Retry sync'),saveCloud));
 }
 let lang=params.get('lang');if(!['zh','en'].includes(lang)){try{lang=localStorage.getItem('digest-language');}catch{}if(!['zh','en'].includes(lang))lang='zh';}
-let data,catalog,topics,pool,revisions,statusSnapshot={},liveRuns=null,view=params.get('view')||'library',selected=params.get('issue')||'',topicId=params.get('topic')||'',query=params.get('q')||'',priority=params.get('priority')||'',reading=params.get('reading')||'',sortBy=['cited','newest'].includes(params.get('sort'))?params.get('sort'):'default',access=['open','closed','unknown'].includes(params.get('access'))?params.get('access'):'';
+let data,catalog,topics,pool,revisions,statusSnapshot={},liveRuns=null,view=params.get('view')||'library',selected=params.get('issue')||'',topicId=params.get('topic')||'',query=params.get('q')||'',priority=params.get('priority')||'',reading='',sortBy=['cited','newest'].includes(params.get('sort'))?params.get('sort'):'default',access=['open','closed','unknown'].includes(params.get('access'))?params.get('access'):'';
 const filters={},tags=new Set(params.getAll('tag'));
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const t=key=>window.DIGEST_I18N[lang][key]||key,term=value=>lang==='en'?(window.DIGEST_TERMS[value]||value):value;
@@ -128,8 +218,13 @@ function renderGeneEvidence(evidence, detail){
   const panel=el('details','gene-evidence');
   panel.open=detail;
   panel.append(el('summary','',t('geneEvidence')+(evidence.rows.length?' · '+evidence.rows.length:'')));
-  panel.append(el('p','gene-scope',t(evidence.scope==='open_text'?'geneOpenText':'geneAbstract')));
+  if(evidence.total_parts===undefined)panel.append(el('p','gene-scope',t(evidence.scope==='open_text'?'geneOpenText':'geneAbstract')));
+  if(evidence.total_parts!==undefined){
+    const n=evidence.reviewed_parts,m=evidence.total_parts;
+    panel.append(el('p','gene-scope',m?bilingual('开放全文分段核查 '+n+'/'+m+' · 含内嵌表格和图注，未核查外部附件','Open text checked '+n+'/'+m+' · embedded tables and captions, external files excluded'):bilingual('未获取可核验的开放全文，不能据此判断未报告表型。','Open text unavailable. Phenotype status unknown.')));
+  }
   if(!evidence.rows.length){
+    if(evidence.total_parts!==undefined&&(!evidence.total_parts||evidence.reviewed_parts<evidence.total_parts))return panel;
     panel.append(el('p','gene-scope',t(evidence.status==='not_reported'?'geneNotReported':'geneUnavailable')));
     return panel;
   }
@@ -137,7 +232,7 @@ function renderGeneEvidence(evidence, detail){
     const card=el('div','gene-row'), names=el('div','gene-name'), refs=el('div','gene-links');
     names.append(el('strong','',row.gene));
     names.append(row.gene_id?el('code','',row.gene_id):el('small','',t('geneIdMissing')));
-    card.append(names,el('p','gene-scope',[row.species,row.allele,t('geneType_'+row.type)].filter(Boolean).join(' · ')));
+    card.append(names,el('p','gene-scope',[row.species,row.allele,t('geneType_'+row.type),row.source?.kind==='abstract'?bilingual('仅摘要支持','Abstract only'):''].filter(Boolean).join(' · ')));
     for(const field of ['function','phenotype']){
       const value=row[field]?.[lang], line=el('p','');
       line.append(el('strong','',t('geneField_'+field)+' '),document.createTextNode(value||t('geneFieldMissing')));
@@ -150,26 +245,35 @@ function renderGeneEvidence(evidence, detail){
   }
   return panel;
 }
-function updateURL(){const p=new URLSearchParams({lang});if(view!=='library')p.set('view',view);if(selected)p.set('issue',selected);if(topicId)p.set('topic',topicId);if(query)p.set('q',query);if(priority)p.set('priority',priority);if(reading)p.set('reading',reading);if(focusOnly)p.set('journals','focus');if(sortBy!=='default')p.set('sort',sortBy);if(access)p.set('access',access);for(const[k,v]of Object.entries(filters))if(v)p.set(k,v);for(const tag of tags)p.append('tag',tag);if(detailId&&params.has('version'))p.set('version',params.get('version'));history.replaceState(null,'',location.pathname+'?'+p);}
+function updateURL(){const p=new URLSearchParams({lang});if(view!=='library')p.set('view',view);if(selected)p.set('issue',selected);if(topicId)p.set('topic',topicId);if(view!=="personal"&&query)p.set('q',query);if(priority)p.set('priority',priority);if(focusOnly)p.set('journals','focus');if(sortBy!=='default')p.set('sort',sortBy);if(access)p.set('access',access);for(const[k,v]of Object.entries(filters))if(v)p.set(k,v);for(const tag of tags)p.append('tag',tag);if(detailId&&params.has('version'))p.set('version',params.get('version'));history.replaceState(null,'',location.pathname+'?'+p);}
 function option(select,value,label){const o=el('option','',label);o.value=value;select.append(o);}
 function download(name,content,type='text/plain'){const url=URL.createObjectURL(new Blob([content],{type})),a=link('',url);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function exports(papers){const box=el('div','paper-actions');box.append(button(t('exportRIS'),()=>download('plant-epigenomics.ris',R.ris(papers),'application/x-research-info-systems')),button(t('exportBib'),()=>download('plant-epigenomics.bib',R.bibtex(papers),'application/x-bibtex')));return box;}
 function matchesTopic(p,topic){return Object.entries(topic.match).some(([key,values])=>values.some(v=>(p.classification[key]||[]).includes(v)));}
-function filteredPapers(){let rows=selected?(data.issues.find(i=>i.date===selected)?.papers||[]):catalog.papers;const topic=topics.find(x=>x.id===topicId);return sortPapers(rows.filter(p=>{const r=R.get(p.id);return matchesAccess(p)&&(!priority||p.priority===priority)&&(!topic||matchesTopic(p,topic))&&(view!=='personal'||r.star||r.state||r.note)&&(!reading||(reading==='star'?r.star:r.state===reading))&&Object.entries(filters).every(([k,v])=>!v||(p.classification[k]||[]).includes(v))&&[...tags].every(tag=>{const[k,v]=tag.split(':');return(p.classification[k]||[]).includes(v);})&&(!query||[p.title,p.heading,p.journal,...(p.openalex?.status==='matched'?p.openalex.authors||[]:[]).map(a=>a.name),...(p.openalex?.status==='matched'?p.openalex.institutions||[]:[]).map(a=>a.name),...(p.tags||[]),...p.sections.map(s=>s.text),p.translations?.en?.heading,...(p.translations?.en?.sections||[]).map(s=>s.text),...(p.gene_evidence?.rows||[]).flatMap(row=>[row.gene,row.gene_id,row.species,row.allele,row.function?.zh,row.function?.en,row.phenotype?.zh,row.phenotype?.en]),...Object.values(p.classification).flat().flatMap(v=>[v,window.DIGEST_TERMS[v]||v])].join(' ').toLowerCase().includes(query.toLowerCase()));}));}
-function renderReader(p){const box=el('details','reader'),summary=el('summary','',t('seeNotes'));box.append(summary);const controls=el('div','reader-controls'),state=el('select');state.setAttribute('aria-label',t('readState'));for(const v of ['','todo','read'])option(state,v,t(v||'unread'));state.value=R.get(p.id).state;const status=el('small','',R.isPersistent()?t('saved'):t('saveFailed'));state.onchange=()=>{status.textContent=t(R.set(p.id,{state:state.value})?'saved':'saveFailed');};const star=button(t(R.get(p.id).star?'starred':'star'),()=>{const value=!R.get(p.id).star;status.textContent=t(R.set(p.id,{star:value})?'saved':'saveFailed');star.textContent=t(value?'starred':'star');star.setAttribute('aria-pressed',String(value));});star.setAttribute('aria-pressed',String(R.get(p.id).star));controls.append(el('span','',t('readState')),state,star);const note=el('textarea');note.value=R.get(p.id).note;note.placeholder=t('notesPlaceholder');note.maxLength=50000;note.setAttribute('aria-label',t('notes'));note.oninput=()=>{status.textContent=t(R.set(p.id,{note:note.value})?'saved':'saveFailed');};box.append(controls,note,status,el('small','',bilingual('默认保存在本浏览器，可在「我的阅读」手动同步至私有仓库。','Saved locally. Sync manually in My reading.')));return box;}
+function filteredPapers(){let rows=selected?(data.issues.find(i=>i.date===selected)?.papers||[]):catalog.papers;const topic=topics.find(x=>x.id===topicId);return sortPapers(rows.filter(p=>{const r=unlocked?R.get(p.id):{};return matchesAccess(p)&&(!priority||p.priority===priority)&&(!topic||matchesTopic(p,topic))&&(view!=='personal'||(unlocked&&matchesPrivate(r)))&&(!reading||(reading==='star'?r.star:r.state===reading))&&Object.entries(filters).every(([k,v])=>!v||(p.classification[k]||[]).includes(v))&&[...tags].every(tag=>{const[k,v]=tag.split(':');return(p.classification[k]||[]).includes(v);})&&(!query||[p.title,p.heading,p.journal,...(p.openalex?.status==='matched'?p.openalex.authors||[]:[]).map(a=>a.name),...(p.openalex?.status==='matched'?p.openalex.institutions||[]:[]).map(a=>a.name),...(p.tags||[]),...p.sections.map(s=>s.text),p.translations?.en?.heading,...(p.translations?.en?.sections||[]).map(s=>s.text),...(p.gene_evidence?.rows||[]).flatMap(row=>[row.gene,row.gene_id,row.species,row.allele,row.function?.zh,row.function?.en,row.phenotype?.zh,row.phenotype?.en]),...Object.values(p.classification).flat().flatMap(v=>[v,window.DIGEST_TERMS[v]||v])].join(' ').toLowerCase().includes(query.toLowerCase()));}));}
 function renderMetadata(p){const box=el('details','metadata');box.append(el('summary','',t('versions')));for(const correction of p.corrections||[]){box.append(el('p','',correction[lang]));if(safeURL(correction.source_url))box.append(external(t('sourceLink'),correction.source_url));}const m=p.metadata||{},keys={matched:'metadataMatched',conflict:'metadataConflict',not_found:'metadataMissing',error:'metadataError'};box.append(el('p','',t(keys[m.status]||'metadataNotChecked')+' · '+t('metadataOnly')));if(m.checked_at)box.append(el('p','',t('checkedAt')+': '+m.checked_at.slice(0,10)));if(m.bibliography){const b=m.bibliography;box.append(el('p','',b.title),el('p','',[b.journal,b.date,...(b.authors||[]).map(a=>[a.given,a.family].filter(Boolean).join(' '))].filter(Boolean).join(' · ')));}for(const diff of m.differences||[])box.append(el('p','error',(lang==='en'?diff.en:diff.zh)||diff.en));if(safeURL(m.source_url))box.append(external(t('sourceLink'),m.source_url));box.append(el('p','',t('related')));for(const r of p.related_papers||[])box.append(link(r.title+' · '+r.type,paperHref(r.paper_id))); if(!(m.relations||[]).length)box.append(el('p','',t(m.status==='matched'?'noRelations':'metadataNotChecked')));for(const r of m.relations||[])if(safeURL(r.url))box.append(el('p','').appendChild(external(r.type+' · '+(r.id||r.url),r.url)).parentNode);box.append(el('p','',t('updates')));if(!(m.updates||[]).length)box.append(el('p','',t(m.update_check==='completed'?'noUpdates':m.update_check==='unavailable'?'metadataError':'metadataNotChecked')));for(const u of m.updates||[])if(safeURL(u.url))box.append(el('p','').appendChild(external(u.type+' · '+u.doi,u.url)).parentNode);box.append(el('p','',t('reviewVersions')));for(const rev of revisions[p.id]||[])box.append(link('v'+rev.version+' · '+rev.at.slice(0,10)+'  ',paperHref(p.id,rev.version)));return box;}
-function renderPaper(p,index,detail=false){const article=el('article','paper'),translation=lang==='en'?p.translations?.en:p,heading=translation?.heading||p.title,sections=translation?.sections||[];const title=el(detail?'h2':'h3','paper-heading');title.append(link(term(p.priority)+' | '+heading,paperHref(p.id,p.revision)));article.append(title,el('h4','',p.title));const meta=el('div','meta');meta.append(el('span','badge',term(p.priority)),el('span','',term(p.kind)),journalLabel(p),el('time','',p.date),el('span','',t(selected?'entryVersion':'version')+' '+(p.revision||1)));if(p.entry_type==='backfill')meta.append(el('span','badge',t('backfill')));article.append(meta,renderMetrics(p,detail));const note=el('div','evidence-box'),abstract=p.evidence?.source_type==='abstract';note.append(el('strong','',t('source')+': '+t(abstract?'abstract':'historical')),el('p','',t('contentPending')));if(lang==='en')note.append(el('p','',t('translationNote')));if(abstract&&p.evidence?.abstract){const evidence=el('details');evidence.append(el('summary','',t('sourceLink')),el('p','',p.evidence.abstract));if(p.evidence.retrieved_at)evidence.append(el('small','',p.evidence.retrieved_at));note.append(evidence);}article.append(note);const chips=el('div','tags');Object.entries(p.classification).forEach(([k,vs])=>vs.forEach(v=>{const b=button(term(v),()=>{if(detail){location.href=route({tag:k+':'+v});return;}const tag=k+':'+v;tags.has(tag)?tags.delete(tag):tags.add(tag);updateURL();render();},'tag');b.setAttribute('aria-pressed',String(tags.has(k+':'+v)));chips.append(b);}));article.append(chips,el('p','classification-note',t('classificationNote')));const list=el('ul','analysis-sections');sections.forEach((s,i)=>{const row=el('li','insight');row.append(el('strong','',s.label+': '));if(i<4)row.append(el('span','section-kind',t(i>=2?'proposal':abstract?'report':'legacyReport')));row.append(document.createTextNode(s.text));list.append(row);});article.append(list);if(p.gene_evidence)article.append(renderGeneEvidence(p.gene_evidence,detail));const actions=exports([p]);if(safeURL(p.url))actions.prepend(external(t('readOriginal')+' ↗',p.url));if(!detail)actions.append(link(t('viewPaper'),paperHref(p.id,p.revision)));article.append(actions,renderReader(p),renderMetadata(p));if(detail){const issues=el('p','issue-links',t('issueLinks')+': ');for(const date of p.issues||[])issues.append(link(date,route({issue:date})));article.append(issues);}return article;}
-function buildControls(){document.documentElement.lang=lang==='en'?'en':'zh-CN';document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=t(n.dataset.i18n));for(const l of ['zh','en']){$(l).classList.toggle('active',lang===l);$(l).setAttribute('aria-pressed',String(lang===l));}for(const[id,values,current]of [['sort',['default','newest','cited'],sortBy],['access',['','open','closed','unknown'],access]]){const select=$(id);select.replaceChildren();for(const value of values)option(select,value,t(id+'_'+(value||'all')));select.value=current;select.setAttribute('aria-label',t(id+'Label'));select.hidden=view==='candidates';}const nav=$('navigation');nav.replaceChildren();for(const v of ['library','topics','candidates','personal','import','journalclub','projects']){const a=link(t(v),route({view:v}));a.classList.toggle('active',view===v&&!selected);nav.append(a);}nav.append(link(t('lippmanEdition'),base+'special-issues/zachary-lippman/'));$('issues').replaceChildren(...data.issues.map(i=>{const a=link(i.date,route({issue:i.date}));a.classList.toggle('active',i.date===selected);return a;}));$('search').placeholder=t('search');$('search').setAttribute('aria-label',t('search'));$('search').value=query;$('priority').replaceChildren();option($('priority'),'',t('priority'));for(const v of ['全文精读','快速浏览','背景参考'])option($('priority'),v,term(v));$('priority').value=priority;$('priority').setAttribute('aria-label',t('priority'));$('reading').replaceChildren();option($('reading'),'',t('anyReading'));for(const v of ['todo','read','star'])option($('reading'),v,t(v==='star'?'favoritesOnly':v));$('reading').value=reading;$('reading').setAttribute('aria-label',t('readState'));$('filters').replaceChildren();for(const[k,c]of Object.entries(catalog.taxonomy)){const label=el('label','',term(c.label)),s=el('select');option(s,'',t('all'));for(const v of c.values)option(s,v,term(v));s.value=filters[k]||'';s.onchange=()=>{filters[k]=s.value;updateURL();render();};label.append(s);$('filters').append(label);}const counts={};for(const p of catalog.papers)for(const[k,vs]of Object.entries(p.classification))for(const v of vs)counts[k+':'+v]=(counts[k+':'+v]||0)+1;$('tagbar').replaceChildren(...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([tag,n])=>{const b=button(term(tag.split(':')[1])+' '+n,()=>{tags.has(tag)?tags.delete(tag):tags.add(tag);updateURL();render();},'tag');b.setAttribute('aria-pressed',String(tags.has(tag)));return b;}));}
-function backupTools(){$('summary').textContent=bilingual('默认保存在本浏览器。换设备前请同步，另一台设备也需点击同步。令牌不保存在网站。','Local by default. Sync on both devices. The site does not store tokens.');const box=$('tools'),status=el('span');box.append(button(t('exportNotes'),()=>{download('plant-epigenomics-reading.json',JSON.stringify(R.backup(),null,2),'application/json');status.textContent=t('noteExported');}));const input=el('input');input.type='file';input.accept='.json,application/json';input.hidden=true;input.onchange=async()=>{try{const f=input.files[0];if(!f)return;if(f.size>10000000)throw Error('Large');const ok=R.restore(JSON.parse(await f.text()));render();$('tools').append(el('span','',t(ok?'imported':'saveFailed')));}catch{status.textContent=t('invalidBackup');}finally{input.value='';}};box.append(button(t('importNotes'),()=>input.click()),input,status,el('small','',t('importHint')));}
-function render(){if(!data)return;buildControls();$('metrics-overview').replaceChildren();$('papers').replaceChildren();$('tools').replaceChildren();$('topic-content').replaceChildren();$('detail-nav').replaceChildren();$('result-count').textContent='';$('controls').hidden=Boolean(detailId)||view==='topics'&&!topicId;$('summary').textContent='';if(['journalclub','projects'].includes(view)&&!detailId){$('controls').hidden=true;$('edition-title').textContent=t(view);window.JournalClub.mount($('papers'),{lang,papers:catalog.papers,projectOnly:view==='projects',paperHref,download});renderStatus();return;}if(view==='import'&&!detailId){renderImport();renderStatus();return;}if(detailId){const original=catalog.papers.find(x=>x.id===detailId),version=Number(params.get('version'));let p=original;if(p&&version){const rev=(revisions[p.id]||[]).find(r=>r.version===version);if(rev)p={...p,...rev.content,gene_evidence:rev.content.gene_evidence,revision:rev.version};}$('detail-nav').append(link('← '+t('back'),route()));$('edition-title').textContent=t('viewPaper');if(p)$('papers').append(renderPaper(p,0,true));else $('papers').append(el('p','empty',t('noResults')));backupTools();renderStatus();return;}
+function renderPaper(p,index,detail=false){const article=el('article','paper'),translation=lang==='en'?p.translations?.en:p,heading=translation?.heading||p.title,sections=translation?.sections||[];const title=el(detail?'h2':'h3','paper-heading');title.append(link(term(p.priority)+' | '+heading,paperHref(p.id,p.revision)));article.append(title,el('h4','',p.title));const meta=el('div','meta');meta.append(el('span','badge',term(p.priority)),el('span','',term(p.kind)),journalLabel(p),el('time','',p.date),el('span','',t(selected?'entryVersion':'version')+' '+(p.revision||1)));if(p.entry_type==='backfill')meta.append(el('span','badge',t('backfill')));article.append(meta,renderMetrics(p,detail));const note=el('div','evidence-box'),abstract=p.evidence?.source_type==='abstract';note.append(el('strong','',t('source')+': '+t(abstract?'abstract':'historical')),el('p','',t('contentPending')));if(lang==='en')note.append(el('p','',t('translationNote')));if(abstract&&p.evidence?.abstract){const evidence=el('details');evidence.append(el('summary','',t('sourceLink')),el('p','',p.evidence.abstract));if(p.evidence.retrieved_at)evidence.append(el('small','',p.evidence.retrieved_at));note.append(evidence);}article.append(note);const chips=el('div','tags');Object.entries(p.classification).forEach(([k,vs])=>vs.forEach(v=>{const b=button(term(v),()=>{if(detail){location.href=route({tag:k+':'+v});return;}const tag=k+':'+v;tags.has(tag)?tags.delete(tag):tags.add(tag);updateURL();render();},'tag');b.setAttribute('aria-pressed',String(tags.has(k+':'+v)));chips.append(b);}));article.append(chips,el('p','classification-note',t('classificationNote')));const list=el('ul','analysis-sections');sections.forEach((s,i)=>{const row=el('li','insight');row.append(el('strong','',s.label+': '));if(i<4)row.append(el('span','section-kind',t(i>=2?'proposal':abstract?'report':'legacyReport')));row.append(document.createTextNode(s.text));list.append(row);});article.append(list);if(p.gene_evidence)article.append(renderGeneEvidence(p.gene_evidence,detail));else article.append(el('small','gene-scope',bilingual('基因、ID 与表型 · 全文待核查','Genes, IDs and phenotypes · full-text review pending')));const actions=exports([p]);if(safeURL(p.url))actions.prepend(external(t('readOriginal')+' ↗',p.url));if(!detail)actions.append(link(t('viewPaper'),paperHref(p.id,p.revision)));article.append(actions,renderReader(p),renderMetadata(p));if(detail){const issues=el('p','issue-links',t('issueLinks')+': ');for(const date of p.issues||[])issues.append(link(date,route({issue:date})));article.append(issues);}return article;}
+function buildControls(){document.documentElement.lang=lang==='en'?'en':'zh-CN';document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=t(n.dataset.i18n));for(const l of ['zh','en']){$(l).classList.toggle('active',lang===l);$(l).setAttribute('aria-pressed',String(lang===l));}for(const[id,values,current]of [['sort',['default','newest','cited'],sortBy],['access',['','open','closed','unknown'],access]]){const select=$(id);select.replaceChildren();for(const value of values)option(select,value,t(id+'_'+(value||'all')));select.value=current;select.setAttribute('aria-label',t(id+'Label'));select.hidden=view==='candidates';}const nav=$('navigation');nav.replaceChildren();for(const v of ['library','topics','candidates','personal','import','journalclub','projects']){const a=link(t(v),route({view:v}));a.classList.toggle('active',view===v&&!selected);nav.append(a);}nav.append(link(t('lippmanEdition'),base+'special-issues/zachary-lippman/'));$('issues').replaceChildren(...data.issues.map(i=>{const a=link(i.date,route({issue:i.date}));a.classList.toggle('active',i.date===selected);return a;}));$('search').placeholder=t('search');$('search').setAttribute('aria-label',t('search'));$('search').value=query;$('priority').replaceChildren();option($('priority'),'',t('priority'));for(const v of ['全文精读','快速浏览','背景参考'])option($('priority'),v,term(v));$('priority').value=priority;$('priority').setAttribute('aria-label',t('priority'));$('reading').replaceChildren();option($('reading'),'',t('anyReading'));for(const v of Object.keys(states))option($('reading'),v,bilingual(...states[v]));$('reading').value=reading;$('reading').setAttribute('aria-label',t('readState'));$('filters').replaceChildren();for(const[k,c]of Object.entries(catalog.taxonomy)){const label=el('label','',term(c.label)),s=el('select');option(s,'',t('all'));for(const v of c.values)option(s,v,term(v));s.value=filters[k]||'';s.onchange=()=>{filters[k]=s.value;updateURL();render();};label.append(s);$('filters').append(label);}const counts={};for(const p of catalog.papers)for(const[k,vs]of Object.entries(p.classification))for(const v of vs)counts[k+':'+v]=(counts[k+':'+v]||0)+1;$('tagbar').replaceChildren(...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([tag,n])=>{const b=button(term(tag.split(':')[1])+' '+n,()=>{tags.has(tag)?tags.delete(tag):tags.add(tag);updateURL();render();},'tag');b.setAttribute('aria-pressed',String(tags.has(tag)));return b;}));}
+function backupTools(){if(!unlocked)return;const box=$('tools'),status=el('span');box.append(button(t('exportNotes'),()=>{download('plant-epigenomics-reading.json',JSON.stringify(R.backup(),null,2),'application/json');status.textContent=t('noteExported');}));const input=el('input');input.type='file';input.accept='.json,application/json';input.hidden=true;input.onchange=async()=>{try{const f=input.files[0];if(!f)return;if(f.size>10000000)throw Error('Large');const value=JSON.parse(await f.text());if(!unlocked)return;const ok=R.restore(value);scheduleSave();render();$('tools').append(el('span','',t(ok?'imported':'saveFailed')));}catch{status.textContent=t('invalidBackup');}finally{input.value='';}};box.append(button(t('importNotes'),()=>input.click()),input,status,el('small','',t('importHint')));}
+function render(){if(!data)return;buildControls();$('metrics-overview').replaceChildren();$('papers').replaceChildren();$('tools').replaceChildren();$('topic-content').replaceChildren();$('detail-nav').replaceChildren();$('result-count').textContent='';$('controls').hidden=Boolean(detailId)||view==='topics'&&!topicId;$('summary').textContent='';if(unlocked)$('tools').append(button(bilingual('退出登录','Sign out'),logout),cloudStatus());
+ else if(view!=='personal'&&configured())$('tools').append(button('Sign in with GitHub',login));
+ if(view==='personal'&&!detailId&&!unlocked){
+  $('controls').hidden=true;$('edition-title').textContent=t('personal');
+  $('summary').textContent=bilingual('仅限站点所有者使用 GitHub 登录。','Private reading · site owner only.');
+  if(configured())$('tools').append(button('Sign in with GitHub',login));
+  else $('tools').append(el('p','',bilingual('等待配置 Supabase。原有阅读记录仍保留在原浏览器中。','Supabase setup pending. Legacy data remains in your browser.')));
+  $('tools').append(cloudStatus());return;
+ }
+ if(['journalclub','projects'].includes(view)&&!detailId){$('controls').hidden=true;$('edition-title').textContent=t(view);window.JournalClub.mount($('papers'),{lang,papers:catalog.papers,projectOnly:view==='projects',paperHref,download});renderStatus();return;}if(view==='import'&&!detailId){renderImport();renderStatus();return;}if(detailId){const original=catalog.papers.find(x=>x.id===detailId),version=Number(params.get('version'));let p=original;if(p&&version){const rev=(revisions[p.id]||[]).find(r=>r.version===version);if(rev)p={...p,...rev.content,gene_evidence:rev.content.gene_evidence,revision:rev.version};}$('detail-nav').append(link('← '+t('back'),route()));$('edition-title').textContent=t('viewPaper');if(p)$('papers').append(renderPaper(p,0,true));else $('papers').append(el('p','empty',t('noResults')));backupTools();renderStatus();return;}
  $('edition-title').textContent=selected||t(view);const issue=data.issues.find(i=>i.date===selected);$('summary').textContent=issue?(lang==='en'?issue.summary_en:issue.summary):t(({library:'allDescription',topics:'topicIntro',candidates:'candidateIntro',personal:'personalIntro'})[view]||'allDescription');
  if(view==='topics'&&!topicId){const grid=el('div','topic-grid');for(const topic of topics){const x=topic[lang],card=el('section','topic-card');card.append(el('p','eyebrow',t('theme')),el('h3','',x.title),el('p','',x.intro),link(t('topicRead')+' →',route({view:'topics',topic:topic.id})));grid.append(card);}$('topic-content').append(grid);renderStatus();return;}
  if(topicId){const topic=topics.find(x=>x.id===topicId);if(topic){const x=topic[lang],box=el('section','topic-guide');$('edition-title').textContent=x.title;box.append(el('p','',x.intro));for(const[k,label]of [['leads','topicScope'],['methods','topicMethods'],['questions','topicQuestions'],['caution','topicCaution']]){box.append(el('h3','',t(label)));const value=x[k];if(Array.isArray(value)){const list=el('ul');value.forEach(s=>list.append(el('li','',s)));box.append(list);}else box.append(el('p','',value));}$('topic-content').append(box);}}
  if(view==='candidates'){document.querySelector('.filter-panel').hidden=true;$('tagbar').hidden=true;document.querySelector('.tag-heading').hidden=true;$('priority').hidden=true;$('reading').hidden=true;const candidates=(pool.records||[]).filter(r=>!query||(r.title+' '+(r.abstract||'')).toLowerCase().includes(query.toLowerCase()));journalControls(candidates);const rows=sortPapers(candidates.filter(p=>!focusOnly||journalInfo(p).focus));$('result-count').textContent=rows.length+' '+t('count');$('tools').append(el('span','',t('poolDate')+': '+(pool.updated_at||t('unknown'))));for(const search of pool.searches||[])$('tools').append(el('small','',t(search.lane+'Lane')+': '+(search.ok?(search.count||0):t('partial'))));for(const r of rows){const card=el('article','candidate');card.append(journalLabel(r),el('h3','',r.title),el('p','',[r.date,t(r.recommended?'candidateSelected':'candidatePending')].filter(Boolean).join(' · ')));if(safeURL(r.url))card.append(external(t('readOriginal')+' ↗',r.url));$('papers').append(card);}if(!rows.length)$('papers').append(el('p','empty',t(pool.records?.length?'noResults':'candidateEmpty')));renderStatus();return;}
- document.querySelector('.filter-panel').hidden=false;$('tagbar').hidden=false;document.querySelector('.tag-heading').hidden=false;$('priority').hidden=false;$('reading').hidden=false;const matched=filteredPapers();journalControls(matched);const papers=focusOnly?matched.filter(p=>journalInfo(p).focus):matched;renderMetricOverview(papers);$('result-count').textContent=papers.length+' / '+catalog.papers.length+' '+t('count');$('tools').append(exports(papers),el('small','',t('citationCaution')));if(view==='personal'){backupTools();$('tools').prepend(syncPanel());}$('papers').replaceChildren(...papers.map((p,i)=>renderPaper(p,i)));if(!papers.length)$('papers').append(el('p','empty',t(view==='personal'?'personalEmpty':'noResults')));renderStatus();}
+ document.querySelector('.filter-panel').hidden=false;$('tagbar').hidden=false;document.querySelector('.tag-heading').hidden=false;$('priority').hidden=false;$('reading').hidden=!unlocked;const matched=filteredPapers();journalControls(matched);const papers=focusOnly?matched.filter(p=>journalInfo(p).focus):matched;renderMetricOverview(papers);$('result-count').textContent=papers.length+' / '+catalog.papers.length+' '+t('count');$('tools').append(exports(papers),el('small','',t('citationCaution')));if(view==='personal'){$('summary').textContent=bilingual('私有阅读空间 · 修改自动保存，换设备后刷新获取最新记录。','Private library · autosave enabled. Reload for changes from other devices.');privateTools();backupTools();}$('papers').replaceChildren(...papers.map((p,i)=>renderPaper(p,i)));if(!papers.length)$('papers').append(el('p','empty',t(view==='personal'?'personalEmpty':'noResults')));renderStatus();}
 async function json(url){const response=await fetch(url,{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);return response.json();}
 function renderStatus(){const snapshot=statusSnapshot,search=snapshot.last_search;$('search-stats').textContent=search?[t('lastSearch'),search.at,search.retrieved+' '+t('retrieved'),search.candidates+' '+t('candidateCount'),search.recommended+' '+t('recommended'),search.partial?t('partial'):''].filter(Boolean).join(' · '):t('noSearch');const runs=liveRuns||snapshot.runs;if(!runs){$('run-status').textContent=t('statusUnavailable');return;}const weekly=runs.weekly||[],publish=runs.publish||[],all=[...weekly,...publish].sort((a,b)=>b.created_at.localeCompare(a.created_at)),success=all.filter(r=>r.conclusion==='success').sort((a,b)=>b.updated_at.localeCompare(a.updated_at))[0],grid=el('div','status-grid');for(const[key,r]of [['lastWeekly',weekly[0]],['lastTask',all[0]],['lastPublish',success]]){const cell=el('div');cell.append(el('span','',t(key)),el('strong','',r?(key==='lastPublish'?r.updated_at.replace('T',' ').replace('Z',' UTC'):t(r.status!=='completed'?'running':r.conclusion||'unknown')):t('unknown')));if(r&&safeURL(r.html_url))cell.append(external(t('runRecords')+' ↗',r.html_url));grid.append(cell);}$('run-status').replaceChildren(grid);$('status-note').textContent=(liveRuns?'':t('snapshot')+' ')+t('statusExplanation');}
-for(const l of ['zh','en'])$(l).onclick=()=>{lang=l;try{localStorage.setItem('digest-language',l);}catch{}updateURL();render();};$('search').oninput=e=>{query=e.target.value;updateURL();render();};$('priority').onchange=e=>{priority=e.target.value;updateURL();render();};$('reading').onchange=e=>{reading=e.target.value;updateURL();render();};$('clear').onclick=()=>{query='';priority='';reading='';focusOnly=false;sortBy='default';access='';tags.clear();for(const k of Object.keys(filters))filters[k]='';updateURL();render();};window.addEventListener('popstate',()=>location.reload());
+for(const l of ['zh','en'])$(l).onclick=()=>{lang=l;try{localStorage.setItem('digest-language',l);}catch{}updateURL();render();};$('search').oninput=e=>{query=e.target.value;updateURL();render();};$('priority').onchange=e=>{priority=e.target.value;updateURL();render();};$('reading').onchange=e=>{reading=e.target.value;updateURL();render();};$('clear').onclick=()=>{query='';priority='';reading='';words=project=label='';focusOnly=false;sortBy='default';access='';tags.clear();for(const k of Object.keys(filters))filters[k]='';updateURL();render();};window.addEventListener('popstate',()=>location.reload());
+startPrivate();
 Promise.all(['digest','catalog','topics','candidates','revisions'].map(name=>json(base+name+'.json'))).then(([d,c,tp,cp,rv])=>{data=d;catalog=c;topics=tp;pool=cp;revisions=rv;data.issues.sort((a,b)=>b.date.localeCompare(a.date));if(!['library','topics','personal','candidates','import','journalclub','projects'].includes(view))view='library';if(selected&&!data.issues.some(i=>i.date===selected))selected='';for(const[k,c]of Object.entries(catalog.taxonomy))filters[k]=c.values.includes(params.get(k))?params.get(k):'';render();}).catch(()=>{$('edition-title').textContent=t('loadError');});
 (async()=>{try{statusSnapshot=await json(base+'status.json');}catch{}try{const root='https://api.github.com/repos/qliugithub/plant-epigenomics-weekly-digest/actions/workflows/';const[a,b]=await Promise.all([json(root+'weekly.yml/runs?per_page=10'),json(root+'publish.yml/runs?per_page=10')]);liveRuns={weekly:a.workflow_runs,publish:b.workflow_runs};}catch{}if(data)renderStatus();})();
 
