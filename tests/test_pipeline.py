@@ -133,7 +133,7 @@ with tempfile.TemporaryDirectory() as folder:
  try:u.main(run_at=run_at,weekly_slot=True);raise AssertionError('All-failed existing issue was skipped')
  except u.RetrievalFailure:pass
  assert status()['last_attempt']['outcome']=='retrieval_failed'
- assert len(status()['last_attempt']['lanes'])==5
+ assert len(status()['last_attempt']['lanes'])==6
  assert status()['last_search']['retrieved']==7
  assert store.read('issues.json',[])==[current] and store.read('papers.json',[])==[]
  # One reachable lane is a partial success; an existing issue remains unchanged.
@@ -158,3 +158,22 @@ with tempfile.TemporaryDirectory() as folder:
  assert status()['last_attempt']['outcome']=='incomplete_no_recommendations'
  assert store.read('issues.json',[])==[]
 print('PASS: pepper coverage, Piper exclusion, reserved deduplicated slots, hard/partial retrieval and archive protection.')
+
+# Source joins across result and method sections must not transfer another gene's ID.
+sections={'abstract':{'kind':'abstract','text':''},
+ 'result':{'kind':'open_text','label':'Results','url':'https://example.org','text':'CaBBM was enriched in stamens.'},
+ 'methods':{'kind':'open_text','label':'Methods','url':'https://example.org','text':'CaBBM (CaT2T12g02487) was examined.'}}
+data={'gene_rows':[dict(gene='CaBBM',species='Capsicum annuum',type='expression',
+ source='result',support='CaBBM was enriched',expression={'zh':'雄蕊高表达','en':'Enriched in stamens.'})]}
+e=ge.complete_ids(ge.validate_rows(data,sections),sections)['rows'][0]
+assert e['gene_id']=='CaT2T12g02487' and e['id_source']['label']=='Methods' and not e['phenotype'] and e['expression']
+sections['other']=dict(sections['methods'],text='CaBBM (CaT2T12g02488)')
+assert not ge.complete_ids(ge.validate_rows(data,sections),sections)['rows'][0]['gene_id']
+assert not ge.verify_pair(dict(text='SlA (Solyc01g123456) and SlB (Solyc02g123456).'),'SlA','Solyc02g123456')
+assert rr.journal_key('The Plant Cell') in rr.FOCUS_JIF and rr.journal_key('Plant Cell Reports') not in rr.FOCUS_JIF
+rr.request=lambda url:{'message':{'items':[{'DOI':'10.1234/a','title':['Tomato chromatin'],'container-title':['The Plant Cell'],'abstract':'Fruit ripening','is-referenced-by-count':55,'published':{'date-parts':[[2026,12,4]]}}]}}
+hits={}
+audit=rr.publisher_hits(hits,[],'2026-11-15','2026-12-12','2026-12-12')
+assert audit['ok'] and len(hits)==1 and hits['10.1234/a']['score_parts']['citations']==1
+assert hits['10.1234/a']['jif_2024']==11.6
+print('PASS: publisher deduplication, journal ranking, full text gene linking and expression isolation.')
