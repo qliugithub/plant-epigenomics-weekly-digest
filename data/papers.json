@@ -3774,7 +3774,50 @@
     "issues": [
       "2026-09-11"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "rows": [
+        {
+          "gene": "CaBBM",
+          "gene_id": "CaT2T12g02487",
+          "type": "expression",
+          "allele": "",
+          "species": "Capsicum annuum",
+          "phenotype": null,
+          "expression": {
+            "zh": "辣椒花组织中表达较高。所有受检花蕾时期，雄蕊表达均高于雌蕊。",
+            "en": "Enriched in pepper flowers. Stamen expression exceeded pistil expression at every bud stage tested."
+          },
+          "function": null,
+          "source": {
+            "label": "§2.6–2.7 · Fig. 7A",
+            "url": "https://doi.org/10.3390/plants15152266",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CaBBM",
+          "gene_id": "CaT2T12g02487",
+          "type": "direct_genetics",
+          "allele": "CaBBM-OE · Arabidopsis thaliana",
+          "species": "Capsicum annuum",
+          "phenotype": {
+            "zh": "拟南芥异源过表达后主根缩短、侧根减少、叶片变小。尚不能推断辣椒中的相同表型。",
+            "en": "Heterologous expression in Arabidopsis reduced primary root length, lateral root number and leaf size. Pepper phenotypes remain untested."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.6, §2.8 · Fig. 8",
+            "url": "https://doi.org/10.3390/plants15152266",
+            "kind": "open_text"
+          }
+        }
+      ],
+      "status": "found",
+      "scope": "open_text",
+      "manual_results": true
+    }
   },
   {
     "title": "Engineering cold stress resilience in capsicum annuum through functional genomics and precision breeding.",
@@ -6444,7 +6487,104 @@
     "issues": [
       "2026-10-02"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "rows": [
+        {
+          "gene": "CaCRK10",
+          "gene_id": "",
+          "type": "expression",
+          "allele": "",
+          "species": "Capsicum annuum",
+          "phenotype": null,
+          "expression": {
+            "zh": "盐胁迫下转录本丰度约为对照的 25 倍。",
+            "en": "Transcript abundance reached about 25 times the control under salt stress."
+          },
+          "function": null,
+          "source": {
+            "label": "§3.3",
+            "url": "https://doi.org/10.3390/cimb48090965",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CaCRK24",
+          "gene_id": "",
+          "type": "expression",
+          "allele": "",
+          "species": "Capsicum annuum",
+          "phenotype": null,
+          "expression": {
+            "zh": "盐胁迫下表达上调。",
+            "en": "Upregulated under salt stress."
+          },
+          "function": null,
+          "source": {
+            "label": "§3.3",
+            "url": "https://doi.org/10.3390/cimb48090965",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CaCRK36",
+          "gene_id": "",
+          "type": "expression",
+          "allele": "",
+          "species": "Capsicum annuum",
+          "phenotype": null,
+          "expression": {
+            "zh": "盐胁迫下表达上调。",
+            "en": "Upregulated under salt stress."
+          },
+          "function": null,
+          "source": {
+            "label": "§3.3",
+            "url": "https://doi.org/10.3390/cimb48090965",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CaCRK40",
+          "gene_id": "",
+          "type": "expression",
+          "allele": "",
+          "species": "Capsicum annuum",
+          "phenotype": null,
+          "expression": {
+            "zh": "盐胁迫下表达上调。",
+            "en": "Upregulated under salt stress."
+          },
+          "function": null,
+          "source": {
+            "label": "§3.3",
+            "url": "https://doi.org/10.3390/cimb48090965",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CaCRK10",
+          "gene_id": "",
+          "type": "direct_genetics",
+          "allele": "OE-CaCRK10",
+          "species": "Capsicum annuum",
+          "phenotype": {
+            "zh": "盐胁迫下过表达材料生长优于空载体对照，钾含量较高、钠含量较低。",
+            "en": "Under salinity, overexpression plants grew better, accumulated more potassium and less sodium than vector controls."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§3.5 · Fig. 5",
+            "url": "https://doi.org/10.3390/cimb48090965",
+            "kind": "open_text"
+          }
+        }
+      ],
+      "status": "found",
+      "scope": "open_text",
+      "manual_results": true
+    }
   },
   {
     "title": "Genome-wide analysis of the mango YUCCA family and overexpression of MiYUCCA10A/B confers early flowering and stress tolerance in transgenic Arabidopsis and tomato.",
@@ -11568,7 +11708,68 @@
     "issues": [
       "2026-11-13"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "rows": [
+        {
+          "gene": "CaGA20ox1",
+          "gene_id": "LOC107863364",
+          "type": "candidate_association",
+          "allele": "qFL2",
+          "species": "Capsicum annuum",
+          "phenotype": {
+            "zh": "果长关联区间内的候选基因，本研究未直接验证因果。",
+            "en": "Candidate in a fruit-length association interval. No direct causal test in this study."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§3.5 · qFL2",
+            "url": "https://doi.org/10.3389/fpls.2026.1926954",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CaOFP20",
+          "gene_id": "LOC107845902",
+          "type": "candidate_association",
+          "allele": "qFL5",
+          "species": "Capsicum annuum",
+          "phenotype": {
+            "zh": "果长关联区间内的候选基因，本研究未直接验证因果。",
+            "en": "Candidate in a fruit-length association interval. No direct causal test in this study."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§3.5 · qFL5",
+            "url": "https://doi.org/10.3389/fpls.2026.1926954",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "PSB27-H2-like",
+          "gene_id": "LOC107864101",
+          "type": "candidate_association",
+          "allele": "qYld",
+          "species": "Capsicum annuum",
+          "phenotype": {
+            "zh": "产量关联区间内的候选基因，名称来自功能注释，未验证因果。",
+            "en": "Putative yield candidate named by annotation. Causality not established."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§3.5 · qYld",
+            "url": "https://doi.org/10.3389/fpls.2026.1926954",
+            "kind": "open_text"
+          }
+        }
+      ],
+      "status": "found",
+      "scope": "open_text",
+      "manual_results": true
+    }
   },
   {
     "title": "Diurnal temperature range is a key factor to determine the quality difference between overwinter growing and spring growing tomatoes.",
@@ -14657,7 +14858,158 @@
     "issues": [
       "2026-12-04"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "rows": [
+        {
+          "gene": "RPP13-like",
+          "gene_id": "Solyc08g075980",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "G-type lectin receptor-like kinase",
+          "gene_id": "Solyc08g076050",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "MYB-related",
+          "gene_id": "Solyc08g076010",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "bZIP68-like",
+          "gene_id": "Solyc08g076100",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "RNA polymerase IV/V subunit 2-like",
+          "gene_id": "Solyc08g075940",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "DEAD-box RNA helicase 5-like",
+          "gene_id": "Solyc08g076200",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "XTH",
+          "gene_id": "Solyc08g076080",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "VPS25 / ESCRT-II",
+          "gene_id": "Solyc08g076130",
+          "type": "candidate_association",
+          "allele": "Chr 8 · SL4.0",
+          "species": "Solanum lycopersicum",
+          "phenotype": {
+            "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+            "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+          },
+          "expression": null,
+          "function": null,
+          "source": {
+            "label": "§2.3",
+            "url": "https://doi.org/10.3390/plants15223632",
+            "kind": "open_text"
+          }
+        }
+      ],
+      "status": "found",
+      "scope": "open_text",
+      "manual_results": true
+    }
   },
   {
     "title": "ChlamytinaTool: An Integrative Epigenomic Platform for Investigating Stress Adaptation in Chlamydomonas reinhardtii.",
