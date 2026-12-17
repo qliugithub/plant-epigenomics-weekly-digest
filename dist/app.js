@@ -35,7 +35,7 @@ registerJournal(20.8,'Trends in Plant Science|Trends Plant Sci');
 registerJournal(7.5,'Current Opinion in Plant Biology|Curr Opin Plant Biol');
 registerJournal(14.1,'Advanced Science|Adv Sci');
 for(const [name,value] of Object.entries({
- 'Plants':4.1,'Plant Cell Reports':4.5,'Plant Physiology and Biochemistry':5.7,
+ 'Genomics Proteomics and Bioinformatics':7.9,'Plants':4.1,'Plant Cell Reports':4.5,'Plant Physiology and Biochemistry':5.7,
  'Frontiers in Plant Science':4.8,'Current Issues in Molecular Biology':3,
  'Planta':3.8,'Natural Product Reports':10.6,'Plant Science':4.1,
  'Theoretical and Applied Genetics|TAG. Theoretical and applied genetics. Theoretische und angewandte Genetik':4.2,
@@ -81,7 +81,7 @@ async function syncReading(repo,token){
   if(!R.restore(remote))throw Error('storage');
  }else if(res.status!==404)throw Error('access');
  const snapshot=R.backup(),before=JSON.stringify(snapshot.records);
- if(remote&&JSON.stringify(remote.records)===before)return;
+ if(remote&&Object.keys(remote.records).length===Object.keys(snapshot.records).length&&Object.entries(remote.records).every(([id,row])=>JSON.stringify(row)===JSON.stringify(snapshot.records[id])))return;
  const bytes=new TextEncoder().encode(JSON.stringify(snapshot));
  if(bytes.length>1000000)throw Error('size');
  let raw='';
