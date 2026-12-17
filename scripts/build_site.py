@@ -1,5 +1,5 @@
 """Build bilingual catalog and immutable issue snapshots from canonical records."""
-import json
+import json, hashlib, re
 from html import escape
 from pathlib import Path
 try:
@@ -53,10 +53,15 @@ def build():
     outputs={'catalog.json':{'taxonomy':TAXONOMY,'papers':papers},'digest.json':{'issues':rendered},'topics.json':read('topics.json',[]),'candidates.json':read('candidates.json',{}),'revisions.json':revisions}
     for name,value in outputs.items():(ROOT/'dist'/name).write_text(json.dumps(value,ensure_ascii=False,indent=2))
     template=(ROOT/'dist/index.html').read_text()
+    assets=['style.css','app.js','reader.js','i18n.js','journal-club.js']
+    for asset in assets:
+        digest=hashlib.sha256((ROOT/'dist'/asset).read_bytes()).hexdigest()[:12]
+        template=re.sub('"'+re.escape(asset)+r'(?:\?v=[a-f0-9]+)?"','"'+asset+'?v='+digest+'"',template)
+    (ROOT/'dist/index.html').write_text(template)
     for p in papers:
         sections=''.join('<li><strong>'+escape(s['label'])+'：</strong>'+escape(s['text'])+'</li>' for s in p['sections'])
         page=template.replace('<title>Plant Epigenomics Weekly Digest</title>','<title>'+escape(p['title'])+' | Plant Epigenomics Weekly Digest</title>')
-        for asset in ['style.css','app.js','reader.js','i18n.js','journal-club.js']:page=page.replace('"'+asset+'"','"../../'+asset+'"')
+        for asset in assets:page=page.replace('"'+asset+'?v=','"../../'+asset+'?v=')
         page=page.replace('<body>','<body data-base="../../" data-paper="'+p['id']+'">').replace('href="./"','href="../../"')
         page=page.replace('<div id="papers"></div>','<div id="papers"><h2>'+escape(p['title'])+'</h2><ul>'+sections+'</ul></div>')
         dest=ROOT/'dist/papers'/p['id']/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page)
