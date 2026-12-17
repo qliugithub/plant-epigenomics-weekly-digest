@@ -51,11 +51,69 @@ try:
 except ImportError:
     from identity import duplicate
 
+def journal_key(value):
+    name=re.split(r'[:(]',value.lower())[0].strip().removeprefix('the ')
+    return re.sub('[^a-z0-9]','',name.replace('&','and'))
+
+# Same 2024 JIF snapshot and curated priority list as the website.
+FOCUS_JIF={journal_key(alias):score for score,names in [(11.6, 'Plant Cell|TPC'), (11.6, 'Plant Communications|Plant Commun|Plant Communication|XPLC'), (24.1, 'Molecular Plant|Mol Plant|Molecular Plants'), (13.6, 'Nature Plants|Nat Plants'), (15.7, 'Nature Communications|Nat Commun|Nature Communication'), (6.9, 'Plant Physiology|Plant Physiol'), (9.4, 'Genome Biology|Genome Biol'), (48.5, 'Nature'), (42.5, 'Cell'), (45.8, 'Science'), (29.0, 'Nature Genetics|Nat Genet'), (9.3, 'Journal of Integrative Plant Biology|J Integr Plant Biol|JIPB'), (10.5, 'Plant Biotechnology Journal|Plant Biotechnol J|PBJ'), (5.7, 'Plant Journal|Plant J|TPJ'), (8.1, 'New Phytologist|New Phytol'), (6.3, 'Plant Cell and Environment|Plant Cell Environ|PCE'), (5.7, 'Journal of Experimental Botany|J Exp Bot|JXB'), (8.5, 'Horticulture Research|Hortic Res'), (20.8, 'Trends in Plant Science|Trends Plant Sci'), (7.5, 'Current Opinion in Plant Biology|Curr Opin Plant Biol'), (14.1, 'Advanced Science|Adv Sci')] for alias in names.split('|')}
+
+def rank_record(record,citations):
+    text=(record['title']+' '+record['abstract']).lower()
+    weights={'capsicum':8,'tomato':6,'solanaceae':6,'fruit':4,'methylation':4,'chromatin':4,'histone':4,'multi-omics':2}
+    topical=sum(v for k,v in weights.items() if k in text)
+    if direct_pepper(text) and 'capsicum' not in text:topical+=8
+    if re.search(r'demethyl|dml2|h3k(?:27|4)|atac-seq|cut&tag',text):topical+=3
+    jif=FOCUS_JIF.get(journal_key(record.get('journal') or ''))
+    cited=int(citations) if str(citations).isdigit() else None
+    points={'topic':topical,'focus':3 if jif else 0,'jif':int((jif or 0)>=10),
+            'citations':min(1,(cited or 0)/10)}
+    record.update(score=sum(points.values()),score_parts=points,jif_2024=jif,citations=cited)
+
+def publisher_hits(existing,papers,start,now,observed_at):
+    searches=[]
+    for terms in ['Capsicum fruit ripening','tomato fruit chromatin','plant DNA methylation histone','pepper fruit demethylase']:
+        count=0
+        try:
+            url='https://api.crossref.org/works?'+urllib.parse.urlencode({
+                'filter':f'from-pub-date:{start},until-pub-date:{now},type:journal-article',
+                'query.bibliographic':terms,'rows':50,
+                'select':'DOI,title,container-title,abstract,published,is-referenced-by-count'})
+            hits=request(url)['message']['items']
+            for item in hits:
+                doi=(item.get('DOI') or '').lower()
+                title=plain((item.get('title') or [''])[0])
+                if not title or not re.fullmatch(r'10\.\d{4,9}/\S+',doi):continue
+                abstract=plain(item.get('abstract'))
+                content=(title+' '+abstract).lower()
+                lanes=[]
+                if direct_pepper(title,abstract):lanes.append('pepper')
+                if re.search(r'\b(tomato|potato|solanaceae|solanum)\b',content):lanes.append('solanaceae')
+                if re.search(r'\b(plant[s]?|arabidopsis|crop[s]?)\b',content) and re.search('methylat|histone|chromatin|epigen',content):lanes.append('general')
+                if not lanes or not re.search('fruit|ripen|methylat|chromatin|histone|epigen|postharvest|capsaicin|transcriptom',content):continue
+                old=existing.get(doi,{})
+                active=old.get('last_seen')==observed_at
+                date='-'.join(str(n).zfill(2) for n in item.get('published',{}).get('date-parts',[[]])[0])
+                rec=dict(old,key=doi,doi=doi,title=old.get('title') or title,abstract=old.get('abstract') or abstract,
+                         journal=old.get('journal') or (item.get('container-title') or ['Crossref'])[0],
+                         date=old.get('date') or date,kind=old.get('kind','期刊记录（审稿状态请核对原文）'),
+                         url='https://doi.org/'+doi,first_seen=old.get('first_seen',observed_at),last_seen=observed_at,
+                         source='Europe PMC + Crossref' if active and 'Europe PMC' in old.get('source','') else 'Crossref',
+                         lanes=sorted(set(lanes+(old.get('lanes',[]) if active else []))),
+                         recommended=bool(duplicate({'doi':doi,'title':title},papers)))
+                rank_record(rec,item.get('is-referenced-by-count',old.get('citations')))
+                existing[doi]=rec;count+=1
+            searches.append((terms,count,True))
+        except (OSError,KeyError,ValueError,TypeError,IndexError,RuntimeError):
+            searches.append((terms,count,False))
+    return dict(lane='crossref',count=sum(r[1] for r in searches),ok=all(r[2] for r in searches),
+                error=None if all(r[2] for r in searches) else 'publisher_partial',queries=searches,at=timestamp())
+
 def collect(force=False):
     pool=read('candidates.json',{'records':[],'searches':[]})
     observed_at=timestamp()
     now=dt.date.fromisoformat(observed_at[:10])
-    if not force and (pool.get('updated_at') or '')[:10]==str(now) and pool.get('searches') and {s.get('lane') for s in pool['searches']}==set(LANES) and all(s.get('ok') for s in pool['searches']):return pool
+    if not force and (pool.get('updated_at') or '')[:10]==str(now) and pool.get('searches') and {s.get('lane') for s in pool['searches']}==set(LANES)|{'crossref'} and all(s.get('ok') for s in pool['searches']):return pool
     start=now-dt.timedelta(days=28);papers=read('papers.json',[])
     existing={r['key']:r for r in pool.get('records',[])};searches=[];total=0
     for lane,terms in LANES.items():
@@ -73,11 +131,12 @@ def collect(force=False):
                     title=plain(r.get('title',''));doi=r.get('doi','').lower();source=r.get('source','');rid=r.get('id','')
                     if not title or not rid:continue
                     key=doi or source+':'+rid;old=existing.get(key,{})
-                    abstract=plain(r.get('abstractText',''));text=(title+' '+abstract).lower();weights={'capsicum':8,'tomato':6,'solanaceae':6,'fruit':4,'methylation':4,'chromatin':4,'histone':4,'multi-omics':2}
+                    abstract=plain(r.get('abstractText',''))
                     pepper=direct_pepper(title,abstract)
                     if lane=='pepper' and not pepper:continue
                     previous=old.get('lanes',[]) if old.get('last_seen')==observed_at else []
-                    record=dict(key=key,title=title,doi=doi,date=r.get('firstPublicationDate',''),journal=r.get('journalInfo',{}).get('journal',{}).get('title') or 'Europe PMC',kind='预印本' if source=='PPR' or 'preprint' in json.dumps(r.get('pubTypeList',{})).lower() else '期刊记录（审稿状态请核对原文）',url='https://doi.org/'+doi if doi else 'https://europepmc.org/article/'+urllib.parse.quote(source)+'/'+urllib.parse.quote(rid),abstract=abstract,score=sum(w for term,w in weights.items() if term in text)+(8 if pepper and 'capsicum' not in text else 0),lanes=sorted(set(previous+[lane])),first_seen=old.get('first_seen',observed_at),last_seen=observed_at,recommended=bool(duplicate({'doi':doi,'title':title},papers)),source='Europe PMC')
+                    record=dict(key=key,title=title,doi=doi,date=r.get('firstPublicationDate',''),journal=r.get('journalInfo',{}).get('journal',{}).get('title') or 'Europe PMC',kind='预印本' if source=='PPR' or 'preprint' in json.dumps(r.get('pubTypeList',{})).lower() else '期刊记录（审稿状态请核对原文）',url='https://doi.org/'+doi if doi else 'https://europepmc.org/article/'+urllib.parse.quote(source)+'/'+urllib.parse.quote(rid),abstract=abstract,lanes=sorted(set(previous+[lane])),first_seen=old.get('first_seen',observed_at),last_seen=observed_at,recommended=bool(duplicate({'doi':doi,'title':title},papers)),source='Europe PMC')
+                    rank_record(record,r.get('citedByCount'))
                     record['full_text_id']=r.get('pmcid') or (rid if source=='PPR' else '')
                     existing[key]=record;count+=1
                 nxt=result.get('nextCursorMark')
@@ -86,9 +145,11 @@ def collect(force=False):
             searches.append(dict(lane=lane,ok=complete,count=count,query=query,at=timestamp(),error=None if complete else 'retrieval_cap'))
         except Exception as exc:searches.append(dict(lane=lane,ok=False,count=count,query=query,at=timestamp(),error=type(exc).__name__+(f' {exc.code}' if isinstance(exc,HTTPError) else '')))
         total+=count
+    extra=publisher_hits(existing,papers,start,now,observed_at)
+    searches.append(extra);total+=extra['count']
     records=sorted(existing.values(),key=lambda r:(r.get('date',''),r['score']),reverse=True)
     pool=dict(updated_at=observed_at,records=records,searches=searches,retrieved=total,partial=not all(s['ok'] for s in searches))
-    write('candidates.json',pool);print(f'Candidate pool: {len(records)} unique retained records; {sum(s["ok"] for s in searches)}/{len(LANES)} complete search lanes.')
+    write('candidates.json',pool);print(f'Candidate pool: {len(records)} unique retained records; {sum(s["ok"] for s in searches)}/{len(searches)} complete search lanes.')
     return pool
 
 def metadata_from(p,message):
