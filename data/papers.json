@@ -2768,30 +2768,6 @@
       "oa_url": "https://www.nature.com/articles/s41467-026-73180-3_reference.pdf",
       "pdf_url": "https://www.nature.com/articles/s41467-026-73180-3_reference.pdf",
       "is_retracted": false
-    },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索能否通过调节果实形态发生获得符合育种目标的辣椒果形；先定义果实长宽比和整齐度目标。",
-        "strategy_results": "原周报报道：Capsella rubella 的 CrJAG 与染色质调控和果实形态发生相关，突变伴随可及性及组蛋白修饰变化。此卡沿用已有解读，讨论前需要核对原论文的遗传干预、表型方向和证据。",
-        "pepper_basis": "这是来自其他植物基因功能的跨物种设想。辣椒对应同源基因、旁系同源关系及功能保守性尚未核验，不能仅凭基因名称认定可迁移。",
-        "engineering_outcome": "待验证设想：若同源功能和剂量效应得到支持，可比较表达调节或启动子调节方案；预期影响果形，但方向和幅度未知，暂不把完全敲除作为默认方案。",
-        "tradeoffs_metrics": "评估果实长宽比、果形一致性，同时记录单果重、坐果率、种子数和总产量，避免以果形变化替代实际改良收益。",
-        "next_step": "先阅读原文的干预和果形结果，确定理想果形；再核对目标辣椒品种中的同源基因及复制情况，据此决定是否值得设计改造。"
-      },
-      "en": {
-        "goal": "Explore whether modulation of fruit morphogenesis can produce pepper fruit shapes aligned with breeding goals. Define target length-to-width ratio and uniformity first.",
-        "strategy_results": "The archived digest reports a link between CrJAG, chromatin regulation and fruit morphogenesis in Capsella rubella, with accessibility and histone-mark changes in mutants. This card reuses that commentary; verify the original genetic intervention, phenotype direction and evidence before discussion.",
-        "pepper_basis": "This is a cross-species hypothesis inspired by gene function. Pepper orthology, paralogy and functional conservation have not been checked; gene names alone do not establish transferability.",
-        "engineering_outcome": "Untested proposal: if conserved function and dosage effects are supported, compare expression or promoter modulation. Fruit shape might change, but direction and magnitude are unknown. A complete knockout is not the default strategy.",
-        "tradeoffs_metrics": "Measure fruit length-to-width ratio and shape uniformity alongside fruit weight, fruit set, seed number and total yield, so a shape change is not mistaken for an improvement.",
-        "next_step": "Read the intervention and fruit-shape results and define the desired shape. Then check orthology and gene copies in the target pepper cultivar before deciding whether engineering is justified."
-      }
     }
   },
   {
@@ -3661,30 +3637,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "改善果实发育和品质调控",
-        "strategy_results": "辣椒中鉴定了AP2/ERF转录因子CaBBM，异源表达于拟南芥导致根系短化、花器发育异常等表型",
-        "pepper_basis": "辣椒中该基因高表达且具有核定位，功能迁移合理，缺乏辣椒本体遗传验证",
-        "engineering_outcome": "拟议辣椒中调控CaBBM表达以优化果实形态和发育过程",
-        "tradeoffs_metrics": "可能影响花粉产量及生长速率，成功指标为果实品质和生殖发育的综合改善",
-        "next_step": "辣椒基因编辑或转基因验证CaBBM的具体功能和调控网络"
-      },
-      "en": {
-        "goal": "Improve fruit development and quality regulation",
-        "strategy_results": "CaBBM identified in pepper; heterologous expression in Arabidopsis caused root shortening and altered floral morphology",
-        "pepper_basis": "High expression and nuclear localization in pepper suggest functional conservation, but lacks in planta genetic validation",
-        "engineering_outcome": "Propose modulation of CaBBM expression in pepper to optimize fruit morphology and development",
-        "tradeoffs_metrics": "Potential impacts on pollen yield and growth rate; success measured by combined fruit quality and reproductive development improvements",
-        "next_step": "Genetic editing or transgenic validation of CaBBM function and regulatory network in pepper"
-      }
-    },
     "doi": "10.3390/plants15152266",
     "evidence": {
       "source_type": "abstract",
@@ -3920,7 +3872,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1007/s00299-026-03965-9",
     "evidence": {
       "source_type": "abstract",
@@ -4151,7 +4102,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1016/j.plaphy.2026.111692",
     "evidence": {
       "source_type": "abstract",
@@ -4374,7 +4324,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3390/plants15162475",
     "evidence": {
       "source_type": "abstract",
@@ -4571,7 +4520,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1111/pce.70807",
     "evidence": {
       "source_type": "abstract",
@@ -4808,31 +4756,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "stress",
-        "yield"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提升辣椒抗旱能力及产量",
-        "strategy_results": "辣椒通过嫁接和生物动力纳米二氧化硅处理，在显著提升抗旱生理指标与产量的同时，转录组显示ABA信号及MAPK通路调控。",
-        "pepper_basis": "基于辣椒自身研究，结合胁迫相关基因调控，推测该策略适用于辣椒抗旱改良。",
-        "engineering_outcome": "通过基因组编辑或分子育种优化ABA和MAPK通路关键基因，预测提高辣椒耐旱和产量。",
-        "tradeoffs_metrics": "潜在纳米材料安全风险和代谢调控平衡，产量及抗旱效率为主要评价指标。",
-        "next_step": "小规模验证ABA及MAPK调控元件的基因表达和表观遗传修饰关联。"
-      },
-      "en": {
-        "goal": "Enhance pepper drought tolerance and yield",
-        "strategy_results": "In chili pepper, grafting combined with biodynamic nanosilica treatment significantly improved drought physiological traits and yield, with transcriptomics showing regulation in ABA signaling and MAPK pathways.",
-        "pepper_basis": "Based on pepper-specific studies and stress-related gene regulation, this strategy is inferred to be suitable for drought tolerance improvement in pepper.",
-        "engineering_outcome": "Genomic editing or molecular breeding targeting key genes in ABA and MAPK pathways is predicted to enhance pepper drought resistance and yield.",
-        "tradeoffs_metrics": "Potential risks of nanosilica safety and metabolic regulation balance; yield and drought resistance efficiency as primary evaluation criteria.",
-        "next_step": "Small-scale validation of gene expression and epigenetic modification correlations in ABA and MAPK regulatory elements."
-      }
-    },
     "doi": "10.3389/fpls.2026.1916999",
     "evidence": {
       "source_type": "abstract",
@@ -5010,7 +4933,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3390/plants15172715",
     "evidence": {
       "source_type": "abstract",
@@ -5335,7 +5257,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3390/plants15172620",
     "evidence": {
       "source_type": "abstract",
@@ -5655,7 +5576,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1007/s00299-026-03960-0",
     "evidence": {
       "source_type": "abstract",
@@ -5863,7 +5783,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.64898/2026.09.15.751767",
     "evidence": {
       "source_type": "abstract",
@@ -6074,30 +5993,6 @@
             "text": "First examine how chromatin accessibility and footprints were constructed across color-transition stages, the evidence from overexpressing the two DOF factors, and the experimental relationships among GGPPS1 expression, GGPP, and capsanthin. Then assess direct-binding evidence and genetic-background information for the candidate TFs; this digest is based on the abstract and has not reviewed the full text, figures, or supplementary materials."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒果实辣椒红素积累及红色品质。",
-        "strategy_results": "辣椒预印本报告，稳定过表达两个DOF因子会抑制GGPPS1表达、降低GGPP并减少辣椒红素积累；因此减弱其抑制作用是可能的改良方向，但摘要未报告该方向的干预结果。",
-        "pepper_basis": "研究本身在辣椒果实中开展，性状与目标作物直接相关；但摘要未提供品种间保守性、候选因子基因编号或内源功能验证，不能据此认定不同辣椒材料中的效应一致。",
-        "engineering_outcome": "可研究对候选DOF因子进行组织或成熟阶段限定的下调，预测可能增加前体供应和果实着色；这一改造效果尚未在辣椒中得到验证。",
-        "tradeoffs_metrics": "需监测其他类胡萝卜素与果实品质是否受影响，并定量测定辣椒红素、GGPP、成熟进程和商品性状；摘要未报告这些潜在代价。",
-        "next_step": "先在目标辣椒材料中确认候选因子与GGPPS1的表达关系，并测试降低候选因子表达后GGPPS1、GGPP及辣椒红素是否同向响应。"
-      },
-      "en": {
-        "goal": "Increase capsanthin accumulation and red color quality in pepper fruit.",
-        "strategy_results": "The pepper preprint reports that stable overexpression of two DOF factors represses GGPPS1 expression, lowers GGPP, and reduces capsanthin accumulation; weakening this repression is therefore a possible improvement direction, although the abstract does not report an intervention in that direction.",
-        "pepper_basis": "The study itself examines pepper fruit, so both the crop and trait are directly relevant; however, the abstract provides no evidence of conservation among varieties, candidate gene identifiers, or endogenous functional validation, so consistent effects across pepper materials cannot be assumed.",
-        "engineering_outcome": "A possible approach to investigate is tissue- or ripening-stage-restricted downregulation of the candidate DOF factors, with a predicted increase in precursor supply and fruit coloration; this modification has not been tested in pepper.",
-        "tradeoffs_metrics": "Monitor effects on other carotenoids and fruit quality, and quantify capsanthin, GGPP, ripening progression, and marketable traits; the abstract does not report these potential costs.",
-        "next_step": "First confirm the candidate factors' expression relationship with GGPPS1 in the target pepper material, then test whether reducing candidate-factor expression produces corresponding changes in GGPPS1, GGPP, and capsanthin."
       }
     },
     "doi": "10.21203/rs.3.rs-10699801/v1",
@@ -6393,30 +6288,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "stress"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒在盐胁迫下的耐受性，同时维持生长和产量。",
-        "strategy_results": "该研究报告，在其辣椒实验材料中过表达CaCRK10可改善盐胁迫下的耐受表型，并伴随抗氧化、K+/Na+平衡、渗透调节及SOS/NHX相关转录变化。",
-        "pepper_basis": "干预已在辣椒中进行，因而有直接作物依据；但摘要未证明不同品种或遗传背景中的效应一致，也未提供田间或产量数据，跨材料保守性仍未验证。",
-        "engineering_outcome": "可在目标育种材料中评估适度或组织适宜的CaCRK10表达增强，预测可能提高盐胁迫耐受性；目标材料中的效果和改造尚未验证。",
-        "tradeoffs_metrics": "可能的代价包括正常条件下生长或果实性状变化，摘要没有报告；以盐胁迫下存活和生长、K+/Na+、抗氧化指标及产量和果实品质作为可测成功标准。",
-        "next_step": "先在目标品种中确认CaCRK10序列与表达，并以独立材料的小规模盐处理试验核对耐受表型及生长、产量相关指标。"
-      },
-      "en": {
-        "goal": "Improve pepper tolerance to salt stress while maintaining growth and yield.",
-        "strategy_results": "In the pepper material used in the study, CaCRK10 overexpression reportedly improved the salt-stress tolerance phenotype and was accompanied by changes in antioxidant activity, K+/Na+ balance, osmotic adjustment, and SOS/NHX-related transcripts.",
-        "pepper_basis": "The intervention was performed in pepper, providing direct crop evidence; however, the abstract does not establish consistent effects across varieties or genetic backgrounds and provides no field or yield data, so transfer across materials remains unverified.",
-        "engineering_outcome": "CaCRK10 expression enhancement at an appropriate level or in suitable tissues could be evaluated in target breeding material, with a predicted improvement in salt-stress tolerance; the modification and its effects in the target material remain untested.",
-        "tradeoffs_metrics": "Possible costs could include changes in growth or fruit traits under non-stress conditions, which the abstract does not report; measurable success criteria include survival and growth under salt stress, K+/Na+ balance, antioxidant indicators, yield, and fruit quality.",
-        "next_step": "First confirm the CaCRK10 sequence and expression in the target variety, then use a small salt-treatment trial with independent material to check the tolerance phenotype and growth- and yield-related indicators."
-      }
-    },
     "doi": "10.3390/cimb48090965",
     "evidence": {
       "source_type": "abstract",
@@ -6662,30 +6533,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "stress"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索提高辣椒耐盐、耐旱性的遗传策略，同时避免果实商品性下降。",
-        "strategy_results": "研究在转基因番茄中过表达芒果MiYUCCA10A/B，报告耐盐和耐旱性增强、IAA升高；同时观察到早花和番茄果实变小，不能把胁迫改善视为没有代价。",
-        "pepper_basis": "番茄与辣椒同属茄科，提供有限的作物相关性；但候选基因来自芒果，摘要没有辣椒直系同源、旁系同源或功能证据，保守性未验证。",
-        "engineering_outcome": "可将辣椒中经验证的相关候选基因表达调节作为研究假设，预测可能影响耐逆性；该策略及其在辣椒中的胁迫收益和果实代价均未经测试。",
-        "tradeoffs_metrics": "需重点量化果实大小、产量、种子数、开花时间与盐旱条件下的存活和生长；早花不能替代开花整齐度或稳定性指标，摘要所见番茄果实变小提示潜在品质或产量成本。",
-        "next_step": "先在辣椒基因组中确认候选YUCCA基因的同源关系，并检查其组织表达及与生长素和胁迫响应的关联，再决定是否开展小规模功能验证。"
-      },
-      "en": {
-        "goal": "Explore a genetic strategy to improve salt and drought tolerance in pepper while avoiding loss of fruit marketability.",
-        "strategy_results": "The study overexpressed mango MiYUCCA10A/B in transgenic tomato and reported increased salt and drought tolerance and higher IAA; it also observed earlier flowering and smaller tomato fruit, so the stress-related improvement should not be treated as cost-free.",
-        "pepper_basis": "Tomato and pepper are both Solanaceae crops, providing limited crop relevance; however, the candidate genes are from mango, and the abstract provides no evidence for pepper orthology, paralogy, or function, so conservation remains unverified.",
-        "engineering_outcome": "Expression modulation of a related candidate gene, once validated in pepper, could be considered as a research hypothesis, with a predicted effect on stress tolerance; neither this strategy nor its stress benefits and fruit costs have been tested in pepper.",
-        "tradeoffs_metrics": "Measure fruit size, yield, seed number, flowering time, and survival and growth under salt and drought; earlier flowering is not a substitute for flowering uniformity or stability measures, and the smaller tomato fruit reported in the abstract signals a potential quality or yield cost.",
-        "next_step": "First establish the homology relationships of candidate YUCCA genes in the pepper genome and examine their tissue expression and associations with auxin and stress responses before deciding whether to conduct small-scale functional validation."
-      }
-    },
     "doi": "10.1007/s00299-026-03981-9",
     "evidence": {
       "source_type": "abstract",
@@ -6925,30 +6772,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "flowering_time"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "评估能否通过调节FT移动性改变辣椒开花时间，服务于育种周期管理；这不同于提高开花整齐度或稳定性。",
-        "strategy_results": "原研究在番茄中过表达柑橘CiFTIP1，观察到提早开花及开花相关基因表达变化；与CiFT共表达时提早开花更明显，嫁接实验也显示双过表达砧木能增强对野生型接穗的促花作用。",
-        "pepper_basis": "番茄与辣椒同属茄科，使该运输调控思路值得比较；但摘要没有提供辣椒同源基因、旁系同源关系、表达位置或功能保守性的证据。",
-        "engineering_outcome": "可在辣椒中测试候选FTIP样基因的表达调节或与FT联合调节，预测可能改变开花时间；该改造及其效果均未在辣椒中验证。",
-        "tradeoffs_metrics": "需权衡提早开花与营养生长、坐果和产量的关系；记录开花时间、植株生长、坐果率、果实产量及多环境重复性，并分别评估时间、整齐度和稳定性。",
-        "next_step": "先在辣椒材料中确认候选FTIP与FT基因的序列关系、组织表达及其与开花时间的相关性，再决定是否开展小规模功能验证。"
-      },
-      "en": {
-        "goal": "Assess whether changing FT mobility could alter flowering time in pepper for breeding-cycle management; this is distinct from improving flowering uniformity or stability.",
-        "strategy_results": "In the original study, citrus CiFTIP1 was overexpressed in tomato, where earlier flowering and changes in the expression of flowering-related genes were observed. Co-expression with CiFT produced a stronger early-flowering effect, and grafting showed that double-overexpression rootstocks promoted flowering in wild-type scions.",
-        "pepper_basis": "Because tomato and pepper are both in the Solanaceae, the transport-regulation idea merits comparison; however, the abstract provides no evidence for a pepper homolog, paralog relationships, expression location, or conserved function.",
-        "engineering_outcome": "Expression modulation of a candidate pepper FTIP-like gene, alone or together with FT, could be tested and might alter flowering time; this modification and its effects have not been tested in pepper.",
-        "tradeoffs_metrics": "Earlier flowering may trade off against vegetative growth, fruit set, or yield. Measure flowering time, plant growth, fruit-set rate, fruit yield, and repeatability across environments, assessing timing, uniformity, and stability separately.",
-        "next_step": "First establish sequence relationships and tissue expression for candidate pepper FTIP and FT genes, and assess their association with flowering time before deciding whether to conduct a small-scale functional test."
-      }
-    },
     "doi": "10.1007/s00425-026-05169-7",
     "evidence": {
       "source_type": "abstract",
@@ -7147,7 +6970,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1039/d6np00009f",
     "evidence": {
       "source_type": "abstract",
@@ -7389,7 +7211,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1093/plcell/koag298",
     "evidence": {
       "source_type": "abstract",
@@ -7577,30 +7398,6 @@
             "text": "First inspect the experimental logic for firmness phenotypes in VSF-1 knockout and overexpression lines, DAP-seq target identification, and TBG6 validation; then examine how the cell-wall-remodeling transcriptional network relates to fruit developmental stages."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒果实硬度，作为果实品质性状候选方向。",
-        "strategy_results": "番茄中CRISPR敲除VSF-1降低硬度、过表达提高硬度；摘要还报告其调控网络包含细胞壁相关基因，并将TBG6鉴定为直接靶标。",
-        "pepper_basis": "番茄与辣椒同属茄科，果实硬度具有性状迁移讨论价值；但辣椒中的同源关系、旁系同源分工和基因功能尚无证据，保守性未验证。",
-        "engineering_outcome": "可在确认辣椒候选基因身份和功能后测试调节其表达或进行定点编辑；硬度改善及其幅度在辣椒中均未测试。",
-        "tradeoffs_metrics": "需评估硬度变化是否伴随成熟、风味、细胞壁组成或采后表现变化；测量硬度、成熟进程、感官品质和储藏期间失水或腐损等指标。",
-        "next_step": "先鉴定辣椒中可能的VSF-1同源/旁系同源基因，并检查果实发育阶段表达及候选TBG6相关调控关系。"
-      },
-      "en": {
-        "goal": "Improve pepper fruit firmness as a candidate fruit-quality trait.",
-        "strategy_results": "In tomato, CRISPR knockout of VSF-1 reduced firmness and overexpression increased it; the abstract also reports a regulatory network containing cell-wall-related genes and identifies TBG6 as a direct target.",
-        "pepper_basis": "Tomato and pepper are both in the Solanaceae, making fruit firmness a relevant trait for transfer to consider; however, orthology, paralog specialization, and gene function in pepper are not established, and conservation is unverified.",
-        "engineering_outcome": "After confirming the identity and function of a pepper candidate, its expression could be tuned or it could be edited; any firmness improvement and its magnitude remain untested in pepper.",
-        "tradeoffs_metrics": "Assess whether altered firmness is accompanied by changes in ripening, flavor, cell-wall composition, or postharvest performance; measure firmness, ripening progression, sensory quality, and water loss or decay during storage.",
-        "next_step": "First identify possible pepper VSF-1 orthologs/paralogs and examine their expression during fruit development and candidate regulatory relationships with TBG6-related genes."
       }
     },
     "doi": "10.1093/hr/uhag181",
@@ -7888,30 +7685,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "改善辣椒果实香气这一果实品质性状。",
-        "strategy_results": "梨中H₂S介导的ERF106 Cys162硫巯基化削弱其与MYB21互作并抑制香气合成；PuMYB21可激活PuFAD8，且PuFAD8在番茄异源过表达和敲除实验中支持其促进香气形成。",
-        "pepper_basis": "梨和番茄中的结果为果实香气调控提供候选网络思路；辣椒中的同源关系、旁系同源功能、底物组成及香气效应均未确定，保守性未验证。",
-        "engineering_outcome": "可在确定辣椒候选基因后测试调控TF—香气合成基因模块或改变候选基因表达；预期对香气的影响在辣椒中未测试，且不应预设方向或幅度。",
-        "tradeoffs_metrics": "香气改变可能伴随脂肪酸组成、成熟过程或其他品质性状变化；测量挥发性香气谱、相关前体、成熟进程及感官评价，并监测植株生长和果实产量。",
-        "next_step": "先在辣椒成熟果实中筛查候选同源基因及其表达，并测定目标香气代谢物是否与候选基因表达共变。"
-      },
-      "en": {
-        "goal": "Improve pepper fruit aroma as a fruit-quality trait.",
-        "strategy_results": "In pear, H₂S-mediated persulfidation of ERF106 at Cys162 weakens its interaction with MYB21 and suppresses aroma synthesis; PuMYB21 activates PuFAD8, and heterologous overexpression and knockout experiments in tomato support a role for PuFAD8 in promoting aroma formation.",
-        "pepper_basis": "Results in pear and tomato provide a candidate network concept for fruit aroma regulation; orthology, paralog function, substrate composition, and aroma effects in pepper are undetermined, and conservation is unverified.",
-        "engineering_outcome": "After identifying pepper candidate genes, the TF–aroma-biosynthesis gene module or expression of a candidate gene could be tested; effects on aroma remain untested in pepper, and neither direction nor magnitude should be assumed.",
-        "tradeoffs_metrics": "Aroma changes may be accompanied by changes in fatty-acid composition, ripening, or other quality traits; measure volatile profiles, related precursors, ripening progression, and sensory evaluations, while monitoring plant growth and fruit yield.",
-        "next_step": "First screen for candidate orthologs and their expression in ripening pepper fruit, and test whether target aroma metabolites covary with candidate-gene expression."
-      }
-    },
     "doi": "10.1111/tpj.71129",
     "evidence": {
       "source_type": "abstract",
@@ -8137,30 +7910,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "调节辣椒果实果皮绿度或叶绿素相关颜色性状。",
-        "strategy_results": "桃中VIGS沉默PpAPRR2降低果实叶绿素；桃PpAPRR2在番茄异源过表达后使果实更绿、叶绿素增加，并伴随叶绿素合成相关表达增强和降解受抑。",
-        "pepper_basis": "桃和番茄实验支持叶绿素调控可影响果实颜色，但辣椒中的同源关系、旁系同源功能及目标成熟阶段的性状需求未明确，保守性未验证。",
-        "engineering_outcome": "可在确认辣椒候选基因和目标果色后，测试调节其表达或编辑相关调控位点；预期果色变化在辣椒中未测试。",
-        "tradeoffs_metrics": "持续绿度可能影响成熟外观、成熟进程、风味或消费者接受度；测量果皮叶绿素、颜色参数、成熟时间、风味和产量。",
-        "next_step": "先核查辣椒候选ARR-B基因的系统发育关系与果实组织表达，并确定目标是早期绿度还是成熟果颜色。"
-      },
-      "en": {
-        "goal": "Modify pepper fruit peel greenness or a chlorophyll-related color trait.",
-        "strategy_results": "VIGS silencing of PpAPRR2 in peach reduced fruit chlorophyll; heterologous overexpression of peach PpAPRR2 in tomato made fruit greener and increased chlorophyll, alongside increased expression related to chlorophyll synthesis and suppressed degradation.",
-        "pepper_basis": "Experiments in peach and tomato support the potential for chlorophyll regulation to affect fruit color, but orthology, paralog function, and trait requirements at the target pepper ripening stage are unresolved; conservation is unverified.",
-        "engineering_outcome": "After confirming a pepper candidate gene and desired fruit color, its expression or related regulatory sites could be tested; any predicted color change remains untested in pepper.",
-        "tradeoffs_metrics": "Persistent greenness may affect mature-fruit appearance, ripening, flavor, or consumer acceptance; measure peel chlorophyll, color parameters, time to ripening, flavor, and yield.",
-        "next_step": "First check the phylogenetic relationship and fruit-tissue expression of pepper ARR-B candidates, and define whether the goal is early-stage greenness or mature-fruit color."
-      }
-    },
     "doi": "10.1007/s00299-026-04002-5",
     "evidence": {
       "source_type": "abstract",
@@ -8381,30 +8130,6 @@
             "text": "First examine the effects of W289A on protein dimerization and conformation, and distinguish results for seedling stress tolerance, early transcriptional responses, and chlorophyll in mature fruit; do not combine these stage-specific effects into a single conclusion when assessing an engineering strategy."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "stress"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒对UV-B胁迫的耐受性。",
-        "strategy_results": "番茄转基因表达SlUVR8W289A后，即使无UV-B处理也改变光形态建成，并使植株对UV-B胁迫表现出耐受；摘要同时指出幼苗早期UV-B诱导转录响应未被激活。",
-        "pepper_basis": "番茄与辣椒同属茄科，UV-B响应值得作为辣椒胁迫性状候选方向；辣椒同源基因功能、对应变体效果和保守性尚未验证。",
-        "engineering_outcome": "在确认辣椒候选基因和变体作用后，可测试定向调节UVR8信号；预测的耐UV-B改善在辣椒中未测试，且不应假设其复现番茄全部表型。",
-        "tradeoffs_metrics": "需关注光形态建成、热形态反应、早期胁迫转录、果实叶绿素和生长产量间的权衡；在受控UV-B条件下测定存活、生物量、损伤、开花结实及果实性状。",
-        "next_step": "先确定辣椒UVR8候选基因及其组织表达，并在短期受控UV-B处理中检测候选通路是否被诱导。"
-      },
-      "en": {
-        "goal": "Improve UV-B stress tolerance in pepper.",
-        "strategy_results": "Transgenic expression of tomato SlUVR8W289A altered photomorphogenesis even without UV-B treatment and conferred UV-B stress tolerance; the abstract also notes that early UV-B-induced transcriptional responses in seedlings were not activated.",
-        "pepper_basis": "Tomato and pepper are both in the Solanaceae, making UV-B responses a candidate direction for pepper stress traits; function of a pepper ortholog, effects of a corresponding variant, and conservation remain unverified.",
-        "engineering_outcome": "After confirming a pepper candidate gene and the effect of a variant, targeted tuning of UVR8 signaling could be tested; predicted improvement in UV-B tolerance remains untested in pepper, and the full tomato phenotype should not be assumed.",
-        "tradeoffs_metrics": "Assess tradeoffs among photomorphogenesis, thermomorphogenic responses, early stress transcription, fruit chlorophyll, growth, and yield; measure survival, biomass, damage, flowering and fruit set, and fruit traits under controlled UV-B.",
-        "next_step": "First identify pepper UVR8 candidates and their tissue expression, then test whether candidate pathways are induced during a short, controlled UV-B treatment."
       }
     },
     "doi": "10.1016/j.plantsci.2026.113473",
@@ -8650,30 +8375,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "stress"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "评估能否提高辣椒低温胁迫下的耐受性。",
-        "strategy_results": "茶树研究报告精氨酸处理促进蜡质相关变化并缓解冷害；CsKCS3沉默和拟南芥异源过表达支持其与蜡质合成及耐寒有关，CsSDG36与H3K4me3增加相关。",
-        "pepper_basis": "蜡质屏障和低温响应为可检验的跨物种性状基础，但摘要没有证明辣椒存在功能对应的同源基因或保守调控关系。",
-        "engineering_outcome": "可先在辣椒验证候选同源基因表达或评估精氨酸处理；任何编辑或表达调控提高耐寒性的结果均尚未在辣椒测试。",
-        "tradeoffs_metrics": "可能需权衡生长、果实表面特性及处理成本；测量冷害、存活或生长、蜡质组成、产量及果实品质。",
-        "next_step": "在辣椒低温处理材料中检测候选蜡质合成基因表达和角质层/蜡质变化，并先确认候选基因同源关系。"
-      },
-      "en": {
-        "goal": "Assess whether cold-stress tolerance in pepper can be improved.",
-        "strategy_results": "The tea study reports that arginine treatment promotes wax-related changes and alleviates cold injury; CsKCS3 silencing and heterologous overexpression in Arabidopsis support its association with wax synthesis and cold tolerance. CsSDG36 is associated with increased H3K4me3.",
-        "pepper_basis": "The wax barrier and cold response provide testable cross-species trait rationale, but the abstract does not establish a functionally corresponding pepper homolog or conserved regulatory relationship.",
-        "engineering_outcome": "First test expression of candidate homologs in pepper or evaluate arginine treatment; any improvement in cold tolerance through editing or expression modulation remains untested in pepper.",
-        "tradeoffs_metrics": "Potential tradeoffs include growth, fruit-surface properties, and treatment costs; measure cold injury, survival or growth, wax composition, yield, and fruit quality.",
-        "next_step": "Measure candidate wax-biosynthesis gene expression and cuticle/wax changes in cold-treated pepper material, while first confirming candidate-gene orthology."
-      }
-    },
     "doi": "10.1111/pce.70978",
     "evidence": {
       "source_type": "abstract",
@@ -8899,30 +8600,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "nutrition"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒果实营养品质，重点考察可溶性固形物和生育酚。",
-        "strategy_results": "番茄研究用LbCas12a在SlGLK2失功能背景引入13 bp缺失恢复阅读框，报告叶绿素与质体发育增强，以及成熟果实总可溶性固形物和生育酚上升。",
-        "pepper_basis": "番茄与辣椒同属茄科且均为果实作物，提供性状研究依据；摘要没有给出辣椒GLK同源关系、失功能变异或功能保守性证据。",
-        "engineering_outcome": "若辣椒中确认存在对应的受损等位基因，可探索修复阅读框或恢复表达；预期品质效果尚未在辣椒测试。",
-        "tradeoffs_metrics": "需评估果实颜色、风味、成熟进程和产量是否受影响；测量生育酚、可溶性固形物、色素、单果产量及多环境稳定性。",
-        "next_step": "先在辣椒果实中确认GLK候选基因表达、等位变异和功能证据，再决定是否开展小规模等位基因修复。"
-      },
-      "en": {
-        "goal": "Improve pepper fruit nutritional quality, focusing on soluble solids and tocopherol.",
-        "strategy_results": "In tomato, the study used LbCas12a to introduce a 13-bp deletion that restored the reading frame in an SlGLK2 loss-of-function background, reporting increased chlorophyll and plastid development and higher total soluble solids and tocopherol in ripe fruit.",
-        "pepper_basis": "Tomato and pepper are both Solanaceae fruit crops, providing a basis for trait investigation; the abstract gives no evidence on pepper GLK orthology, loss-of-function variants, or functional conservation.",
-        "engineering_outcome": "If a corresponding damaged allele is confirmed in pepper, reading-frame repair or restoration of expression could be explored; the expected quality effects have not been tested in pepper.",
-        "tradeoffs_metrics": "Assess potential effects on fruit color, flavor, ripening progression, and yield; measure tocopherol, soluble solids, pigments, per-fruit yield, and stability across environments.",
-        "next_step": "First confirm GLK candidate expression, allelic variation, and functional evidence in pepper fruit, then decide whether to conduct a small-scale allele-repair test."
-      }
-    },
     "doi": "10.1007/s00299-026-04024-z",
     "evidence": {
       "source_type": "abstract",
@@ -9098,30 +8775,6 @@
             "text": "First inspect the water-treatment and quality-assessment conditions, results from SlNAP2 knockout and overexpression, and evidence for SlNAP2 binding to and activating the five promoters. Then check how downstream-gene functional analyses support the carotenoid and ascorbic-acid changes."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "nutrition"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "在不造成明显产量损失的前提下提高辣椒果实营养品质。",
-        "strategy_results": "番茄研究报告中度水分亏缺提高多种类胡萝卜素、可溶性固形物、可溶性蛋白和抗坏血酸；SlNAP2敲除降低品质，过表达在该处理下提高品质，并直接激活五个相关合成基因启动子。",
-        "pepper_basis": "番茄与辣椒同属茄科，且目标均为果实营养性状；摘要没有确认辣椒对应基因的同源/旁系同源关系或功能保守性。",
-        "engineering_outcome": "可在确认辣椒候选基因后探索表达调控或与适度水分管理结合；提高营养成分且不减产的效果尚未在辣椒测试。",
-        "tradeoffs_metrics": "可能的代价包括水分利用、果实大小、成熟速度或产量变化；测量主要营养成分、单株产量、果实发育和水分利用，并开展多环境比较。",
-        "next_step": "先确认辣椒NAP类候选基因在果实中的表达和遗传功能，并在小规模水分处理下检测品质与产量响应。"
-      },
-      "en": {
-        "goal": "Improve pepper fruit nutritional quality without causing a substantial yield loss.",
-        "strategy_results": "The tomato study reports that moderate water deficit increased several carotenoids, soluble solids, soluble protein, and ascorbic acid; SlNAP2 knockout reduced quality, overexpression improved quality under that treatment, and SlNAP2 directly activated the promoters of five related biosynthesis genes.",
-        "pepper_basis": "Tomato and pepper are both Solanaceae, and both target fruit nutritional traits; the abstract does not confirm orthology/paralogy or functional conservation of the corresponding pepper gene.",
-        "engineering_outcome": "After confirming a pepper candidate, expression modulation or combination with moderate water management could be explored; improved nutritional components without yield loss have not been tested in pepper.",
-        "tradeoffs_metrics": "Potential costs include changes in water use, fruit size, ripening speed, or yield; measure key nutritional components, per-plant yield, fruit development, and water use, with comparisons across environments.",
-        "next_step": "First confirm expression and genetic function of a pepper NAP-family candidate in fruit, then test quality and yield responses under a small-scale water treatment."
       }
     },
     "doi": "10.1111/pce.70979",
@@ -9305,30 +8958,6 @@
             "text": "First inspect the tomato overexpression results for coloration, firmness, calcium content, and ripening period, followed by the yeast complementation and Arabidopsis calcium-transport validation. Keep the reported experimental observations distinct from the proposed mechanism involving the Ca2+ signaling module."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索延缓辣椒果实软化和成熟、改善采后品质的可能性。",
-        "strategy_results": "Cerasus humilis的ChCAX3在番茄中过表达后提高果实钙含量、延迟着色、减少软化并使成熟期约延长14天；酵母和拟南芥实验支持其钙转运活性。",
-        "pepper_basis": "番茄果实实验提供了茄科果实成熟性状的间接依据；摘要未确认辣椒中的对应基因、功能保守性或果实钙稳态调控关系。",
-        "engineering_outcome": "可在确认辣椒候选基因后探索组织或阶段适宜的表达调节；延缓成熟、提高硬度或延长贮藏的效果尚未在辣椒测试。",
-        "tradeoffs_metrics": "可能影响成熟整齐度、风味、营养、种子发育或采后表现；测量成熟时间、硬度、钙含量、失水、腐损、风味及采收一致性。",
-        "next_step": "先确认辣椒CAX候选基因与ChCAX3的同源关系，并在果实发育及成熟阶段测定表达和钙分布。"
-      },
-      "en": {
-        "goal": "Explore the possibility of delaying pepper fruit softening and ripening to improve postharvest quality.",
-        "strategy_results": "Overexpression of Cerasus humilis ChCAX3 in tomato increased fruit calcium content, delayed coloration, reduced softening, and extended the ripening period by approximately 14 days; yeast and Arabidopsis assays supported its calcium-transport activity.",
-        "pepper_basis": "The tomato fruit experiment provides indirect evidence for a Solanaceae fruit-ripening trait; the abstract does not establish a corresponding pepper gene, functional conservation, or a role in pepper fruit calcium homeostasis.",
-        "engineering_outcome": "After confirming a pepper candidate, tissue- or stage-appropriate expression modulation could be explored; delayed ripening, increased firmness, or longer storage has not been tested in pepper.",
-        "tradeoffs_metrics": "Potential effects include ripening uniformity, flavor, nutrition, seed development, or postharvest performance; measure ripening time, firmness, calcium content, water loss, decay, flavor, and harvest uniformity.",
-        "next_step": "First confirm orthology between a pepper CAX candidate and ChCAX3, then measure expression and calcium distribution during fruit development and ripening."
       }
     },
     "doi": "10.1093/jxb/erag512",
@@ -9596,30 +9225,6 @@
             "text": "First inspect the evidence linking the 845-bp variant to GhEBS1 expression, chromatin features, and cotton-boll phenotype, along with the tomato heterologous-expression and GhEBS1 protein-interaction results. Then check the chromatin-assay methods and the background used to evaluate the elite allele, which are not specified in the abstract."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "yield"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索增加辣椒果实大小及单果产量的可能性。",
-        "strategy_results": "棉花研究将GhEBS1鉴定为棉铃大小正调控因子；棉花、番茄和拟南芥中的过表达或异源表达均报告相应果实/器官增大，优良棉花等位基因与铃重增加相关。",
-        "pepper_basis": "番茄异源表达提供有限的茄科参考，但摘要没有证明辣椒存在功能对应基因、保守互作伙伴或同等效应。",
-        "engineering_outcome": "在辣椒候选基因与互作网络得到验证后，可探索调节其表达或天然等位变异；增大果实或提高产量的结果尚未在辣椒测试。",
-        "tradeoffs_metrics": "果实增大可能伴随果数、成熟、种子或品质权衡；测量单果重、果数、总产量、果实尺寸分布、品质和植株生长。",
-        "next_step": "先在辣椒膨大果实中确认候选基因表达与同源关系，并检验其与细胞增殖标记的表达关联。"
-      },
-      "en": {
-        "goal": "Explore the possibility of increasing pepper fruit size and per-fruit yield.",
-        "strategy_results": "The cotton study identified GhEBS1 as a positive regulator of boll size; overexpression or heterologous expression in cotton, tomato, and Arabidopsis reportedly enlarged the corresponding fruits or organs, and an elite cotton allele was associated with increased boll weight.",
-        "pepper_basis": "Heterologous expression in tomato provides limited Solanaceae reference, but the abstract does not establish a functionally corresponding pepper gene, conserved interaction partners, or an equivalent effect.",
-        "engineering_outcome": "After validating a pepper candidate and its interaction network, expression modulation or natural allelic variation could be explored; fruit enlargement or increased yield has not been tested in pepper.",
-        "tradeoffs_metrics": "Larger fruit may trade off against fruit number, ripening, seed traits, or quality; measure per-fruit weight, fruit number, total yield, fruit-size distribution, quality, and plant growth.",
-        "next_step": "First confirm candidate-gene expression and orthology in expanding pepper fruit, and test its expression association with cell-proliferation markers."
       }
     },
     "doi": "10.1111/pbi.70761",
@@ -9964,30 +9569,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "stress"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒低温胁迫下的耐受能力，同时评估植株生长与产量表现。",
-        "strategy_results": "原研究在辣椒中以VIGS沉默和瞬时过表达CaSNF1，并在拟南芥中稳定过表达；摘要报告CaSNF1正向调节耐冷响应，沉默伴随氧化损伤增加和抗氧化能力下降。",
-        "pepper_basis": "CaSNF1及其与CaHD-ZIP的互作研究直接来自辣椒，具备物种内的初步依据；但摘要未报告不同辣椒种质中的等位变异、稳定遗传材料或田间验证。",
-        "engineering_outcome": "可研究利用稳定遗传或表达调控增强辣椒CaSNF1活性，预测有助于提高低温耐受；这种改良结果尚未由摘要所述的稳定辣椒材料或田间试验验证。",
-        "tradeoffs_metrics": "可能的代价包括常温生长、发育或产量变化，以及广泛胁迫响应造成的资源分配影响；应测定冷害、存活与恢复、生物量、开花结果和产量，并在常温对照下比较。",
-        "next_step": "先在不同辣椒材料中确认CaSNF1表达、冷处理响应及CaHD-ZIP相关性，并以小规模稳定遗传材料测试耐冷表型和常温生长代价。"
-      },
-      "en": {
-        "goal": "Improve pepper tolerance to low-temperature stress while assessing plant growth and yield.",
-        "strategy_results": "The source study used VIGS silencing and transient overexpression of CaSNF1 in pepper, and stable overexpression in Arabidopsis. The abstract reports that CaSNF1 positively regulates cold responses; silencing was accompanied by greater oxidative damage and reduced antioxidant capacity.",
-        "pepper_basis": "CaSNF1 and its interaction with CaHD-ZIP were studied directly in pepper, providing initial within-species support. However, the abstract does not report allelic variation across pepper germplasm, stable inherited pepper lines, or field validation.",
-        "engineering_outcome": "Stable genetic modification or expression control to enhance pepper CaSNF1 activity could be investigated, with a predicted improvement in low-temperature tolerance. This outcome has not been validated in stable pepper material or field trials described in the abstract.",
-        "tradeoffs_metrics": "Potential costs include changes to growth, development, or yield under normal temperatures, and resource-allocation effects from broad stress responses. Measure cold injury, survival and recovery, biomass, flowering and fruit set, and yield, with normal-temperature controls.",
-        "next_step": "First confirm CaSNF1 expression, cold-treatment responses, and association with CaHD-ZIP across pepper materials, then test cold phenotypes and normal-temperature growth costs in small-scale stable genetic material."
-      }
-    },
     "doi": "10.1007/s00122-026-05413-4",
     "evidence": {
       "source_type": "abstract",
@@ -10196,31 +9777,6 @@
             "text": "First check whether LbbHLH36 expression, transcription of key biosynthesis genes, PSY/PDS and CCD4 activities, and fruit pigment measurements agree in the transgenic tomatoes. Then examine the tissues and conditions used in the stress-induction experiments, avoiding interpreting expression responses alone as evidence of stress tolerance or fruit-quality benefit."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "nutrition",
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒果实类胡萝卜素含量，改善营养与果实品质。",
-        "strategy_results": "原研究将枸杞LbbHLH36异源过表达于番茄Micro Tom；摘要报告果实总类胡萝卜素、番茄红素和β-胡萝卜素增加，并伴随合成相关指标增强及CCD4活性降低。",
-        "pepper_basis": "番茄与辣椒同属茄科，且研究涉及果实色素代谢，提供有限的跨作物研究依据；但摘要没有验证辣椒同源基因、旁系同源关系、表达模式或功能保守性。",
-        "engineering_outcome": "可在辣椒中测试表达LbbHLH36或经验证的辣椒候选同源基因，预测可能提高果实类胡萝卜素；该策略在辣椒中尚未测试，且不能预设效应大小。",
-        "tradeoffs_metrics": "可能影响果实成熟、其他色素组成、风味、植株胁迫响应或产量；应同时测定多种类胡萝卜素、成熟进程、风味指标、植株生长和商品产量。",
-        "next_step": "先确认辣椒中候选同源基因的序列关系及果实成熟期表达，再以小规模表达试验检测色素组成和成熟/生长代价。"
-      },
-      "en": {
-        "goal": "Increase carotenoid content in pepper fruit to improve nutritional value and fruit quality.",
-        "strategy_results": "The source study heterologously overexpressed goji LbbHLH36 in tomato Micro Tom. The abstract reports increases in total fruit carotenoids, lycopene, and β-carotene, accompanied by enhanced biosynthesis-related measures and reduced CCD4 activity.",
-        "pepper_basis": "Tomato and pepper are both in the Solanaceae, and the study concerns fruit pigment metabolism, providing a limited basis for cross-crop investigation. However, the abstract does not validate pepper homologs, paralog relationships, expression patterns, or functional conservation.",
-        "engineering_outcome": "Expression of LbbHLH36 or a validated pepper candidate homolog could be tested in pepper, with a predicted potential to increase fruit carotenoids. This strategy has not been tested in pepper, and no effect size can be assumed.",
-        "tradeoffs_metrics": "Potential effects include changes in fruit ripening, other pigment composition, flavor, plant stress responses, or yield. Measure multiple carotenoids, ripening progression, flavor traits, plant growth, and marketable yield.",
-        "next_step": "First establish the sequence relationships and fruit-ripening expression of candidate pepper homologs, then use a small-scale expression test to measure pigment composition and ripening/growth costs."
       }
     },
     "doi": "10.1016/j.plantsci.2026.113544",
@@ -10437,31 +9993,6 @@
             "text": "First check the evidence for SlJMJ6/RIN co-occupancy, CArG motif enrichment, and reduced SlJMJ6 occupancy in the rin mutant, as well as the correspondence between H3K27me3 changes and target-gene transcription. Then compare the effects of SlJMJ6 or RIN loss on carotenoid phenotypes and ripening-related genes to assess whether the genetic perturbation, chromatin state, and metabolic output evidence is consistent."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "nutrition",
-        "fruit_quality"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "提高辣椒成熟果实的类胡萝卜素积累，改善营养与果实品质。",
-        "strategy_results": "原研究在番茄中报告RIN与SlJMJ6协同促进类胡萝卜素积累并激活PSY1、DXS1、ZISO等基因；两者缺失伴随靶位点H3K27me3升高和相关基因表达降低。",
-        "pepper_basis": "番茄与辣椒同属茄科，且研究连接成熟TF、H3K27me3和果实色素代谢；但摘要未验证辣椒中的直系同源关系、旁系同源功能或目标位点调控保守性。",
-        "engineering_outcome": "可探索在辣椒成熟果实中增强经验证的候选因子功能，或针对候选色素基因调控区进行定点表观调控，预测有望提升类胡萝卜素；该策略尚未在辣椒测试，具体改造方式和结果均待验证。",
-        "tradeoffs_metrics": "可能改变成熟时间、成熟同步性、其他色素和风味，或影响植株生长与产量；应同时测定类胡萝卜素谱、成熟进程、商品性、植株生长及产量。",
-        "next_step": "先确认辣椒成熟期候选TF/去甲基化酶的同源关系与表达，并检验其与候选启动子占据、H3K27me3状态及色素基因表达的对应关系。"
-      },
-      "en": {
-        "goal": "Increase carotenoid accumulation in ripening pepper fruit to improve nutritional value and fruit quality.",
-        "strategy_results": "In tomato, the source study reports that RIN and SlJMJ6 cooperate to promote carotenoid accumulation and activate genes including PSY1, DXS1, and ZISO. Loss of either factor was accompanied by increased H3K27me3 at target loci and reduced expression of related genes.",
-        "pepper_basis": "Tomato and pepper are both in the Solanaceae, and the study links a ripening TF, H3K27me3, and fruit pigment metabolism. However, the abstract does not validate orthology, paralog function, or conservation of target-locus regulation in pepper.",
-        "engineering_outcome": "One could explore enhancing the function of validated candidate factors in ripening pepper fruit, or targeted epigenetic regulation of candidate pigment-gene regulatory regions, with a predicted potential to increase carotenoids. This strategy has not been tested in pepper, and both the specific modification and its outcome remain to be validated.",
-        "tradeoffs_metrics": "Possible effects include changes in ripening time, ripening synchrony, other pigments and flavor, or plant growth and yield. Measure carotenoid profiles, ripening progression, marketability, plant growth, and yield.",
-        "next_step": "First establish the homology and expression of candidate pepper ripening TFs/demethylases, and test their correspondence with candidate promoter occupancy, H3K27me3 state, and pigment-gene expression."
       }
     },
     "doi": "10.1111/nph.71672",
@@ -10738,30 +10269,6 @@
             "text": "First check the evidence chain linking the 3′-UTR methylation difference to CACGAT-site binding, the chromatin loop, and CliSWEET14 expression; then examine the support for the ABA–CliABF3–CliNAC56 cascade and sucrose accumulation, and how the authors distinguish association from functional effects. The abstract gives no figure numbers; read the paper by these topics, without assuming that the full text, figures, or supplementary materials have been reviewed."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索提高辣椒果实糖含量、改善风味品质的调控靶点。",
-        "strategy_results": "柑橘甜柠檬中CliSWEET14高表达和较高蔗糖积累与其3′UTR局部高甲基化、ABA—CliABF3—CliNAC56调控相关；摘要提出甲基化可削弱ClibHLH105抑制，但没有报告辣椒干预结果。",
-        "pepper_basis": "糖转运和ABA响应是可在辣椒果实成熟网络中检验的候选过程；摘要没有提供辣椒对应基因的直系同源、旁系同源、顺式元件保守性或功能证据。",
-        "engineering_outcome": "假设性方案：在辣椒中先测试候选糖转运基因3′UTR顺式元件甲基化或其转录因子调控，若验证成立，再评估靶向调节该元件能否提高果实糖含量；此类工程干预在辣椒中尚未测试。",
-        "tradeoffs_metrics": "需同时衡量可溶性糖/蔗糖、果实风味与成熟进程，并监测产量、果实大小及ABA相关生长或胁迫响应是否受影响；可能的权衡尚未知。",
-        "next_step": "先在辣椒成熟果实中鉴定候选糖转运基因及3′UTR序列，并测定其甲基化、表达和糖含量是否共变；此后再做针对性功能验证。"
-      },
-      "en": {
-        "goal": "Identify regulatory targets that could improve pepper fruit sugar content and flavor quality.",
-        "strategy_results": "In sweet lemon, high CliSWEET14 expression and greater sucrose accumulation are associated with local 3′-UTR hypermethylation and the ABA–CliABF3–CliNAC56 regulatory pathway; the abstract proposes that methylation may weaken ClibHLH105 repression but reports no intervention in pepper.",
-        "pepper_basis": "Sugar transport and ABA responses are candidate processes to test in the pepper fruit-ripening network; the abstract provides no evidence for corresponding pepper orthologs, paralogs, conserved cis-elements, or function.",
-        "engineering_outcome": "Hypothesis: first test a candidate sugar-transporter gene’s 3′-UTR cis-element methylation or its transcription-factor regulation in pepper, then, if supported, assess whether targeted modulation of that element can raise fruit sugar content; this engineering intervention has not been tested in pepper.",
-        "tradeoffs_metrics": "Measure soluble sugars/sucrose, fruit flavor, and ripening progression together, and monitor possible effects on yield, fruit size, and ABA-related growth or stress responses; potential tradeoffs are unknown.",
-        "next_step": "First identify candidate sugar-transporter genes and 3′-UTR sequences in ripening pepper fruit, and test whether their methylation and expression covary with sugar content; then proceed to targeted functional validation."
       }
     },
     "doi": "10.1002/advs.78518",
@@ -11048,30 +10555,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "yield"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "评估钙信号调节是否能成为辣椒果实大小及单株产量改良的候选方向。",
-        "strategy_results": "番茄研究发现CNGC16启动子自然变异与表达和果重关联，功能实验支持CNGC16促进果实细胞分裂并维持胞质Ca²⁺稳态，且报告与CaM6的物理和遗传互作；摘要没有报告辣椒干预。",
-        "pepper_basis": "番茄果实重量性状为在辣椒中检验钙信号候选通路提供了依据，但辣椒中的同源/旁系同源关系、表达、遗传效应和通路功能均未由摘要确认。",
-        "engineering_outcome": "假设性方案：在辣椒中先确定功能对应的候选钙通道，再评估调节其启动子表达或活性是否改变果实细胞分裂和果重；该改造及预期增产效果均未在辣椒测试。",
-        "tradeoffs_metrics": "同时测量单果重、果实数、可销售产量、果实大小分布及成熟和品质指标，避免只以单果增重判定收益；离子稳态可能带来的其他生长影响需要监测。",
-        "next_step": "先在辣椒果实发育组织中核实候选基因的序列关系与表达，并测试其表达与细胞分裂指标、果重的关联。"
-      },
-      "en": {
-        "goal": "Assess whether calcium-signaling regulation could be a candidate direction for improving pepper fruit size and per-plant yield.",
-        "strategy_results": "The tomato study found an association between natural CNGC16 promoter variation, expression, and fruit weight; functional assays support CNGC16 promoting fruit-cell division and maintaining cytosolic Ca²⁺ homeostasis, and report physical and genetic interactions with CaM6. The abstract reports no intervention in pepper.",
-        "pepper_basis": "The tomato fruit-weight trait provides a rationale for testing a calcium-signaling candidate pathway in pepper, but the abstract does not establish pepper orthology/paralogy, expression, genetic effects, or pathway function.",
-        "engineering_outcome": "Hypothesis: first identify the functionally corresponding candidate calcium channel in pepper, then assess whether modulating its promoter expression or activity alters fruit-cell division and fruit weight; neither this modification nor a yield benefit has been tested in pepper.",
-        "tradeoffs_metrics": "Measure fruit weight, fruit number, marketable yield, fruit-size distribution, and ripening and quality traits together, rather than judging benefit from single-fruit weight alone; monitor possible broader growth effects of altering ion homeostasis.",
-        "next_step": "First verify sequence relationships and expression of candidate genes in pepper fruit-development tissues, and test their associations with cell-division indicators and fruit weight."
-      }
-    },
     "doi": "10.1111/pbi.70782",
     "evidence": {
       "source_type": "abstract",
@@ -11297,7 +10780,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1016/j.xplc.2026.102165",
     "evidence": {
       "source_type": "abstract",
@@ -11663,31 +11145,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "fruit_quality",
-        "nutrition"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索调节辣椒成熟进程和类胡萝卜素相关果实品质的可能性。",
-        "strategy_results": "原物种包括辣椒和番茄；摘要报告辣椒CaDML2沉默延迟成熟，异源表达可恢复番茄sldml2突变体成熟，并将CaDML2与CCS、NCED1、ABA及类胡萝卜素联系起来。摘要没有报告已实现的育种改良或品质收益。",
-        "pepper_basis": "研究直接涉及辣椒CaDML2及果实成熟，因而有物种内功能依据；但CaDML2等位变异、不同辣椒材料中的效应、旁系同源基因贡献和可调控窗口仍缺乏摘要所能支持的证据。",
-        "engineering_outcome": "研究假设：可测试对CaDML2表达进行组织或阶段限定的调节，观察成熟和色素变化；这种改造在辣椒中的效果未经验证，不能预设改善方向或幅度。",
-        "tradeoffs_metrics": "成熟延迟可能影响采收期、产量或货架表现；应测定成熟时间、果实色差与类胡萝卜素含量，并同步记录坐果、产量及成熟一致性。",
-        "next_step": "先在代表性辣椒材料中验证CaDML2表达、启动子甲基化与成熟/类胡萝卜素表型的对应关系，并确认目标材料中的同源与旁系同源情况。"
-      },
-      "en": {
-        "goal": "Explore the possibility of modulating pepper ripening and carotenoid-related fruit quality.",
-        "strategy_results": "The source species include pepper and tomato; the abstract reports that silencing pepper CaDML2 delays ripening and that heterologous expression restores ripening in tomato sldml2 mutants, and links CaDML2 to CCS, NCED1, ABA, and carotenoids. The abstract does not report an achieved breeding improvement or quality benefit.",
-        "pepper_basis": "The study directly concerns pepper CaDML2 and fruit ripening, providing within-species functional evidence; however, the abstract does not establish CaDML2 allelic variation, effects across pepper germplasm, contributions from paralogs, or a suitable modulation window.",
-        "engineering_outcome": "Hypothesis: test tissue- or stage-limited modulation of CaDML2 expression and assess ripening and pigment changes; this modification has not been tested in pepper, and neither the direction nor magnitude of an improvement can be assumed.",
-        "tradeoffs_metrics": "Delayed ripening could affect harvest timing, yield, or shelf performance; measure ripening time, fruit color and carotenoid content, while also recording fruit set, yield, and ripening uniformity.",
-        "next_step": "First verify the relationship among CaDML2 expression, promoter methylation, and ripening/carotenoid phenotypes in representative pepper material, and establish the relevant orthology and paralogy in the target material."
-      }
-    },
     "doi": "10.1111/pce.71044",
     "evidence": {
       "source_type": "abstract",
@@ -11946,7 +11403,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3389/fpls.2026.1926954",
     "evidence": {
       "source_type": "abstract",
@@ -12200,7 +11656,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1016/j.plaphy.2026.111851",
     "evidence": {
       "source_type": "abstract",
@@ -12467,7 +11922,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3389/fgeed.2026.1927877",
     "evidence": {
       "source_type": "abstract",
@@ -12619,7 +12073,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3389/fpls.2026.1945830",
     "evidence": {
       "source_type": "abstract",
@@ -12827,31 +12280,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "nutrition",
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "评估提高番茄果实类胡萝卜素能否转化为辣椒的营养或果实品质改良，同时明确成熟加快和货架期缩短的代价。",
-        "strategy_results": "原物种为番茄；摘要报告敲除SlHDA6后类胡萝卜素积累增加、成熟加速且货架期缩短，并观察到总H4乙酰化升高。该干预在番茄中有报告，不代表已在辣椒验证。",
-        "pepper_basis": "番茄与辣椒同属茄科，果实色素和成熟性状可作为比较研究方向；摘要没有提供辣椒同源基因、旁系同源关系或辣椒功能证据，保守性未验证。",
-        "engineering_outcome": "可把辣椒候选同源基因的定向抑制作为待验证假设，预测可能改变类胡萝卜素积累及成熟进程；辣椒中的改造和预期结果均未测试。",
-        "tradeoffs_metrics": "潜在代价是成熟过快、货架期缩短，且色素变化未必等同于营养收益。应测量类胡萝卜素组成与含量、成熟时间、乙烯、采后硬度和可售期，并评估多环境稳定性。",
-        "next_step": "先确认辣椒候选基因与番茄SlHDA6的同源和旁系同源关系，并在辣椒果实分期样本中检测表达及相关染色质标记；再决定是否进行小规模功能扰动。"
-      },
-      "en": {
-        "goal": "Assess whether increasing carotenoids in tomato fruit can inform nutritional or fruit-quality improvement in pepper, while explicitly accounting for faster ripening and shorter shelf life.",
-        "strategy_results": "The source species is tomato. The abstract reports that SlHDA6 knockout increased carotenoid accumulation and accelerated ripening while shortening shelf life, alongside increased total H4 acetylation. This intervention was reported in tomato, not validated in pepper.",
-        "pepper_basis": "Tomato and pepper are both Solanaceae, making fruit pigmentation and ripening relevant comparative research directions. The abstract provides no evidence on pepper orthology, paralogy, or pepper gene function, so conservation is unverified.",
-        "engineering_outcome": "Targeted suppression of a candidate pepper homolog could be treated as a hypothesis to test, with possible changes in carotenoid accumulation and ripening predicted; neither the modification nor the predicted outcome has been tested in pepper.",
-        "tradeoffs_metrics": "Potential costs include faster ripening and a shorter shelf life, and a pigment change may not necessarily yield a nutritional benefit. Measure carotenoid composition and content, time to ripening, ethylene, postharvest firmness, and marketable storage duration, and assess stability across environments.",
-        "next_step": "First establish the orthology and paralogy relationships of candidate pepper genes to tomato SlHDA6, and assay their expression and relevant chromatin marks in staged pepper fruit; then decide whether to proceed to a small-scale functional perturbation."
-      }
-    },
     "doi": "10.1016/j.plaphy.2026.111974",
     "evidence": {
       "source_type": "abstract",
@@ -13023,7 +12451,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1038/s42003-026-11289-3",
     "evidence": {
       "source_type": "abstract",
@@ -13347,30 +12774,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "yield"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索改善辣椒坐果并最终提升产量的可能性，同时避免花药发育和授粉受损。",
-        "strategy_results": "原物种为番茄；摘要报告SlSTP9过表达提高坐果，敲除则导致花药缩短、提前开裂和授粉失败，SlDof12过表达重现部分花部缺陷。干预证据来自番茄，不是辣椒。",
-        "pepper_basis": "番茄和辣椒都属于茄科，坐果和花药发育是有价值的比较性状；但摘要没有提供辣椒同源或旁系同源、表达位置或功能验证，保守性未验证。",
-        "engineering_outcome": "可将调节辣椒候选SlSTP9对应基因作为待验证转移策略，预测适度提高其表达可能改善坐果；辣椒中的改造效果尚未测试，且不能据番茄结果保证最终产量增加。",
-        "tradeoffs_metrics": "表达过低与授粉失败相关，过表达的最佳剂量及可能的糖代谢、花部发育代价未知。测量花药长度与开裂时间、柱头位置、花粉与授粉表现、坐果率、果实数及最终产量。",
-        "next_step": "先在辣椒花药和花部组织中确认候选基因的同源关系、表达位置及自然表达变化，再决定是否开展可控表达扰动和坐果评估。"
-      },
-      "en": {
-        "goal": "Explore the possibility of improving pepper fruit set and, ultimately, yield while avoiding damage to anther development and pollination.",
-        "strategy_results": "The source species is tomato. The abstract reports that SlSTP9 overexpression increased fruit set, whereas knockout caused shortened anthers, premature dehiscence, and pollination failure; SlDof12 overexpression recapitulated some floral defects. The intervention evidence is from tomato, not pepper.",
-        "pepper_basis": "Tomato and pepper are both Solanaceae, and fruit set and anther development are valuable comparative traits; however, the abstract provides no evidence on pepper orthology or paralogy, expression location, or functional validation, so conservation is unverified.",
-        "engineering_outcome": "Regulating a candidate pepper counterpart of SlSTP9 could be treated as a transfer strategy to test, with moderate expression increase predicted to possibly improve fruit set; the modification has not been tested in pepper, and the tomato result does not guarantee increased final yield.",
-        "tradeoffs_metrics": "Low expression was associated with pollination failure, while the optimal overexpression level and possible sugar-metabolism or floral-development costs are unknown. Measure anther length and dehiscence timing, stigma position, pollen and pollination performance, fruit-set rate, fruit number, and final yield.",
-        "next_step": "First establish the candidate gene's orthology and expression location in pepper anthers and floral tissues, and characterize its natural expression changes; then decide whether to conduct controlled expression perturbation and fruit-set assessment."
-      }
-    },
     "doi": "10.1093/plphys/kiag823",
     "evidence": {
       "source_type": "abstract",
@@ -13605,30 +13008,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索提高辣椒成熟果实红色素积累或调控其成熟期表达的策略。",
-        "strategy_results": "辣椒研究报告CaCCS启动子含22个串联重复，CaRIN–CaTAGL1可经CArG-box促进CaCCS表达；摘要没有报告对这些重复进行编辑或由编辑获得的性状结果。",
-        "pepper_basis": "研究对象本身是辣椒，CaCCS与红色素积累直接相关；不同品种中的重复结构、等位变异及其功能效应仍需独立验证。",
-        "engineering_outcome": "研究假设：可尝试精细调整CaCCS启动子重复或相关顺式调控，以改变成熟期色素表达；这类改造及其在辣椒中的预期效果均未测试。",
-        "tradeoffs_metrics": "潜在代价包括非目标组织表达改变、成熟节律或其他色素成分变化；应测量果皮色素含量、成熟期表达、成熟时间、果实品质及跨环境稳定性。",
-        "next_step": "先在多个辣椒材料中测定启动子重复结构，并检验其与CaCCS表达和果皮色素含量的对应关系，再决定是否开展小规模启动子编辑。"
-      },
-      "en": {
-        "goal": "Explore strategies to increase red pigment accumulation in ripening pepper fruit or regulate its expression during ripening.",
-        "strategy_results": "The pepper study reports 22 tandem repeats in the CaCCS promoter and CaRIN–CaTAGL1-mediated activation of CaCCS through CArG boxes; the abstract reports neither editing of these repeats nor a trait outcome from such editing.",
-        "pepper_basis": "The study itself concerns pepper, and CaCCS is directly associated with red pigment accumulation; repeat structure, allelic variation, and functional effects across cultivars still require independent validation.",
-        "engineering_outcome": "Hypothesis: precise adjustment of the CaCCS promoter repeats or related cis-regulatory elements could alter pigment expression during ripening; neither this modification nor its expected effect has been tested in pepper.",
-        "tradeoffs_metrics": "Potential costs include altered expression in non-target tissues, changes in ripening timing, or shifts in other pigment components; measure pericarp pigment content, ripening-stage expression, time to ripening, fruit quality, and stability across environments.",
-        "next_step": "First measure promoter-repeat structure in multiple pepper materials and test its correspondence with CaCCS expression and pericarp pigment content; then decide whether to conduct a small-scale promoter-editing test."
-      }
-    },
     "doi": "10.1093/plcell/koag364",
     "evidence": {
       "source_type": "abstract",
@@ -13849,7 +13228,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.21203/rs.3.rs-11317447/v1",
     "evidence": {
       "source_type": "abstract",
@@ -14065,32 +13443,6 @@
             "text": "First check the mapping of the chromosome 5 and 6 overlapping intervals, their haplotype associations with fruit number and soluble solids, and the water-treatment and trait-assessment framework. Before evaluating candidate loci, confirm their effects in independent materials and environments and functionally validate candidate genes or variants."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "yield",
-        "stress",
-        "fruit_quality"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "在生殖期水分胁迫下维持辣椒果数和产量，同时关注可溶性固形物。",
-        "strategy_results": "辣椒GWAS与QTL研究报告第5、6染色体重叠区域；第5染色体单倍型与较高果数和可溶性固形物相关，第6染色体G等位基因在果数耐受材料中富集，但摘要未证明因果基因或育种选择后的增益。",
-        "pepper_basis": "研究对象是辣椒且直接测量生殖期水分胁迫下的产量与品质性状；候选等位变异的因果性、跨品种效应和跨环境稳定性仍未验证。",
-        "engineering_outcome": "研究假设：先将候选单倍型用于标记辅助筛选；若后续定位出因果顺式变异，再考虑精准编辑。标记选择或编辑带来的辣椒改良效果均未在摘要中证实。",
-        "tradeoffs_metrics": "可能出现果数、果实大小、成熟进程和可溶性固形物之间的权衡；应在充分供水与胁迫条件下测量单株产量、果数、果重、可溶性固形物及跨环境稳定性。",
-        "next_step": "在独立辣椒材料中复核第5、6染色体候选标记与性状的关联，并结合区间基因功能及22组织调控组学信号缩小候选范围。"
-      },
-      "en": {
-        "goal": "Maintain pepper fruit number and yield under reproductive-stage water stress while monitoring soluble solids.",
-        "strategy_results": "The pepper GWAS/QTL study reports overlapping regions on chromosomes 5 and 6; a chromosome 5 haplotype is associated with higher fruit number and soluble solids, and a chromosome 6 G allele is enriched in lines tolerant for fruit number. The abstract does not establish a causal gene or gains from selection in breeding.",
-        "pepper_basis": "The study is in pepper and directly measures yield and quality traits under reproductive-stage water stress; causality of the candidate alleles, effects across cultivars, and stability across environments remain unverified.",
-        "engineering_outcome": "Hypothesis: first use the candidate haplotypes for marker-assisted selection; consider precise editing only if a causal cis-variant is subsequently identified. The abstract does not demonstrate pepper improvement from either marker selection or editing.",
-        "tradeoffs_metrics": "Potential trade-offs may occur among fruit number, fruit size, ripening progress, and soluble solids; measure per-plant yield, fruit number, fruit weight, soluble solids, and stability across environments under both well-watered and stress conditions.",
-        "next_step": "Validate the chromosome 5 and 6 candidate-marker associations with traits in independent pepper materials, and narrow the candidates using interval-gene function and regulatory-omics signals from the 22-tissue atlas."
       }
     },
     "doi": "10.1093/jxb/erag385",
@@ -14388,7 +13740,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3389/fpls.2026.2003849",
     "evidence": {
       "source_type": "abstract",
@@ -14591,30 +13942,6 @@
             "text": "First check the evidence for the opposing effects of blue light on SlASMT7 and SlM2H, the two evidence chains involving SlHY5 binding and deacetylase recruitment, and the timing of melatonin changes around the breaker stage. Then examine how the authors support directional consistency across fleshy-fruit species; the abstract does not provide figure numbers or specific assay details."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索通过调节果实褪黑素合成与分解改善辣椒果实品质的可能性。",
-        "strategy_results": "原物种为番茄；摘要报告蓝光下HY5直接激活SlASMT7，并通过招募SlHDA4/SlHDA8抑制SlM2H，且褪黑素积累呈阶段性变化，但未报告基因编辑或工程化改造结果。",
-        "pepper_basis": "番茄与辣椒同属茄科，且摘要提及多个肉质果实物种的方向趋势一致；但辣椒中对应基因的直系同源关系、旁系同源冗余和功能证据均未核实。",
-        "engineering_outcome": "研究启示：若辣椒中调控关系成立，可测试调节对应合成或分解节点以改变成熟果实褪黑素水平；此工程方案及预期表型在辣椒中均未测试。",
-        "tradeoffs_metrics": "可能的代价包括成熟进程、光响应及其他代谢物变化；应测定各成熟阶段褪黑素含量、果实成熟指标、品质相关代谢物及植株生长表现。",
-        "next_step": "先在辣椒成熟果实中确认候选基因表达、序列同源关系和蓝光响应，并检验其与褪黑素含量的阶段性关联。"
-      },
-      "en": {
-        "goal": "Explore whether regulating fruit melatonin synthesis and breakdown could improve pepper fruit quality.",
-        "strategy_results": "The source species is tomato. The abstract reports that under blue light HY5 directly activates SlASMT7 and represses SlM2H by recruiting SlHDA4/SlHDA8, and that melatonin accumulation is stage-dependent; it does not report gene editing or an engineered outcome.",
-        "pepper_basis": "Tomato and pepper are both solanaceous, and the abstract mentions directional trends across multiple fleshy-fruit species; however, corresponding pepper orthology, paralog redundancy, and functional evidence have not been verified.",
-        "engineering_outcome": "Research hypothesis: if the regulatory relationships hold in pepper, test modifying the corresponding synthesis or breakdown nodes to alter melatonin levels in ripe fruit; neither this engineering strategy nor its predicted phenotype has been tested in pepper.",
-        "tradeoffs_metrics": "Possible costs include changes to ripening, light responses, and other metabolites; measure melatonin at successive ripening stages, fruit-ripening indices, quality-related metabolites, and plant growth.",
-        "next_step": "First confirm candidate-gene expression, sequence homology, and blue-light responsiveness in ripening pepper fruit, and test their stage-specific association with melatonin content."
       }
     },
     "doi": "10.1093/plcell/koag367",
@@ -14925,30 +14252,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "disease"
-      ],
-      "kind": "hypothesis",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "探索提升辣椒对根结线虫危害的防御能力。",
-        "strategy_results": "原研究包含辣椒，采用微生物组、宏基因组和代谢组整合，报告黄酮、生防细菌与PKS相关的防御路径；摘要没有报告针对该路径的干预或抗性改善结果。",
-        "pepper_basis": "物种本身是辣椒，因此有直接的相关性；但摘要未确定具体可操作的辣椒基因、菌株或代谢物，也未证明该关联网络带来抗线虫功能。",
-        "engineering_outcome": "研究假设：可检验是否通过选择或调节与该关联网络相关的根系性状提高抗线虫表现；在辣椒中的干预及其预期效果均未测试。",
-        "tradeoffs_metrics": "可能的代价包括有益微生物与其他根际成员的竞争，以及生长或代谢资源分配变化；需测量线虫繁殖与根瘤指标、植株生长、目标代谢物和微生物群落稳定性。",
-        "next_step": "先在独立辣椒材料中重复感染试验，验证候选黄酮、菌群特征与线虫危害之间的关联，再决定是否开展菌株或代谢物干预。"
-      },
-      "en": {
-        "goal": "Explore ways to improve pepper defense against root-knot nematode damage.",
-        "strategy_results": "The source study includes pepper and integrates microbiome, metagenome, and metabolome data, reporting a defense pathway associated with flavonoids, biocontrol bacteria, and PKS; the abstract reports no intervention on this pathway or improvement in resistance.",
-        "pepper_basis": "The study itself includes pepper, so the relevance is direct; however, the abstract does not identify a specific actionable pepper gene, strain, or metabolite, nor show that this associated network confers nematode resistance.",
-        "engineering_outcome": "Research hypothesis: test whether selecting or modulating root traits associated with this network improves nematode performance outcomes; neither an intervention nor its predicted effect has been tested in pepper.",
-        "tradeoffs_metrics": "Possible costs include competition between beneficial microbes and other root-associated members, as well as changes in growth or metabolic allocation; measure nematode reproduction and galling, plant growth, target metabolites, and microbial-community stability.",
-        "next_step": "First repeat infection assays in independent pepper material and validate associations between candidate flavonoids, microbial features, and nematode damage before deciding whether to intervene with strains or metabolites."
-      }
-    },
     "doi": "10.3389/fmicb.2026.1956208",
     "evidence": {
       "source_type": "abstract",
@@ -15202,7 +14505,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.3390/plants15223632",
     "evidence": {
       "source_type": "abstract",
@@ -15443,7 +14745,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1111/pce.71094",
     "evidence": {
       "source_type": "abstract",
@@ -15698,30 +14999,6 @@
             "text": "First read the lateral-bud and plant-height comparisons in knockout and overexpression material, then examine the evidence for SlSPL10 binding to and activating the SlARF10a and SlABI3 promoters, and finally check how the VIGS phenotypes and hormone measurements support the proposed regulatory relationships."
           }
         ]
-      }
-    },
-    "journal_club": {
-      "traits": [
-        "architecture"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "调节辣椒分枝与侧芽生长，优化株型；摘要没有证明番茄材料提高了产量。",
-        "strategy_results": "在番茄中，SlSPL10敲除伴随矮化、侧芽增多和芽伸长，过表达抑制侧芽生长；SlSPL10直接靶向SlARF10a和SlABI3，靶基因VIGS沉默也出现侧芽表型。",
-        "pepper_basis": "番茄与辣椒同属茄科，提供可检验的跨物种线索；摘要没有提供辣椒同源关系、旁系同源基因、组织表达或功能证据，保守性未验证。",
-        "engineering_outcome": "可提出在辣椒中调节相应候选基因活性以改变侧芽生长的假设；该改造及其株型效果在辣椒中均未测试。",
-        "tradeoffs_metrics": "过度抑制分枝可能改变株高、冠层结构和光合分配，实际代价未知；可测侧芽数与长度、株高、冠层性状、果实产量及品质。",
-        "next_step": "先在辣椒材料中核实候选基因的同源/旁系同源关系，并检查腋芽或茎组织表达及其与侧芽性状的对应关系。"
-      },
-      "en": {
-        "goal": "Modulate pepper branching and lateral-bud growth to optimize plant architecture; the abstract does not show that the tomato material increased yield.",
-        "strategy_results": "In tomato, SlSPL10 knockout was accompanied by dwarfism, more lateral buds, and bud elongation, whereas overexpression suppressed bud outgrowth; SlSPL10 directly targeted SlARF10a and SlABI3, and VIGS silencing of either target also produced lateral-bud phenotypes.",
-        "pepper_basis": "Tomato and pepper are both solanaceous, providing a cross-species lead to test; the abstract provides no evidence for pepper orthology, paralogs, tissue expression, or function, and conservation is unverified.",
-        "engineering_outcome": "One could hypothesize that changing the activity of corresponding candidate genes in pepper may alter lateral-bud growth; this modification and its architectural effect have not been tested in pepper.",
-        "tradeoffs_metrics": "Excessive suppression of branching could alter plant height, canopy structure, and photosynthate allocation, but actual costs are unknown; measure lateral-bud number and length, plant height, canopy traits, fruit yield, and quality.",
-        "next_step": "First establish the orthology/paralogy of candidate genes in pepper and examine their expression in axillary-bud or stem tissue in relation to lateral-bud traits."
       }
     },
     "doi": "10.1093/pcp/pcag117",
@@ -16018,30 +15295,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "改善鲜食辣椒冷藏期间的保鲜和果实品质保持。",
-        "strategy_results": "原研究直接在Capsicum annuum ‘Bolong 37-94’中测试采后H₂S处理；摘要报告800 μL L⁻¹处理2小时与较低腐烂率、延缓褪绿和软化及多项品质保持相关。",
-        "pepper_basis": "研究对象本身是辣椒，因而无需跨物种外推；但摘要没有验证其他辣椒品种、储藏条件或处理响应是否一致，适用范围仍待检验。",
-        "engineering_outcome": "可把该采后处理作为品质改良策略在其他辣椒材料中验证；该处理已在摘要所述品种中测试，但在其他品种和条件下的结果未验证，也不是遗传改造。",
-        "tradeoffs_metrics": "处理剂量、果面或果肉残留、感官接受度及不同储藏条件下的效果可能构成代价或约束；测量腐烂率、硬度、色泽、营养成分、感官指标及储藏后残留。",
-        "next_step": "在第二个辣椒品种中重复处理与对照，并同时记录腐烂、硬度、色泽和感官品质，以判断结果能否跨品种复现。"
-      },
-      "en": {
-        "goal": "Improve storage-life performance and fruit-quality retention in fresh pepper during cold storage.",
-        "strategy_results": "The original study tested postharvest H₂S treatment directly in Capsicum annuum ‘Bolong 37-94’; the abstract reports that 800 μL L⁻¹ for 2 hours was associated with lower decay, delayed degreening and softening, and retention of several quality measures.",
-        "pepper_basis": "The study organism is pepper itself, so this does not require cross-species extrapolation; however, the abstract does not validate other pepper cultivars, storage conditions, or consistency of treatment response, so the scope remains to be tested.",
-        "engineering_outcome": "The postharvest treatment could be tested as a quality-improvement strategy in other pepper material; it was tested in the cultivar stated in the abstract, but outcomes in other cultivars and conditions are unverified, and this is not genetic engineering.",
-        "tradeoffs_metrics": "Treatment dose, residues on or in fruit, sensory acceptance, and performance under different storage conditions may impose costs or constraints; measure decay, firmness, color, nutritional components, sensory traits, and residues after storage.",
-        "next_step": "Repeat treatment and control in a second pepper cultivar, recording decay, firmness, color, and sensory quality to determine whether the result is reproducible across cultivars."
-      }
-    },
     "doi": "10.1016/j.foodres.2026.121198",
     "evidence": {
       "source_type": "abstract",
@@ -16296,7 +15549,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1016/j.foodres.2026.121211",
     "evidence": {
       "source_type": "abstract",
@@ -16550,30 +15802,6 @@
         ]
       }
     },
-    "journal_club": {
-      "traits": [
-        "fruit_quality"
-      ],
-      "kind": "transfer",
-      "origin": "literature",
-      "conservation": "unverified",
-      "zh": {
-        "goal": "改善辣椒采后果实品质，重点考察延缓软化、着色变化和腐烂，同时保持营养与风味指标。",
-        "strategy_results": "原研究对象为樱桃番茄；摘要报告10%海藻糖处理较对照延长货架期7天，并延缓着色和软化、降低腐烂，且可溶性固形物、抗坏血酸及挥发物谱有所改善。",
-        "pepper_basis": "番茄与辣椒均为茄科果实作物，采后品质终点可供比较；但摘要未提供相关基因的辣椒同源性、旁系同源关系或辣椒处理功能证据。",
-        "engineering_outcome": "可将采后海藻糖处理作为辣椒品质改良的候选处理进行验证，预期可能延缓品质衰退；该效果在辣椒中尚未测试，也不是已证实的基因工程结果。",
-        "tradeoffs_metrics": "需评估果面或风味改变、处理成本及不同成熟度下的效果；以货架期、腐烂率、硬度、色度、可溶性固形物、抗坏血酸和挥发物指标衡量成效。",
-        "next_step": "先做小规模辣椒果实处理比较，确认处理是否可行以及品质和腐烂终点是否出现一致响应。"
-      },
-      "en": {
-        "goal": "Improve postharvest pepper fruit quality, focusing on delayed softening, changes in coloration, and decay while maintaining nutritional and flavor measures.",
-        "strategy_results": "The source study used cherry tomato; the abstract reports that 10% trehalose treatment extended shelf life by 7 days compared with the control, delayed coloration and softening, reduced decay, and improved soluble solids, ascorbic acid, and the volatile profile.",
-        "pepper_basis": "Tomato and pepper are both Solanaceae fruit crops, so their postharvest quality endpoints can be compared; however, the abstract provides no evidence on pepper orthology, paralogy, or function of relevant genes, nor on treatment effects in pepper.",
-        "engineering_outcome": "Postharvest trehalose treatment could be tested as a candidate approach to improve pepper quality, with delayed quality decline as a possible outcome; this has not been tested in pepper and is not an established genetic-engineering result.",
-        "tradeoffs_metrics": "Assess possible changes to fruit surface or flavor, treatment cost, and effects across maturity stages; measure shelf life, decay rate, firmness, color, soluble solids, ascorbic acid, and volatile compounds.",
-        "next_step": "First conduct a small-scale comparison of treated pepper fruits to determine whether the treatment is workable and whether quality and decay endpoints respond consistently."
-      }
-    },
     "doi": "10.1016/j.foodres.2026.121239",
     "evidence": {
       "source_type": "abstract",
@@ -16799,7 +16027,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1093/gpbjnl/qzag113",
     "evidence": {
       "source_type": "abstract",
@@ -17106,7 +16333,6 @@
         ]
       }
     },
-    "journal_club": null,
     "doi": "10.1016/j.plantsci.2026.113596",
     "evidence": {
       "source_type": "abstract",
