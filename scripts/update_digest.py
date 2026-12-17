@@ -18,11 +18,11 @@ except ImportError:
 
 try:
     from .store import read, write, record_revision
-    from .refresh_resources import collect, verify
+    from .refresh_resources import collect, direct_pepper, verify
     from . import gene_evidence
 except ImportError:
     from store import read, write, record_revision
-    from refresh_resources import collect, verify
+    from refresh_resources import collect, direct_pepper, verify
     import gene_evidence
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -145,6 +145,50 @@ def publish_cards(papers):
             raise RuntimeError('Private publication failed')
 
 
+class RetrievalFailure(RuntimeError):
+    """Failure already recorded with per-lane diagnostic details."""
+
+
+def search_fields(pool):
+    searches=pool['searches']
+    return dict(retrieved=pool['retrieved'], partial=pool['partial'],
+                lanes=[{k:s[k] for k in ('lane','ok','count','error') if k in s} for s in searches])
+
+
+def shortlist(eligible, canonical):
+    try:
+        from .identity import duplicate, identifier
+    except ImportError:
+        from identity import duplicate, identifier
+    unique=[]
+    # Evaluate explicit DOI identities before title-only records. Merge coverage for
+    # matched records so the same study cannot consume more than one shortlist slot.
+    for r in sorted(eligible,key=lambda r:(bool(identifier(r)),r['score']),reverse=True):
+        if duplicate(r,canonical):continue
+        match=duplicate(r,unique)
+        if match is None:
+            unique.append({**r,'lanes':list(r['lanes'])})
+        else:
+            match['lanes']=sorted(set(match['lanes']+r['lanes']))
+            match['score']=max(match['score'],r['score'])
+    ranked=sorted(unique,key=lambda r:r['score'],reverse=True)
+    chosen={}
+    def add(records, quota):
+        added=0
+        for r in records:
+            if added>=quota or len(chosen)>=24:break
+            if r['key'] not in chosen:
+                chosen[r['key']]=r
+                added+=1
+    # Give up to four slots to relevant direct-pepper hits even against higher
+    # general scores, then preserve topic diversity and use any unfilled slots.
+    add((r for r in ranked if direct_pepper(r['title'],r['abstract'])),4)
+    for lane in ('improvement','solanaceae','method','general'):
+        add((r for r in ranked if lane in r['lanes']),5)
+    add(ranked,24)
+    return list(chosen.values()),len(unique)
+
+
 def main(import_doi=None, *, run_at=None, weekly_slot=False):
     run_at = run_at or dt.datetime.now(dt.timezone.utc)
     now = run_at.astimezone(ZoneInfo('Asia/Singapore')).date()
@@ -163,30 +207,26 @@ def main(import_doi=None, *, run_at=None, weekly_slot=False):
         pool={'records':[record],'searches':[{'ok':True}],'retrieved':1,'partial':False}
     else:
         pool=collect()
-    if not import_doi and any(i['date']==str(issue_day) for i in issues):
-        save_status('existing_issue_skipped')
-        print('Issue already exists; candidate pool refreshed; archive preserved.')
-        return
-    if not any(s.get('ok') for s in pool['searches']):
-        raise RuntimeError('All search lanes failed; no empty issue published.')
-    # Europe PMC collection/cache timestamps are UTC, independent of the issue date.
+    fields=search_fields(pool)
+    if not import_doi:
+        usable=any(s.get('ok') or (s.get('error')=='retrieval_cap' and s.get('count',0)>0)
+                   for s in pool['searches'])
+        if not usable:
+            save_status('retrieval_failed',**fields)
+            print('::error::All search lanes failed; archive preserved.')
+            raise RetrievalFailure('All search lanes failed; no issue published.')
+        if pool['partial']:
+            print('::warning::Search coverage incomplete: '+json.dumps(fields['lanes']))
+        if any(i['date']==str(issue_day) for i in issues):
+            save_status('existing_issue_skipped',**fields)
+            print('Issue already exists; candidate pool refreshed'+
+                  (' with incomplete coverage' if pool['partial'] else '')+'; archive preserved.')
+            return
+    # Europe PMC collection/cache timestamps are UTC, independent of issue date.
     search_day=(pool.get('updated_at') or run_at.astimezone(dt.timezone.utc).isoformat())[:10]
     eligible=[r for r in pool['records'] if not r['recommended'] and r.get('abstract') and r.get('last_seen','')[:10]==search_day]
-    try:
-        from .identity import duplicate
-    except ImportError:
-        from identity import duplicate
-    unique=[]
-    for r in eligible:
-        if not duplicate(r,canonical+unique):unique.append(r)
-    eligible=unique
-    candidate_count=len(eligible)
-    # Round-robin lane quotas prevent general plant papers from drowning out methods.
-    chosen={}
-    for lane in ['improvement','solanaceae','method','general']:
-        for r in sorted([r for r in eligible if lane in r['lanes']],key=lambda r:r['score'],reverse=True)[:6]:chosen[r['key']]=r
-    if import_doi:chosen={record['key']:record}
-    candidates=[{**r,'id':i} for i,r in enumerate(chosen.values())]
+    chosen,candidate_count=([record],1) if import_doi else shortlist(eligible,canonical)
+    candidates=[{**r,'id':i} for i,r in enumerate(chosen)]
     if not candidates:
         selected={'summary':'本次检索未发现足够相关且未推荐过的有摘要文献；不代表全部出版平台没有新研究。','summary_en':'No sufficiently relevant, previously unrecommended records with abstracts were found in this search. This does not cover all publishing platforms.','papers':[]}
     else:
@@ -266,6 +306,9 @@ def main(import_doi=None, *, run_at=None, weekly_slot=False):
         add_gene_evidence([review for review in gene_reviews if review[2]['id'] in retained], key)
     for paper in papers:
         paper['entry_type']='backfill' if import_doi or paper.get('date','') < str(now-dt.timedelta(days=7)) else 'weekly'
+    if not import_doi and pool['partial'] and not papers:
+        save_status('incomplete_no_recommendations',analyzed=len(candidates),candidates=candidate_count,**fields)
+        raise RetrievalFailure('Search coverage incomplete and no papers selected; saved archive unchanged.')
     # Validate all papers before writing any canonical record or issue.
     publish_cards(papers)
     entries=[]
@@ -282,13 +325,15 @@ def main(import_doi=None, *, run_at=None, weekly_slot=False):
     for r in pool['records']:
         if r['key'] in selected_keys:r['recommended']=True
     if not import_doi:write('candidates.json',pool)
-    save_status('imported' if import_doi else 'generated' if papers else 'no_recommendations',retrieved=pool['retrieved'],candidates=candidate_count,analyzed=len(candidates),recommended=len(papers),partial=pool['partial'])
+    save_status('imported' if import_doi else 'generated' if papers else 'no_recommendations',candidates=candidate_count,analyzed=len(candidates),recommended=len(papers),**fields)
     print(f'Archived {len(papers)} papers for {issue_date}.')
 
 if __name__=='__main__':
     try:
         main(os.environ.get('IMPORT_DOI','').strip() or None,
              weekly_slot=os.environ.get('DIGEST_WEEKLY_SLOT') == '1')
+    except RetrievalFailure:
+        raise
     except Exception:
         save_status('failed')
         raise

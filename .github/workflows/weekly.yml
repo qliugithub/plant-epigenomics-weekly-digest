@@ -7,15 +7,6 @@ on:
     - cron: '23 1 * * 5' # Friday 09:23 Asia/Singapore — primary run
     - cron: '23 2 * * 5' # Friday 10:23 Asia/Singapore — automatic retry
     - cron: '23 3 * * 5' # Friday 11:23 Asia/Singapore — final automatic retry
-  # A workflow configuration change runs the full pipeline once for verification.
-  push:
-    branches:
-      - main
-    paths:
-      - '.github/workflows/weekly.yml'
-      - 'scripts/update_digest.py'
-      - 'scripts/refresh_resources.py'
-      - 'tests/**'
   workflow_dispatch:
     inputs:
       import_doi:
@@ -78,6 +69,7 @@ jobs:
           PY
 
       - name: Retrieve and archive literature
+        id: retrieval
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4.1-mini' }}
@@ -95,6 +87,14 @@ jobs:
           done
           exit 1
 
+      - name: Preserve retrieval diagnostics on failure
+        if: failure() && steps.retrieval.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-retrieval-status
+          path: dist/status.json
+          retention-days: 14
+
       - name: Refresh OpenAlex citations and access metadata
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
@@ -104,7 +104,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          python scripts/refresh_resources.py
+          python -c "from scripts.refresh_resources import verify; verify()"
           python scripts/capture_status.py
           python scripts/build_site.py
 

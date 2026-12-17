@@ -29,7 +29,18 @@ def doi_of(p):
     return re.sub(r'(v\d+)?(?:\.full(?:-text)?|/full)?/?$','',match.group(1)).lower() if match else ''
 def today():return dt.datetime.now(dt.timezone.utc).date()
 def timestamp():return dt.datetime.now(dt.timezone.utc).isoformat()
+PEPPER_SPECIES = r'\b(?:capsicum|chill?i(?:es|s)?|chile peppers?|bell peppers?|sweet peppers?|hot peppers?)\b'
+OTHER_PEPPER = r'\b(?:black|white|green|pink|long|sichuan) peppercorns?\b|\b(?:black|white|pink|long|sichuan) peppers?\b|\bpiper(?:aceae| nigrum| longum)?\b'
+PEPPER_CONTEXT = r'\b(?:fruit|ripen\w*|cultivar\w*|plant\w*|capsaicin\w*|pericarp|placenta|genom\w*|chromatin|histone\w*|methylat\w*)\b'
+
+def direct_pepper(title, abstract=''):
+    text = title + ' ' + abstract
+    return bool(re.search(PEPPER_SPECIES,text,re.I) or
+                (re.search(r'\bpeppers?\b',text,re.I) and re.search(PEPPER_CONTEXT,text,re.I)
+                 and not re.search(OTHER_PEPPER,text,re.I)))
+
 LANES={
+ 'pepper':'(Capsicum OR pepper OR peppers OR chili OR chilli OR chilies OR chillies OR "chile pepper") AND (epigenom* OR methylation OR histone OR chromatin OR "multi-omics" OR genom* OR "fruit development" OR ripen* OR "gene function" OR CRISPR OR transcriptom* OR postharvest OR capsaicin*)',
  'improvement':'(plant OR crop OR Capsicum OR tomato OR Solanaceae) AND ("gene editing" OR CRISPR OR "gene function" OR overexpression OR "loss of function") AND ("disease resistance" OR "stress tolerance" OR architecture OR flowering OR yield OR "nutritional quality")',
  'solanaceae':'(Capsicum OR tomato OR Solanaceae OR potato) AND (epigenom* OR methylation OR histone OR chromatin OR "multi-omics" OR "fruit development" OR "fruit ripening")',
  'general':'(plant OR Arabidopsis OR fruit) AND ("DNA methylation" OR "histone modification" OR "chromatin accessibility" OR "chromatin remodeling" OR "H3K27me3")',
@@ -46,29 +57,34 @@ def collect(force=False):
     now=dt.date.fromisoformat(observed_at[:10])
     if not force and (pool.get('updated_at') or '')[:10]==str(now) and pool.get('searches') and {s.get('lane') for s in pool['searches']}==set(LANES) and all(s.get('ok') for s in pool['searches']):return pool
     start=now-dt.timedelta(days=28);papers=read('papers.json',[])
-    seen_titles={normalize(p['title']) for p in papers};seen_dois={doi_of(p) for p in papers if doi_of(p)}
     existing={r['key']:r for r in pool.get('records',[])};searches=[];total=0
     for lane,terms in LANES.items():
         # Publication OR first-index date catches late indexing; original date remains visible.
         query=f'({terms}) AND (FIRST_PDATE:[{start} TO {now}] OR FIRST_IDATE:[{start} TO {now}])'
-        cursor='*';count=0;complete=False
+        cursor='*';count=0;complete=False;scanned=0
         try:
             for page in range(5):
                 result=request('https://www.ebi.ac.uk/europepmc/webservices/rest/search?'+urllib.parse.urlencode(dict(query=query,format='json',resultType='core',pageSize=100,cursorMark=cursor)))
                 batch=result.get('resultList',{}).get('result',[])
+                if 'hitCount' not in result or not isinstance(batch,list):
+                    raise ValueError('Unexpected Europe PMC search response')
+                scanned+=len(batch)
                 for r in batch:
                     title=plain(r.get('title',''));doi=r.get('doi','').lower();source=r.get('source','');rid=r.get('id','')
                     if not title or not rid:continue
                     key=doi or source+':'+rid;old=existing.get(key,{})
                     abstract=plain(r.get('abstractText',''));text=(title+' '+abstract).lower();weights={'capsicum':8,'tomato':6,'solanaceae':6,'fruit':4,'methylation':4,'chromatin':4,'histone':4,'multi-omics':2}
-                    record=dict(key=key,title=title,doi=doi,date=r.get('firstPublicationDate',''),journal=r.get('journalInfo',{}).get('journal',{}).get('title') or 'Europe PMC',kind='预印本' if source=='PPR' or 'preprint' in json.dumps(r.get('pubTypeList',{})).lower() else '期刊记录（审稿状态请核对原文）',url='https://doi.org/'+doi if doi else 'https://europepmc.org/article/'+urllib.parse.quote(source)+'/'+urllib.parse.quote(rid),abstract=abstract,score=sum(w for term,w in weights.items() if term in text),lanes=sorted(set(old.get('lanes',[])+[lane])),first_seen=old.get('first_seen',observed_at),last_seen=observed_at,recommended=bool(duplicate({'doi':doi,'title':title},papers)),source='Europe PMC')
+                    pepper=direct_pepper(title,abstract)
+                    if lane=='pepper' and not pepper:continue
+                    previous=old.get('lanes',[]) if old.get('last_seen')==observed_at else []
+                    record=dict(key=key,title=title,doi=doi,date=r.get('firstPublicationDate',''),journal=r.get('journalInfo',{}).get('journal',{}).get('title') or 'Europe PMC',kind='预印本' if source=='PPR' or 'preprint' in json.dumps(r.get('pubTypeList',{})).lower() else '期刊记录（审稿状态请核对原文）',url='https://doi.org/'+doi if doi else 'https://europepmc.org/article/'+urllib.parse.quote(source)+'/'+urllib.parse.quote(rid),abstract=abstract,score=sum(w for term,w in weights.items() if term in text)+(8 if pepper and 'capsicum' not in text else 0),lanes=sorted(set(previous+[lane])),first_seen=old.get('first_seen',observed_at),last_seen=observed_at,recommended=bool(duplicate({'doi':doi,'title':title},papers)),source='Europe PMC')
                     record['full_text_id']=r.get('pmcid') or (rid if source=='PPR' else '')
                     existing[key]=record;count+=1
                 nxt=result.get('nextCursorMark')
-                if not batch or not nxt or nxt==cursor or count>=int(result.get('hitCount',0)):complete=True;break
+                if not batch or not nxt or nxt==cursor or scanned>=int(result['hitCount']):complete=True;break
                 cursor=nxt
             searches.append(dict(lane=lane,ok=complete,count=count,query=query,at=timestamp(),error=None if complete else 'retrieval_cap'))
-        except Exception as exc:searches.append(dict(lane=lane,ok=False,count=count,query=query,at=timestamp(),error=type(exc).__name__))
+        except Exception as exc:searches.append(dict(lane=lane,ok=False,count=count,query=query,at=timestamp(),error=type(exc).__name__+(f' {exc.code}' if isinstance(exc,HTTPError) else '')))
         total+=count
     records=sorted(existing.values(),key=lambda r:(r.get('date',''),r['score']),reverse=True)
     pool=dict(updated_at=observed_at,records=records,searches=searches,retrieved=total,partial=not all(s['ok'] for s in searches))

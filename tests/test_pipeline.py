@@ -100,3 +100,61 @@ assert len(blocks)>1 and 'figure13' in all_sources
 assert any('LateOutcome' in x['text'] for block in blocks for x in block.values())
 assert any(x['label']=='Table S1' and ge.LOCUS.search(x['text']) for x in all_sources.values())
 assert sum(map(len,blocks))==len(all_sources)-1
+
+# Dedicated pepper terms, disambiguation, cross-lane dedup and the global cap.
+def candidate(i, text, lane, score, doi=None):
+ return {'key':i,'title':text,'abstract':'Fruit development and chromatin.', 'lanes':[lane],
+         'score':score,'doi':doi if doi is not None else '10.1234/'+i}
+assert rr.direct_pepper('Chromatin dynamics in chilli fruit')
+assert rr.direct_pepper('Fruit methylation in pepper during ripening')
+assert not rr.direct_pepper('Methylation in black pepper fruit (Piper nigrum)')
+general=[candidate(f'{lane}-{i}', f'{lane} study {i}',lane,100-i)
+         for lane in ('solanaceae','general','method','improvement') for i in range(12)]
+pepper=[candidate(f'pep{i}',f'Pepper fruit study {i}','pepper',9-i) for i in range(6)]
+overlap=candidate('copy',pepper[0]['title'],'solanaceae',3,'')
+chosen,count=u.shortlist(general+pepper+[overlap],[])
+assert count==54 and len(chosen)==24 and len({r['key'] for r in chosen})==24
+assert [r['key'] for r in chosen[:4]]==['pep0','pep1','pep2','pep3']
+assert chosen[0]['lanes']==['pepper','solanaceae']
+assert len(u.shortlist(general,[])[0])==24
+assert 'pep0' not in {r['key'] for r in u.shortlist(pepper,[pepper[0]])[0]}
+
+with tempfile.TemporaryDirectory() as folder:
+ store.ROOT=u.ROOT=Path(folder);(u.ROOT/'dist').mkdir()
+ current={'date':'2026-12-11','entries':[{'paper_id':'prior','revision':1}]}
+ store.write('issues.json',[current]);store.write('papers.json',[])
+ run_at=datetime(2026,12,11,19,54,tzinfo=timezone.utc)
+ status=lambda:json.loads((u.ROOT/'dist/status.json').read_text())
+ u.save_status('generated',retrieved=7)
+ def no_model(*args):raise AssertionError('No model call expected')
+ u.model_json=no_model
+ def all_failed(url):raise TimeoutError()
+ rr.request=all_failed;u.collect=lambda:rr.collect(force=True)
+ try:u.main(run_at=run_at,weekly_slot=True);raise AssertionError('All-failed existing issue was skipped')
+ except u.RetrievalFailure:pass
+ assert status()['last_attempt']['outcome']=='retrieval_failed'
+ assert len(status()['last_attempt']['lanes'])==5
+ assert status()['last_search']['retrieved']==7
+ assert store.read('issues.json',[])==[current] and store.read('papers.json',[])==[]
+ # One reachable lane is a partial success; an existing issue remains unchanged.
+ def mixed(url):
+  if 'chilies' in url:return {'hitCount':2,'resultList':{'result':[
+   {'id':'11','source':'MED','title':'Histone changes in pepper fruit','abstractText':'Gene regulation'},
+   {'id':'12','source':'MED','title':'Black pepper fruit methylation','abstractText':'Piper nigrum'}]}}
+  raise TimeoutError()
+ rr.request=mixed
+ u.main(run_at=run_at,weekly_slot=True)
+ assert status()['last_attempt']['outcome']=='existing_issue_skipped'
+ assert status()['last_attempt']['partial'] and status()['last_attempt']['retrieved']==1
+ assert {r['key'] for r in store.read('candidates.json',{})['records']}=={'MED:11'}
+ assert store.read('issues.json',[])==[current]
+ # A capped lane is incomplete, not a hard outage. With no eligible abstracts,
+ # it must not publish an empty edition and then prevent the next scheduled retry.
+ store.write('issues.json',[])
+ u.collect=lambda:{'records':[],'searches':[{'lane':'pepper','ok':False,'count':500,'error':'retrieval_cap'}],
+                   'retrieved':500,'partial':True}
+ try:u.main(run_at=run_at,weekly_slot=True);raise AssertionError('Partial search produced an empty issue')
+ except u.RetrievalFailure:pass
+ assert status()['last_attempt']['outcome']=='incomplete_no_recommendations'
+ assert store.read('issues.json',[])==[]
+print('PASS: pepper coverage, Piper exclusion, reserved deduplicated slots, hard/partial retrieval and archive protection.')
