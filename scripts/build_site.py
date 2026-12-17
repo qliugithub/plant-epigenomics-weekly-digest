@@ -12,11 +12,12 @@ ROOT=Path(__file__).resolve().parents[1]
 def build():
     papers=read('papers.json',[]);issues=read('issues.json',[])
     curated=read('journal_club.json',{})
+    if curated or read('topics.json',[]):raise ValueError('Private sections cannot be built into Pages')
     known_ids={p['id'] for p in papers}
     if any(key not in known_ids for key in curated):raise ValueError('Journal Club source paper is missing')
     ids=set()
     for p in papers:
-        if p['id'] in curated:p['journal_club']=curated[p['id']]
+        if p.pop('journal_club',None):raise ValueError('Unpublished private card')
         enrich_paper(p)
         try:
             from .journal_club import validate
