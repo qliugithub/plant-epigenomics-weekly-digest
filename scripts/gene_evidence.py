@@ -9,7 +9,7 @@ EUROPE_PMC = 'https://www.ebi.ac.uk/europepmc/webservices/rest/'
 TEXT_ID = re.compile(r'(?:PMC|PPR)[1-9]\d{0,10}', re.ASCII)
 FIGURE_ID = re.compile(r'[A-Za-z0-9_.:-]{1,100}', re.ASCII)
 LOCUS = re.compile(
-    r'\b(?:Solyc\d{2}[gT]\d{6}|AT[1-5MC]G\d{5}|Capana\d{2}g\d{6}|'
+    r'\b(?:ZLC\d{2}G\d{7}|Solyc\d{2}[gT]\d{6}|AT[1-5MC]G\d{5}|Capana\d{2}g\d{6}|'
     r'CA\d{2}g\d{5,6}|CA\.PGAv\.\d+\.\d+\.scaffold\d+\.\d+|'
     r'(?:Phy(?:gri|pru|peru)|Sotub)\d{2}g\d{6}|'
     r'LOC_Os\d{2}g\d{5}|Zm\d{5}[A-Za-z]{2}\d{6}|'
@@ -112,58 +112,92 @@ def context(record):
         return sources
     article_url = ('https://pmc.ncbi.nlm.nih.gov/articles/' + pmc + '/'
                    if pmc.startswith('PMC') else 'https://europepmc.org/article/PPR/' + pmc)
-    paragraphs = []
-    stack = [(body, 'Article text')]
-    while stack:
-        parent, label = stack.pop()
-        for child in parent:
-            if child.tag == 'sec':
-                name = text(child.find('./title')) or label
-                if not re.search(r'references|acknowledg|supplementary material|methods|'
-                                 r'experimental procedures|author contribution', name, re.I):
-                    stack.append((child, name))
-            elif child.tag == 'p':
-                value = text(child)
-                if LOCUS.search(value) or TRAIT.search(value):
-                    score = 2 * bool(LOCUS.search(value)) + bool(TRAIT.search(value))
-                    paragraphs.append((score, value[:1250], label))
-            elif child.tag == 'table-wrap':
-                name = text(child.find('./label')) or 'Table'
-                for row in child.findall('.//tr'):
-                    value = ' | '.join(text(cell) for cell in row)
-                    if LOCUS.search(value) or (TRAIT.search(value) and len(value) < 700):
-                        paragraphs.append((2 + bool(LOCUS.search(value)), value[:900], name))
-    for idx, (_, value, label) in enumerate(sorted(paragraphs, key=lambda item: -item[0])[:22], 1):
-        sources[f'text{idx}'] = {'text': value, 'label': label, 'url': article_url, 'kind': 'open_text'}
-    identifiers = []
-    for paragraph in body.findall('.//p') + article.findall('./back//sec//p'):
-        value = text(paragraph)
-        if not LOCUS.search(value):
+    # Preserve section provenance, including nested result subsections.
+    parents = {child: parent for parent in article.iter() for child in parent}
+    def ancestors(node):
+        while node in parents:
+            node = parents[node]
+            yield node
+    def add(name, value, label, kind, url, role):
+        # Overlap preserves sentences spanning a chunk boundary.
+        for i, pos in enumerate(range(0,len(value),3600)):
+            sources[name + (f'_{i}' if i else '')] = dict(
+                text=value[pos:pos+4000],label=label,url=url,kind=kind,role=role)
+            if pos+4000 >= len(value):
+                break
+    counts = defaultdict(int)
+    for node in article.iter():
+        if node.tag not in ('p','tr','fig','supplementary-material','table-wrap'):
             continue
-        for sentence in re.split(r'(?<=[.!?])\s+(?=[A-Z])', value):
-            if (LOCUS.search(sentence) and len(sentence) <= 1000
-                    and re.search(r'\b(accession|identifier|locus|annotat\w*|ortholog\w*)\b', sentence, re.I)
-                    and not re.search(r'\b(primers?|guides?|sgRNAs?|vectors?|constructs?)\b', sentence, re.I)):
-                identifiers.append(sentence)
-    for idx, value in enumerate(dict.fromkeys(identifiers[:8]), 1):
-        sources[f'identifier{idx}'] = {
-            'text': value, 'label': 'Gene annotation / accession', 'url': article_url, 'kind': 'open_text',
-        }
-    if pmc.startswith('PMC'):
-        for figure in body.findall('.//fig'):
-            anchor = figure.get('id', '')
-            label = text(figure.find('./label'))
-            caption = text(figure.find('./caption'))
-            if FIGURE_ID.fullmatch(anchor) and label and TRAIT.search(caption):
-                idx = 1 + sum(item['kind'] == 'figure' for item in sources.values())
-                sources[f'figure{idx}'] = {
-                    'text': caption[:1200], 'label': label, 'url': article_url + '#' + anchor,
-                    'kind': 'figure',
-                }
-                if idx == 12:
-                    break
+        chain = list(ancestors(node))
+        if body not in chain and not any(x.tag in ('back','floats-group') for x in chain):
+            continue
+        if any(x.tag in ('ref-list','ack','author-notes','sub-article','abstract') for x in chain):
+            continue
+        sections = [text(x.find('title')) or x.get('sec-type','') for x in chain if x.tag=='sec']
+        path = ' / '.join(reversed([x for x in sections if x])) or 'Article text'
+        role = 'context' if re.search(r'introduction|background|discussion|methods|procedures',path,re.I) and not re.search('results',path,re.I) else 'body'
+        kind, prefix, label, url = 'open_text','text',path,article_url
+        if node.tag=='p':
+            if any(x.tag in ('caption','tr','p') for x in chain):
+                continue
+            value=text(node)
+            if LOCUS.search(value) and re.search('accession|identifier|locus',value,re.I):
+                label='Gene annotation / accession'
+        elif node.tag=='tr':
+            table=next((x for x in chain if x.tag=='table-wrap'),None)
+            label=text(table.find('label')) if table is not None else 'Table'
+            header=text(table.find('.//thead')) if table is not None else ''
+            value=header+' | '+' | '.join(text(cell) for cell in node)
+            role='table'
+        else:
+            value=text(node.find('caption'))
+            label=text(node.find('label')) or node.tag
+            role='caption'
+            anchor=node.get('id','')
+            if node.tag=='fig' and pmc.startswith('PMC') and FIGURE_ID.fullmatch(anchor):
+                kind=prefix='figure'
+                url+='#'+anchor
+        if value.strip():
+            counts[prefix]+=1
+            add(prefix+str(counts[prefix]),value,label,kind,url,role)
     return sources
 
+
+def resolve_open(record):
+    """Resolve only exact DOI records, retaining the version check in context()."""
+    import json, urllib.parse
+    doi=record.get('doi') or ''
+    if full_text_id(record) or not doi or not re.fullmatch(r'10\.\d{4,9}/[^\s"]+',doi):
+        return record
+    params=urllib.parse.urlencode({'query':f'DOI:"{doi}"','format':'json','pageSize':10})
+    try:
+        with urllib.request.urlopen(EUROPE_PMC+'search?'+params,timeout=10) as response:
+            hits=json.load(response)['resultList']['result']
+        for hit in hits:
+            if (hit.get('doi') or '').casefold()==doi.casefold() and full_text_id(hit):
+                return dict(record,full_text_id=full_text_id(hit))
+    except (OSError,HTTPException,ValueError,KeyError,TypeError):
+        pass
+    return record
+
+
+def batches(sources, limit=38000):
+    # Result and figure evidence first. Every paragraph is visited.
+    group={}
+    size=0
+    for key,src in sorted(sources.items(),key=lambda x:x[1].get('role')=='context'):
+        if key=='abstract':
+            continue
+        cost=len(src['text'])+len(src['label'])+100
+        if group and size+cost>limit:
+            yield group
+            group={}
+            size=0
+        group[key]=src
+        size+=cost
+    if group:
+        yield group
 
 def translated(value):
     if not isinstance(value, dict):
@@ -197,13 +231,14 @@ def validate_rows(model_paper, sources):
                 or max(len(species), len(allele), len(identifier)) > 130):
             continue
         match = next((item for item in sources.values()
+                      if item['kind']!='abstract' or evidence['kind']=='abstract'
                       if re.search(r'\d', identifier) and has_term(item['text'], gene)
                       and has_term(item['text'], identifier)), None)
         if not (match or phenotype or function):
             continue
         figure_key = row.get('figure')
         figure = sources.get(figure_key) if isinstance(figure_key, str) else None
-        identity = (gene.casefold(), species.casefold(), allele.casefold(), row['type'])
+        identity = (gene.casefold(), species.casefold(), allele.casefold(), row['type'],str(phenotype),str(function))
         if identity in seen:
             continue
         item = dict(gene=gene, gene_id=identifier if match else '', species=species, allele=allele,
@@ -225,10 +260,12 @@ def merge(abstract, enriched):
     """Retain supported abstract findings even if the open-text pass is partial."""
     variants = defaultdict(list)
     for item in enriched['rows']:
-        variants[(item['gene'].casefold(), item['species'].casefold(), item['allele'].casefold(), item['type'])].append(item)
+        variants[(item['gene'].casefold(), item['species'].casefold(), item['allele'].casefold(), item['type'],str(item.get('phenotype')),str(item.get('function')))].append(item)
     combined = list(enriched['rows'])
     for item in abstract['rows']:
-        key = (item['gene'].casefold(), item['species'].casefold(), item['allele'].casefold(), item['type'])
+        key = (item['gene'].casefold(), item['species'].casefold(), item['allele'].casefold(), item['type'],str(item.get('phenotype')),str(item.get('function')))
+        if item['source']['kind']=='abstract' and any(k[:4]==key[:4] for k in variants):
+            continue
         if not variants[key]:
             combined.append(item)
         elif item['gene_id'] and not variants[key][0]['gene_id']:
