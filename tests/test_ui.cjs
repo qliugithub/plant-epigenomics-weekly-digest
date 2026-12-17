@@ -46,10 +46,15 @@ run("access='unknown'");assert.equal(run("matchesAccess({})"),true);run("access=
 const metric=run("renderMetrics({openalex:{status:'matched',checked_at:'2026-09-04',cited_by_count:0,referenced_works_count:12,is_oa:true,authors:[],counts_by_year:[{year:2026,cited_by_count:0}]}},true)");assert(text(metric).includes('0'));assert(walk(metric).some(n=>n.tag==='table'));assert(!text(metric).includes('undefined'));
 const missing=run("renderMetrics({},false)");assert(text(missing).includes('unavailable'));assert(!text(missing).includes('undefined'));
 console.log('PASS: bibliometric sorting, unknown versus zero, OA filtering, annual table and missing-data rendering.');
-run("lang='en';view='journalclub';render()");assert(text(document.getElementById('papers')).includes('CrJAG'));assert(text(document.getElementById('papers')).includes('functional conservation remain unverified'));
-const jcID=run('catalog.papers.find(p=>p.journal_club).id');
+for(const page of ['topics','journalclub','projects','personal']){
+ run(`unlocked=false;view='${page}';render()`);
+ assert(!document.getElementById('navigation').children.some(a=>a.href?.includes('view='+page)));
+ assert.equal(document.getElementById('papers').children.length,0);
+}
+run(`unlocked=true;window.JournalClub.unlock();privateCards.set(catalog.papers[0].id,${JSON.stringify({"origin":"literature","traits":["fruit_quality"],"kind":"hypothesis","conservation":"unverified","zh":{"goal":"FixtureCard goal","strategy_results":"FixtureCard strategy_results","pepper_basis":"FixtureCard pepper_basis","engineering_outcome":"FixtureCard engineering_outcome","tradeoffs_metrics":"FixtureCard tradeoffs_metrics","next_step":"FixtureCard next_step"},"en":{"goal":"FixtureCard goal","strategy_results":"FixtureCard strategy_results","pepper_basis":"FixtureCard pepper_basis","engineering_outcome":"FixtureCard engineering_outcome","tradeoffs_metrics":"FixtureCard tradeoffs_metrics","next_step":"FixtureCard next_step"}})});lang='en';view='journalclub';render()`);assert(text(document.getElementById('papers')).includes('FixtureCard'));assert(text(document.getElementById('papers')).includes('functional conservation remain unverified'));
+const jcID=run('catalog.papers[0].id');
 run(`window.JournalClub.set('${jcID}',{tracked:true,state:'evidence',reason:'Check orthology',action:'Read the source',owner:'Researcher'});view='projects';render()`);
-assert(text(document.getElementById('papers')).includes('CrJAG'));
+assert(text(document.getElementById('papers')).includes('FixtureCard'));
 const jcBefore=run('JSON.stringify(window.JournalClub.backup())');
 assert.throws(()=>run("window.JournalClub.restore({format:'pepper-improvement-journal-club',version:1,records:{bad:{}}})"));assert.equal(run('JSON.stringify(window.JournalClub.backup())'),jcBefore);
 run(`window.JournalClub.restore({format:'pepper-improvement-journal-club',version:1,records:{'${jcID}':{tracked:false,state:'paused',reason:'old',action:'',owner:'',due:'',updated_at:'2020-01-01'}}})`);assert.equal(run(`window.JournalClub.get('${jcID}').state`),'evidence');
