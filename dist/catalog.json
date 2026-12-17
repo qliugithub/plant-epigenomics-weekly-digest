@@ -975,10 +975,9 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-12T05:56:39.868724+00:00",
+        "checked_at": "2026-12-17T04:36:08.128180+00:00",
         "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.14.744917",
-        "update_check": "unavailable",
-        "update_error": "HTTPError 429"
+        "update_check": "completed"
       },
       "novelty": "讨论植物 Fiber-seq 实验设计与分析陷阱，在单条 DNA 长分子上解析 ACR、核小体和 TF footprint。",
       "priority": "全文精读",
@@ -4785,10 +4784,9 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-12T05:56:49.931386+00:00",
+        "checked_at": "2026-12-17T04:36:09.730536+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70807",
-        "update_check": "unavailable",
-        "update_error": "HTTPError 429"
+        "update_check": "completed"
       },
       "issues": [
         "2026-09-11"
@@ -9088,10 +9086,9 @@
           }
         ],
         "updates": [],
-        "checked_at": "2026-12-12T05:57:01.153273+00:00",
+        "checked_at": "2026-12-17T04:36:11.411101+00:00",
         "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-04024-z",
-        "update_check": "unavailable",
-        "update_error": "HTTPError 429"
+        "update_check": "completed"
       },
       "issues": [
         "2026-10-23"
@@ -9297,10 +9294,9 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-12T05:57:02.256434+00:00",
+        "checked_at": "2026-12-17T04:36:13.266115+00:00",
         "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70979",
-        "update_check": "unavailable",
-        "update_error": "HTTPError 429"
+        "update_check": "completed"
       },
       "issues": [
         "2026-10-23"
@@ -12609,10 +12605,9 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-12T05:57:11.215255+00:00",
+        "checked_at": "2026-12-17T04:36:14.910291+00:00",
         "source_url": "https://api.crossref.org/works/10.3389%2Ffgeed.2026.1927877",
-        "update_check": "unavailable",
-        "update_error": "HTTPError 429"
+        "update_check": "completed"
       },
       "issues": [
         "2026-11-13"
@@ -13840,10 +13835,9 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-12T05:57:13.572200+00:00",
+        "checked_at": "2026-12-17T04:36:16.468585+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag364",
-        "update_check": "unavailable",
-        "update_error": "HTTPError 429"
+        "update_check": "completed"
       },
       "issues": [
         "2026-11-27"
@@ -15914,8 +15908,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-08T08:34:13.183697+00:00",
-        "source_updated_at": "2026-12-07T08:38:52.554165",
+        "checked_at": "2026-12-17T04:35:57.988020+00:00",
+        "source_updated_at": "2026-12-11T08:11:17.765722",
         "id": "https://openalex.org/W7201984573",
         "doi": "10.1093/pcp/pcag117",
         "cited_by_count": 1,
@@ -16010,7 +16004,7 @@
         ],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-08T08:36:59.909982+00:00",
+        "checked_at": "2026-12-17T04:36:17.875285+00:00",
         "source_url": "https://api.crossref.org/works/10.1093%2Fpcp%2Fpcag117",
         "update_check": "completed"
       },
@@ -16151,8 +16145,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-08T08:34:13.241570+00:00",
-        "source_updated_at": "2026-12-07T08:38:52.554165",
+        "checked_at": "2026-12-17T04:35:58.203048+00:00",
+        "source_updated_at": "2026-12-08T11:01:30.141942",
         "id": "https://openalex.org/W7233620268",
         "doi": "10.1016/j.foodres.2026.121198",
         "cited_by_count": 0,
@@ -16288,7 +16282,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-08T08:37:04.777236+00:00",
+        "checked_at": "2026-12-17T04:36:19.519885+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.foodres.2026.121198",
         "update_check": "completed"
       },
@@ -16406,8 +16400,8 @@
       "openalex": {
         "status": "matched",
         "match_method": "doi_title",
-        "checked_at": "2026-12-08T08:34:13.306357+00:00",
-        "source_updated_at": "2026-12-07T08:38:52.554165",
+        "checked_at": "2026-12-17T04:35:58.395232+00:00",
+        "source_updated_at": "2026-12-10T08:27:13.731797",
         "id": "https://openalex.org/W7233579698",
         "doi": "10.1016/j.foodres.2026.121211",
         "cited_by_count": 0,
@@ -16466,6 +16460,11 @@
           }
         ],
         "institutions": [
+          {
+            "name": "Shihezi University",
+            "url": "https://openalex.org/I102208913",
+            "country": "CN"
+          },
           {
             "name": "Xinjiang Production and Construction Corps",
             "url": "https://openalex.org/I2801312332",
@@ -16537,7 +16536,7 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-08T08:37:06.541190+00:00",
+        "checked_at": "2026-12-17T04:36:21.142277+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.foodres.2026.121211",
         "update_check": "completed"
       },
@@ -17315,10 +17314,9 @@
         "differences": [],
         "relations": [],
         "updates": [],
-        "checked_at": "2026-12-12T05:57:20.790477+00:00",
+        "checked_at": "2026-12-17T04:36:23.187980+00:00",
         "source_url": "https://api.crossref.org/works/10.1016%2Fj.plantsci.2026.113596",
-        "update_check": "unavailable",
-        "update_error": "HTTPError 429"
+        "update_check": "completed"
       },
       "issues": [
         "2026-12-11"

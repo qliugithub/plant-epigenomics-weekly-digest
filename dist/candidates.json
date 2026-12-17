@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:52:54.647638+00:00",
+  "updated_at": "2026-12-17T04:35:58.600218+00:00",
   "records": [
     {
       "key": "10.1007/978-1-0716-5735-5_1",
@@ -104962,36 +104962,36 @@
     {
       "lane": "improvement",
       "ok": false,
-      "count": 100,
-      "query": "((plant OR crop OR Capsicum OR tomato OR Solanaceae) AND (\"gene editing\" OR CRISPR OR \"gene function\" OR overexpression OR \"loss of function\") AND (\"disease resistance\" OR \"stress tolerance\" OR architecture OR flowering OR yield OR \"nutritional quality\")) AND (FIRST_PDATE:[2026-11-14 TO 2026-12-12] OR FIRST_IDATE:[2026-11-14 TO 2026-12-12])",
-      "at": "2026-12-12T05:53:54.628889+00:00",
-      "error": "TimeoutError"
+      "count": 0,
+      "query": "((plant OR crop OR Capsicum OR tomato OR Solanaceae) AND (\"gene editing\" OR CRISPR OR \"gene function\" OR overexpression OR \"loss of function\") AND (\"disease resistance\" OR \"stress tolerance\" OR architecture OR flowering OR yield OR \"nutritional quality\")) AND (FIRST_PDATE:[2026-11-19 TO 2026-12-17] OR FIRST_IDATE:[2026-11-19 TO 2026-12-17])",
+      "at": "2026-12-17T04:36:00.708825+00:00",
+      "error": "HTTPError"
     },
     {
       "lane": "solanaceae",
       "ok": false,
-      "count": 100,
-      "query": "((Capsicum OR tomato OR Solanaceae OR potato) AND (epigenom* OR methylation OR histone OR chromatin OR \"multi-omics\" OR \"fruit development\" OR \"fruit ripening\")) AND (FIRST_PDATE:[2026-11-14 TO 2026-12-12] OR FIRST_IDATE:[2026-11-14 TO 2026-12-12])",
-      "at": "2026-12-12T05:55:00.319110+00:00",
-      "error": "TimeoutError"
+      "count": 0,
+      "query": "((Capsicum OR tomato OR Solanaceae OR potato) AND (epigenom* OR methylation OR histone OR chromatin OR \"multi-omics\" OR \"fruit development\" OR \"fruit ripening\")) AND (FIRST_PDATE:[2026-11-19 TO 2026-12-17] OR FIRST_IDATE:[2026-11-19 TO 2026-12-17])",
+      "at": "2026-12-17T04:36:02.825509+00:00",
+      "error": "HTTPError"
     },
     {
       "lane": "general",
-      "ok": true,
-      "count": 398,
-      "query": "((plant OR Arabidopsis OR fruit) AND (\"DNA methylation\" OR \"histone modification\" OR \"chromatin accessibility\" OR \"chromatin remodeling\" OR \"H3K27me3\")) AND (FIRST_PDATE:[2026-11-14 TO 2026-12-12] OR FIRST_IDATE:[2026-11-14 TO 2026-12-12])",
-      "at": "2026-12-12T05:55:45.514305+00:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "query": "((plant OR Arabidopsis OR fruit) AND (\"DNA methylation\" OR \"histone modification\" OR \"chromatin accessibility\" OR \"chromatin remodeling\" OR \"H3K27me3\")) AND (FIRST_PDATE:[2026-11-19 TO 2026-12-17] OR FIRST_IDATE:[2026-11-19 TO 2026-12-17])",
+      "at": "2026-12-17T04:36:05.562621+00:00",
+      "error": "HTTPError"
     },
     {
       "lane": "method",
       "ok": false,
       "count": 0,
-      "query": "((plant OR Capsicum OR tomato OR Arabidopsis) AND (\"Fiber-seq\" OR \"CUT&Tag\" OR \"single-cell multiome\" OR \"single-nucleus\" OR \"epigenome editing\" OR \"multi-omics database\" OR \"cis-regulatory grammar\")) AND (FIRST_PDATE:[2026-11-14 TO 2026-12-12] OR FIRST_IDATE:[2026-11-14 TO 2026-12-12])",
-      "at": "2026-12-12T05:56:37.610410+00:00",
-      "error": "TimeoutError"
+      "query": "((plant OR Capsicum OR tomato OR Arabidopsis) AND (\"Fiber-seq\" OR \"CUT&Tag\" OR \"single-cell multiome\" OR \"single-nucleus\" OR \"epigenome editing\" OR \"multi-omics database\" OR \"cis-regulatory grammar\")) AND (FIRST_PDATE:[2026-11-19 TO 2026-12-17] OR FIRST_IDATE:[2026-11-19 TO 2026-12-17])",
+      "at": "2026-12-17T04:36:07.723381+00:00",
+      "error": "HTTPError"
     }
   ],
-  "retrieved": 598,
+  "retrieved": 0,
   "partial": true
 }
