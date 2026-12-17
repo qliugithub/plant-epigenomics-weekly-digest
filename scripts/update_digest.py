@@ -123,6 +123,28 @@ def refresh_archive(canonical,key):
         reviews.append((dict(title=paper['title'],url=paper['url'],doi=doi),{},paper))
     add_gene_evidence(reviews,key)
 
+def publish_cards(papers):
+    rows=[]
+    for paper in papers:
+        card=paper.pop('journal_club',None)
+        if card:
+            rows.append(dict(id=paper['id'],payload=card))
+    if not rows:
+        return
+    # Fail closed. The weekly Actions job already has id-token: write.
+    audience='digest-private-publish'
+    endpoint=os.environ['ACTIONS_ID_TOKEN_REQUEST_URL']
+    endpoint+=('&' if '?' in endpoint else '?')+'audience='+audience
+    token_req=urllib.request.Request(endpoint,headers={'Authorization':'Bearer '+os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']})
+    with urllib.request.urlopen(token_req,timeout=20) as response:
+        jwt=json.load(response)['value']
+    req=urllib.request.Request('https://zbyovmlwkuimvnzphljv.supabase.co/functions/v1/digest-private-publish',
+        data=json.dumps(rows).encode(),headers={'Authorization':'Bearer '+jwt,'Content-Type':'application/json'})
+    with urllib.request.urlopen(req,timeout=40) as response:
+        if response.status!=204:
+            raise RuntimeError('Private publication failed')
+
+
 def main(import_doi=None, *, run_at=None, weekly_slot=False):
     run_at = run_at or dt.datetime.now(dt.timezone.utc)
     now = run_at.astimezone(ZoneInfo('Asia/Singapore')).date()
@@ -245,6 +267,7 @@ def main(import_doi=None, *, run_at=None, weekly_slot=False):
     for paper in papers:
         paper['entry_type']='backfill' if import_doi or paper.get('date','') < str(now-dt.timedelta(days=7)) else 'weekly'
     # Validate all papers before writing any canonical record or issue.
+    publish_cards(papers)
     entries=[]
     for paper in papers:
         revision=record_revision(paper,'Weekly bilingual abstract commentary')
