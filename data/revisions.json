@@ -121,6 +121,136 @@
           "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:47:11.792631+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "0ea636c75ca6530a6d9018a65bac76ac92873c3ee8156d730e48d608d6c7b3bf",
+      "content": {
+        "title": "iCUT&Tag-based pan-fruit epigenomic profiling identifies recurrent H3K9 acetylation enrichment during fleshy fruit ripening",
+        "heading": "跨物种果实成熟：重点关注 H3K9ac",
+        "sections": [
+          {
+            "kind": "reported",
+            "label": "真正的新发现",
+            "text": "将低输入量 iCUT&Tag 应用于 9 科、12 种果实，最低需要约 500 个细胞核。比较呼吸跃变型与非呼吸跃变型果实，发现成熟相关基因激活反复伴随 H3K9ac 富集，而不局限于某一种主导激素体系。"
+          },
+          {
+            "kind": "reported",
+            "label": "机制或方法上的关键点",
+            "text": "关键在于克服代谢物丰富的果实组织对染色质分析的干扰，并将跨物种的组蛋白标记与成熟相关基因激活联系起来。SlHDA1 扰动是需要重点阅读的机制证据。"
+          },
+          {
+            "kind": "application",
+            "label": "与你的辣椒研究关系",
+            "text": "这是你“不同成熟系统是否共享染色质调控机制”的直接参照。你的辣椒图谱已有 H3K27ac，但不能把 H3K9ac 与 H3K27ac 当作可互换标记；它提示现有四种组蛋白修饰之外，可能还有值得检验的成熟调控层。"
+          },
+          {
+            "kind": "application",
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：若考虑补实验，可先在少数关键果皮阶段试测 H3K9ac，与 H3K27ac 和 RNA 变化比较，再决定是否扩大到更多组织。跨组织或物种比较前，应先明确发育阶段及同源基因的匹配方式。"
+          },
+          {
+            "kind": "limitation",
+            "label": "需要注意",
+            "text": "不同物种反复出现相同关联，不等于已经证明全部物种共享同一因果机制。原周报依据可检索内容及用户提供的摘要整理，未完成逐图与补充材料核验。"
+          },
+          {
+            "kind": "reading",
+            "label": "建议优先看",
+            "text": "核提取和抗代谢物干扰流程；跨物种发育阶段与同源基因如何匹配；SlHDA1 扰动如何支持乙酰化与成熟之间的机制联系。"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "H3K9 acetylation across fruit-ripening systems",
+            "sections": [
+              {
+                "kind": "reported",
+                "label": "What is new",
+                "text": "The study applies low-input iCUT&Tag to 12 fruit species from nine families, with input as low as approximately 500 nuclei. In both climacteric and non-climacteric systems, activation of ripening-associated genes repeatedly accompanies H3K9ac enrichment, rather than being restricted to one dominant hormonal system."
+              },
+              {
+                "kind": "reported",
+                "label": "Mechanistic or methodological key point",
+                "text": "The key methodological step is overcoming interference from metabolite-rich fruit tissues and linking chromatin profiles to ripening-associated gene activation across species. SlHDA1 perturbation is a particularly important component of the mechanistic evidence to examine."
+              },
+              {
+                "kind": "application",
+                "label": "Relevance to pepper research",
+                "text": "This is a direct reference for asking whether contrasting ripening systems share chromatin-level regulation. The pepper atlas already includes H3K27ac, but H3K9ac and H3K27ac are not interchangeable. The study suggests an additional regulatory layer worth testing beyond the four histone marks currently profiled."
+              },
+              {
+                "kind": "application",
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research proposal: first test H3K9ac at a few key pericarp stages and compare it with H3K27ac and RNA changes before extending to more tissues. Developmental stages and orthologs must be aligned explicitly before cross-tissue or cross-species comparisons."
+              },
+              {
+                "kind": "limitation",
+                "label": "Limitations",
+                "text": "A recurring association across species does not establish a shared causal mechanism in all species. The original digest was based on searchable information and a user-supplied abstract; figures and supplementary materials were not fully checked."
+              },
+              {
+                "kind": "reading",
+                "label": "What to read first",
+                "text": "Examine nucleus isolation and measures against metabolite interference, stage and ortholog matching, and how SlHDA1 perturbation supports a mechanistic connection between acetylation and ripening."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-09-01",
+        "journal": "Plant Communications",
+        "kind": "同行评议",
+        "url": "https://www.sciencedirect.com/science/article/pii/S259034622600386X",
+        "classification": {
+          "article_type": [
+            "方法研究",
+            "机制研究"
+          ],
+          "evidence_type": [
+            "组学关联",
+            "遗传验证"
+          ],
+          "methods": [
+            "CUT&Tag",
+            "多组学"
+          ],
+          "process": [
+            "果实成熟"
+          ],
+          "regulation": [
+            "组蛋白乙酰化"
+          ],
+          "species": [
+            "多物种植物",
+            "番茄",
+            "其他果实"
+          ]
+        },
+        "tags": [
+          "H3K9ac",
+          "CUT&Tag",
+          "果实成熟"
+        ],
+        "evidence": {
+          "classification_status": "根据原周报归类，待核验",
+          "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。",
+          "reading_depth": "未确认全文阅读",
+          "source_type": "historical_digest",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S259034622600386X",
+          "verification": "待核验"
+        },
+        "gene_evidence": {
+          "status": "unavailable",
+          "scope": "abstract",
+          "rows": [],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
+        }
+      }
     }
   ],
   "paper-694b64ec0a8a94e4": [
@@ -242,6 +372,133 @@
           "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:47:11.803408+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "d82f9da8dbea6437fb7cde12001662633c10ad491efebb67227dea1fea9b6bf4",
+      "content": {
+        "title": "Chromatin-Assisted Targeting Enables Precise DNA Methylation Editing in Plants",
+        "heading": "从 DMR 关联走向位点因果验证",
+        "sections": [
+          {
+            "kind": "reported",
+            "label": "真正的新发现",
+            "text": "作者构建 SunTag-NOVA，将染色质相关因子 TRBIP1、甲基化编辑模块与 CHLAMY 结合。关键不只是提高靶向甲基化效率，还包括缓解直接融合方案伴随的广泛脱靶甲基化和发育缺陷。"
+          },
+          {
+            "kind": "reported",
+            "label": "机制或方法上的关键点",
+            "text": "方法的价值在于将位点甲基化编辑与染色质相关因子结合，并同时考虑效率和特异性。是否真正改进编辑，需要结合靶位点效果、全基因组脱靶和发育表型共同判断。"
+          },
+          {
+            "kind": "application",
+            "label": "与你的辣椒研究关系",
+            "text": "对 22 组织图谱筛出的候选 DMR，它提供一种验证思路：在不改变 DNA 序列的情况下，检验某个位点甲基化变化是否足以改变表达，而不是仅依赖 WGBS–RNA 相关性。"
+          },
+          {
+            "kind": "application",
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：可把表达变化清晰、区域定义明确的候选 DMR 排为后续因果验证对象。需要将局部甲基化、邻近基因表达与脱靶评估一起纳入设计；这属于后续实验思路，不是辣椒中已有的验证结果。"
+          },
+          {
+            "kind": "limitation",
+            "label": "需要注意",
+            "text": "目前主要是拟南芥验证，不能假定可直接移植到辣椒。另外，这是安装甲基化的方法，不能替代对主动去甲基化过程的研究。该研究尚未同行评议，原周报未完成全文及补充材料核验。"
+          },
+          {
+            "kind": "reading",
+            "label": "建议优先看",
+            "text": "靶位点选择、全基因组脱靶评估和编辑效果的遗传稳定性。优先思考如何为关键 DMR 建立有对照的因果实验。"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "From DMR associations to locus-specific causal tests",
+            "sections": [
+              {
+                "kind": "reported",
+                "label": "What is new",
+                "text": "The authors develop SunTag-NOVA by combining the chromatin-associated factor TRBIP1, a methylation-editing module and CHLAMY. The reported advance concerns both targeted methylation efficiency and mitigation of widespread off-target methylation and developmental defects associated with direct-fusion designs."
+              },
+              {
+                "kind": "reported",
+                "label": "Mechanistic or methodological key point",
+                "text": "The approach links locus-specific methylation editing to chromatin-associated factors while considering efficiency and specificity together. Target-site effects, genome-wide off-target profiles and developmental phenotypes should all inform the assessment."
+              },
+              {
+                "kind": "application",
+                "label": "Relevance to pepper research",
+                "text": "For candidate DMRs from the 22-tissue atlas, this suggests a way to ask whether methylation at a particular locus is sufficient to change expression without changing the underlying DNA sequence, rather than relying only on WGBS–RNA correlations."
+              },
+              {
+                "kind": "application",
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research proposal: prioritize clearly defined DMRs with interpretable expression changes for future causal tests. Measure local methylation, nearby gene expression and off-target effects together. This is a proposed experiment, not a result already demonstrated in pepper."
+              },
+              {
+                "kind": "limitation",
+                "label": "Limitations",
+                "text": "Validation is mainly in Arabidopsis, so direct transfer to pepper cannot be assumed. This method installs methylation and does not replace studies of active demethylation. The work is a preprint, and the original digest did not fully check the text or supplements."
+              },
+              {
+                "kind": "reading",
+                "label": "What to read first",
+                "text": "Focus on target selection, genome-wide off-target assessment and inheritance of editing effects. Consider how to build controlled causal experiments around the atlas’s key DMRs."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-08-26",
+        "journal": "bioRxiv",
+        "kind": "预印本",
+        "url": "https://doi.org/10.64898/2026.08.25.747117",
+        "classification": {
+          "article_type": [
+            "方法研究"
+          ],
+          "evidence_type": [
+            "位点编辑",
+            "方法评估"
+          ],
+          "methods": [
+            "表观基因组编辑",
+            "WGBS"
+          ],
+          "process": [
+            "通用方法"
+          ],
+          "regulation": [
+            "DNA甲基化"
+          ],
+          "species": [
+            "拟南芥"
+          ]
+        },
+        "tags": [
+          "DNA methylation",
+          "DMR",
+          "表观基因组编辑"
+        ],
+        "evidence": {
+          "classification_status": "根据原周报归类，待核验",
+          "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。",
+          "reading_depth": "未确认全文阅读",
+          "source_type": "historical_digest",
+          "source_url": "https://doi.org/10.64898/2026.08.25.747117",
+          "verification": "待核验"
+        },
+        "gene_evidence": {
+          "status": "unavailable",
+          "scope": "abstract",
+          "rows": [],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
+        }
+      }
     }
   ],
   "paper-1ceae5449cb47746": [
@@ -358,6 +615,130 @@
           "classification_status": "根据原周报归类，待核验",
           "source_url": "https://doi.org/10.1093/plcell/koag182",
           "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:47:11.814283+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "c66e1044d08a97fbbf3386b0df7b07a30097bd374773439ad002f296abd80af4",
+      "content": {
+        "title": "Removal of seed coat H3K27me3 in Arabidopsis requires noncanonical functions of brassinosteroid receptors",
+        "heading": "H3K27me3 主动去除与组织发育启动",
+        "sections": [
+          {
+            "kind": "reported",
+            "label": "真正的新发现",
+            "text": "证明种皮发育不仅需要停止 PRC2 继续沉积 H3K27me3，还需要 REF6、ELF6 等 JMJ 蛋白主动清除已经存在的 H3K27me3。BRI1 缺失会导致 H3K27me3 异常升高；同时，BRI1 与 BRL3 分别通过非经典和经典油菜素内酯途径参与这一过程。"
+          },
+          {
+            "kind": "reported",
+            "label": "机制或方法上的关键点",
+            "text": "在不大量分裂的种皮细胞中，H3K27me3 无法靠复制稀释，因此必须被酶促去除。这为“发育转换时为什么某些 Polycomb 靶基因能够迅速激活”提供了很清晰的解释。"
+          },
+          {
+            "kind": "application",
+            "label": "与你的辣椒研究关系",
+            "text": "这与辣椒成熟过程中 K5 类基因由高 H3K27me3 转为低 H3K27me3 并伴随表达激活非常相似。文章提示你不能只检查 PRC2 亚基，还应系统分析辣椒 REF6/ELF6/JMJ13 homologs、BRI1/BRL3、BZR/BES1 的表达、footprint 及候选靶区。"
+          },
+          {
+            "kind": "application",
+            "label": "对22组织图谱的具体启示",
+            "text": "可以筛选“组织转换时 H3K27me3 下降、ATAC/H3K27ac 上升、但细胞增殖不明显”的基因。这类基因更可能反映主动去甲基化，而非细胞分裂造成的被动稀释。"
+          },
+          {
+            "kind": "limitation",
+            "label": "需要注意",
+            "text": "文章的局部 H3K27me3 检测和遗传证据较强，但缺少完整的组织特异 H3K27me3 基因组图谱，因此不能直接定义 JMJ 的全基因组靶点。"
+          },
+          {
+            "kind": "reading",
+            "label": "建议优先看",
+            "text": "JMJ 突变体表型、BRI1/BRL3 遗传拆分，以及作者关于“PRC2 停止沉积并不足以清除既有 H3K27me3”的模型。"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Active H3K27me3 removal and the initiation of tissue development",
+            "sections": [
+              {
+                "kind": "reported",
+                "label": "What is new",
+                "text": "The study reports that seed-coat development requires not only cessation of further PRC2-mediated H3K27me3 deposition, but also active removal of existing H3K27me3 by JMJ proteins including REF6 and ELF6. Loss of BRI1 is associated with elevated H3K27me3, while BRI1 and BRL3 participate through noncanonical and canonical brassinosteroid pathways, respectively."
+              },
+              {
+                "kind": "reported",
+                "label": "Mechanistic or methodological key point",
+                "text": "In seed-coat cells undergoing limited division, H3K27me3 cannot simply be diluted through replication and must instead be removed enzymatically. This provides an explanation for how some Polycomb targets can be activated during a developmental transition."
+              },
+              {
+                "kind": "application",
+                "label": "Relevance to pepper research",
+                "text": "This resembles pepper K5 genes that lose H3K27me3 and increase expression during ripening. It motivates examination of pepper REF6/ELF6/JMJ13 homologs, BRI1/BRL3 and BZR/BES1, including their expression, footprints and candidate target regions, rather than considering PRC2 subunits alone."
+              },
+              {
+                "kind": "application",
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research proposal: identify genes that lose H3K27me3 and gain ATAC/H3K27ac signals during tissue transitions without obvious proliferation. Such patterns may be consistent with active demethylation rather than passive dilution, but the distinction still requires evidence."
+              },
+              {
+                "kind": "limitation",
+                "label": "Limitations",
+                "text": "The original digest described strong local H3K27me3 and genetic evidence but noted the lack of a complete tissue-specific H3K27me3 genome-wide atlas. The study therefore does not directly define all genomic JMJ targets."
+              },
+              {
+                "kind": "reading",
+                "label": "What to read first",
+                "text": "Prioritize JMJ mutant phenotypes, genetic separation of BRI1 and BRL3 functions, and the model explaining why stopping PRC2 deposition alone is insufficient to eliminate pre-existing H3K27me3."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-06-13",
+        "journal": "The Plant Cell",
+        "kind": "同行评议",
+        "url": "https://doi.org/10.1093/plcell/koag182",
+        "classification": {
+          "article_type": [
+            "机制研究"
+          ],
+          "evidence_type": [
+            "遗传验证"
+          ],
+          "methods": [],
+          "process": [
+            "胚胎与种子发育",
+            "激素响应"
+          ],
+          "regulation": [
+            "H3K27me3"
+          ],
+          "species": [
+            "拟南芥"
+          ]
+        },
+        "tags": [
+          "H3K27me3",
+          "REF6 / ELF6",
+          "种皮发育"
+        ],
+        "evidence": {
+          "classification_status": "根据原周报归类，待核验",
+          "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。",
+          "reading_depth": "未确认全文阅读",
+          "source_type": "historical_digest",
+          "source_url": "https://doi.org/10.1093/plcell/koag182",
+          "verification": "待核验"
+        },
+        "gene_evidence": {
+          "status": "unavailable",
+          "scope": "abstract",
+          "rows": [],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
         }
       }
     }
@@ -478,6 +859,132 @@
           "classification_status": "根据原周报归类，待核验",
           "source_url": "https://doi.org/10.64898/2026.08.14.744917",
           "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:47:11.825158+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "51e5b109280d567fbc51e43366e81468c0b612bd2a92d20e71ea348841c1d005",
+      "content": {
+        "title": "Unpacking Chromatin Accessibility with Fiber-seq",
+        "heading": "用 Fiber-seq 解析单分子染色质可及性",
+        "sections": [
+          {
+            "kind": "reported",
+            "label": "真正的新发现",
+            "text": "系统讨论植物 Fiber-seq 的实验设计与分析陷阱。该技术能在单条长 DNA 分子上同时解析 ACR、核小体定位和内部 TF footprint，而不只是生成群体平均的开放峰。"
+          },
+          {
+            "kind": "reported",
+            "label": "机制或方法上的关键点",
+            "text": "关键实践是控制单分子腺嘌呤甲基化水平、测序深度和样本间总体标记率，同时考虑长读段比对偏差、per-fiber 状态推断及差异可及区检测。"
+          },
+          {
+            "kind": "application",
+            "label": "与你的辣椒研究关系",
+            "text": "适合作为辣椒 ATAC-seq / TF-footprinting 的正交验证思路，尤其可用于区分同一果实阶段中混合细胞状态造成的“部分开放”与真正的动态 ACR。对重复序列丰富的 Capsicum 基因组也有方法学参考价值。"
+          },
+          {
+            "kind": "application",
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：可先从图谱中选取开放程度介于高低之间、或 bulk 信号难以解释的候选区域，评估是否值得做单分子验证。不同组织的比较应考虑细胞组成与标记效率，而不能直接把信号差异都当作开放状态改变。"
+          },
+          {
+            "kind": "limitation",
+            "label": "需要注意",
+            "text": "这是方法与分析实践方面的预印本。单分子标记率、覆盖深度和比对偏差均可能影响解释；Fiber-seq 与 ATAC-seq 的信号不能直接视为同一种量。"
+          },
+          {
+            "kind": "reading",
+            "label": "建议优先看",
+            "text": "优先读质控和差异可及性分析部分，特别是标记率控制、单分子状态定义以及与群体平均数据如何比较。"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Fiber-seq for single-molecule chromatin accessibility",
+            "sections": [
+              {
+                "kind": "reported",
+                "label": "What is new",
+                "text": "This work discusses experimental design and analysis pitfalls for plant Fiber-seq. The technique can resolve accessible regions, nucleosome positioning and internal TF footprints along individual long DNA molecules, rather than producing only population-average accessibility peaks."
+              },
+              {
+                "kind": "reported",
+                "label": "Mechanistic or methodological key point",
+                "text": "Key practices include controlling single-molecule adenine methylation, sequencing depth and overall labeling rates across samples. Long-read mapping bias, per-fiber state inference and differential-accessibility analysis also require attention."
+              },
+              {
+                "kind": "application",
+                "label": "Relevance to pepper research",
+                "text": "Fiber-seq could provide orthogonal validation of pepper ATAC-seq and TF-footprinting, particularly when distinguishing mixed cell states within a fruit stage from genuinely changing accessible regions. It is also methodologically relevant to the repeat-rich Capsicum genome."
+              },
+              {
+                "kind": "application",
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research proposal: select regions with intermediate accessibility or bulk signals that are difficult to interpret and evaluate whether single-molecule validation is worthwhile. Tissue comparisons must consider cell composition and labeling efficiency rather than attributing all signal differences to accessibility changes."
+              },
+              {
+                "kind": "limitation",
+                "label": "Limitations",
+                "text": "This is a methods-oriented preprint. Labeling rates, coverage and mapping bias can influence interpretation, and Fiber-seq and ATAC-seq signals should not be treated as equivalent measurements."
+              },
+              {
+                "kind": "reading",
+                "label": "What to read first",
+                "text": "Read the quality-control and differential-accessibility sections first, especially labeling controls, single-molecule state definitions and comparisons with population-average measurements."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-08-19",
+        "journal": "bioRxiv",
+        "kind": "预印本",
+        "url": "https://doi.org/10.64898/2026.08.14.744917",
+        "classification": {
+          "article_type": [
+            "综述或实质分析"
+          ],
+          "evidence_type": [
+            "方法评估"
+          ],
+          "methods": [
+            "Fiber-seq",
+            "TF footprint"
+          ],
+          "process": [
+            "通用方法"
+          ],
+          "regulation": [
+            "染色质可及性"
+          ],
+          "species": [
+            "多物种植物"
+          ]
+        },
+        "tags": [
+          "Fiber-seq",
+          "Chromatin accessibility",
+          "TF footprint"
+        ],
+        "evidence": {
+          "classification_status": "根据原周报归类，待核验",
+          "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。",
+          "reading_depth": "未确认全文阅读",
+          "source_type": "historical_digest",
+          "source_url": "https://doi.org/10.64898/2026.08.14.744917",
+          "verification": "待核验"
+        },
+        "gene_evidence": {
+          "status": "unavailable",
+          "scope": "abstract",
+          "rows": [],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
         }
       }
     }
@@ -603,6 +1110,135 @@
           "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:47:11.836202+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "8f80fd91007cbaf41574c65bfda109bd2705ce6f5004666fe16e612fa204cef3",
+      "content": {
+        "title": "Positional grammar of transcription factor binding partitions developmental and stress-response regulation in plants",
+        "heading": "TF 结合位置语法：区分发育与胁迫调控",
+        "sections": [
+          {
+            "kind": "reported",
+            "label": "真正的新发现",
+            "text": "联合 244 个 TF 的保守结合位点、单核染色质可及性、细胞类型表达和激素响应数据，提出植物 TFBS 的“位置语法”。"
+          },
+          {
+            "kind": "reported",
+            "label": "机制或方法上的关键点",
+            "text": "TSS 附近开放程度本身不能很好预测细胞类型特异表达；远端启动子、内含子和稀有细胞特异 ACR 中的 TFBS 更能解释发育调控。广泛开放的近端 TFBS 则更偏向快速胁迫和激素响应。"
+          },
+          {
+            "kind": "application",
+            "label": "与你的辣椒研究关系",
+            "text": "可直接启发辣椒成熟 TF 网络的改进：把 proximal、distal、intronic 和 CDS 内 footprint 分层建模，而不是将所有 ATAC 峰统一归入最近基因。"
+          },
+          {
+            "kind": "application",
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：为 22 组织图谱中的 ACR 增加位置类别与组织特异性注释，并在增强子候选排序时结合这些信息。可以先比较不同类别中的 motif / footprint 分布，再决定是否调整 TF–靶基因关联策略。"
+          },
+          {
+            "kind": "limitation",
+            "label": "需要注意",
+            "text": "位置与功能的联系不能单独证明某个 ACR 调控某个基因。最近基因分配和 TSS 附近开放程度都不足以建立调控因果关系；移植到辣椒仍需验证。"
+          },
+          {
+            "kind": "reading",
+            "label": "建议优先看",
+            "text": "优先看 TFBS 位置分层、细胞类型特异性和发育 / 胁迫响应的分析框架，并据此重新检查 distal / intronic ACR 的注释方式。"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "TF binding-position grammar in development and stress responses",
+            "sections": [
+              {
+                "kind": "reported",
+                "label": "What is new",
+                "text": "The study combines conserved binding sites for 244 TFs with single-nucleus accessibility, cell-type expression and hormone-response data to investigate the positional grammar of plant TF binding sites."
+              },
+              {
+                "kind": "reported",
+                "label": "Mechanistic or methodological key point",
+                "text": "Accessibility close to the TSS alone is a poor predictor of cell-type-specific expression. Binding sites in distal promoters, introns and rare-cell-specific accessible regions are more informative for development, whereas broadly accessible proximal sites are associated more strongly with rapid stress and hormonal responses."
+              },
+              {
+                "kind": "application",
+                "label": "Relevance to pepper research",
+                "text": "This motivates stratifying proximal, distal, intronic and CDS-associated footprints in the pepper ripening network instead of assigning every accessible peak to its nearest gene."
+              },
+              {
+                "kind": "application",
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research proposal: annotate atlas ACRs by position and tissue specificity, and incorporate these properties into enhancer-candidate prioritization. First compare motif and footprint distributions across these classes before revising TF–target assignment."
+              },
+              {
+                "kind": "limitation",
+                "label": "Limitations",
+                "text": "A relationship between binding-site position and function does not establish that a particular ACR regulates a particular gene. Nearest-gene assignment and TSS accessibility alone are not causal evidence; application to pepper needs validation."
+              },
+              {
+                "kind": "reading",
+                "label": "What to read first",
+                "text": "Focus on positional stratification, cell-type specificity and the developmental versus stress-response framework, then revisit distal and intronic ACR annotations."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-08-04",
+        "journal": "Nature Communications",
+        "kind": "同行评议",
+        "url": "https://doi.org/10.1038/s41467-026-75947-0",
+        "classification": {
+          "article_type": [
+            "关联研究"
+          ],
+          "evidence_type": [
+            "组学关联"
+          ],
+          "methods": [
+            "ATAC-seq",
+            "单细胞或单核",
+            "计算建模"
+          ],
+          "process": [
+            "胚胎与种子发育",
+            "胁迫响应",
+            "激素响应"
+          ],
+          "regulation": [
+            "染色质可及性"
+          ],
+          "species": [
+            "其他植物"
+          ]
+        },
+        "tags": [
+          "TF binding",
+          "顺式调控",
+          "ATAC-seq"
+        ],
+        "evidence": {
+          "classification_status": "根据原周报归类，待核验",
+          "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。",
+          "reading_depth": "未确认全文阅读",
+          "source_type": "historical_digest",
+          "source_url": "https://doi.org/10.1038/s41467-026-75947-0",
+          "verification": "待核验"
+        },
+        "gene_evidence": {
+          "status": "unavailable",
+          "scope": "abstract",
+          "rows": [],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
+        }
+      }
     }
   ],
   "paper-8bb358b4ebb46b86": [
@@ -721,6 +1357,132 @@
           "classification_status": "根据原周报归类，待核验",
           "source_url": "https://doi.org/10.64898/2026.08.19.745791",
           "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:47:11.847251+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "e4d0dc4b75e25470f162377df8645ba12801d5d49aae9bd714f6b110a84dc2ae",
+      "content": {
+        "title": "Multi-omics data analysis reveals a novel beneficial role for strigolactones in tomato",
+        "heading": "番茄独脚金内酯响应的多组学整合",
+        "sections": [
+          {
+            "kind": "reported",
+            "label": "真正的新发现",
+            "text": "在番茄氮限制体系中联合分析多组学数据，将独脚金内酯定位为氮响应型根际信号，并解析其潜在有益作用。"
+          },
+          {
+            "kind": "reported",
+            "label": "机制或方法上的关键点",
+            "text": "方法上的关注点是跨数据块整合、响应变量选择，以及共同与特异信号如何分解。原周报没有提供具体建模细节，不能据此预设作者使用了某一种算法。"
+          },
+          {
+            "kind": "application",
+            "label": "与你的辣椒研究关系",
+            "text": "虽然不是果实表观组研究，但属于直接相关的 Solanaceae 多组学案例。对你整合表达、代谢和调控层有参考价值，尤其可帮助思考如何选择分析的响应变量。"
+          },
+          {
+            "kind": "application",
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：可比较不同组学中共同变化与各自特有的变化，避免仅靠相关系数筛选出受组织差异主导的联系。是否采用文中的具体整合方法，应在阅读方法与数据结构后决定。"
+          },
+          {
+            "kind": "limitation",
+            "label": "需要注意",
+            "text": "研究体系是氮限制和根际信号，不是果实成熟；对辣椒果实的联系属于方法借鉴。这是一篇预印本，不能把其生理结论直接外推到你的体系。"
+          },
+          {
+            "kind": "reading",
+            "label": "建议优先看",
+            "text": "优先看多组学建模、变量筛选和共同 / 特异信号解释，生理实验部分可先快速浏览。"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Multi-omics integration of tomato strigolactone responses",
+            "sections": [
+              {
+                "kind": "reported",
+                "label": "What is new",
+                "text": "The study integrates multi-omics data in nitrogen-limited tomato to investigate strigolactones as nitrogen-responsive rhizosphere signals and their potential beneficial functions."
+              },
+              {
+                "kind": "reported",
+                "label": "Mechanistic or methodological key point",
+                "text": "The methodological interest lies in integration across data blocks, selection of response variables and separation of shared from specific signals. The original digest did not provide enough detail to identify a particular modeling algorithm confidently."
+              },
+              {
+                "kind": "application",
+                "label": "Relevance to pepper research",
+                "text": "Although it is not a fruit-epigenome study, it is a relevant Solanaceae multi-omics example. It may inform how expression, metabolites and regulatory layers are integrated, particularly the choice of response variables."
+              },
+              {
+                "kind": "application",
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research proposal: distinguish coordinated changes across omics from signals unique to each layer, rather than selecting relationships solely by correlation when tissue differences dominate. The suitability of the study’s method depends on its data structure and modeling details."
+              },
+              {
+                "kind": "limitation",
+                "label": "Limitations",
+                "text": "The biological context is nitrogen limitation and rhizosphere signaling, not fruit ripening. Its relevance here is primarily methodological, and its preprint conclusions should not be directly extrapolated to pepper fruit."
+              },
+              {
+                "kind": "reading",
+                "label": "What to read first",
+                "text": "Prioritize multi-omics modeling, variable selection and interpretation of shared and specific signals; initially skim the physiological experiments."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-08-20",
+        "journal": "bioRxiv",
+        "kind": "预印本",
+        "url": "https://doi.org/10.64898/2026.08.19.745791",
+        "classification": {
+          "article_type": [
+            "关联研究"
+          ],
+          "evidence_type": [
+            "组学关联"
+          ],
+          "methods": [
+            "多组学"
+          ],
+          "process": [
+            "胁迫响应",
+            "激素响应"
+          ],
+          "regulation": [
+            "其他或未涉及"
+          ],
+          "species": [
+            "番茄"
+          ]
+        },
+        "tags": [
+          "Tomato",
+          "Multi-omics",
+          "独脚金内酯"
+        ],
+        "evidence": {
+          "classification_status": "根据原周报归类，待核验",
+          "note": "由原周报整理，尚未独立核对原文、图表和补充材料。前两段为原周报报告的结论；研究关系和图谱启示包含建议，不能作为原文证据。",
+          "reading_depth": "未确认全文阅读",
+          "source_type": "historical_digest",
+          "source_url": "https://doi.org/10.64898/2026.08.19.745791",
+          "verification": "待核验"
+        },
+        "gene_evidence": {
+          "status": "unavailable",
+          "scope": "abstract",
+          "rows": [],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
         }
       }
     }
@@ -1933,6 +2695,163 @@
           "retrieved_at": "2026-09-11T05:52:49.055974+00:00",
           "abstract": "The AP2/ERF transcription factor family is one of the largest transcription factor families in plants and plays essential roles in growth and development. Chili pepper, as a representative member of the Solanaceae family, is an important vegetable crop with enormous economic value. In this study, using the recently released gap-free telomere-to-telomere genome assembly of pepper, we re-annotated the AP2/ERF transcription factor family and identified 155 high-confidence members. Phylogenetic analysis classified these genes into five subfamilies: AP2 (19), ERF (82), DREB (51), RAV (1), and Soloist (2). Comprehensive analyses of gene structure, conserved motifs, chromosomal distribution, collinearity, cis-elements, and expression profiles revealed substantial structural conservation and functional diversification within the family. Expression profiling highlighted CaBBM, a key member of the AP2 subfamily, as a candidate developmental regulator, prompting further functional characterization. Expression analyses using qRT-PCR and promoter-GUS assays showed that CaBBM was preferentially expressed in stamens, while subcellular localization assays confirmed its nuclear localization. Preliminary analysis of biological functions suggests that heterologous expression of CaBBM in Arabidopsis can lead to phenotypes such as shorter primary roots, smaller leaves and floral organs, and decreased pollen number. In addition, yeast two-hybrid screening identified 12 candidate interacting proteins. These results provide a comprehensive framework for understanding the AP2/ERF family in chili pepper and lay a foundation for elucidating the function and regulatory mechanisms of CaBBM.",
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:42:43.483408+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "0457547c83f3190e9bf22c3b372286e0698d8e7c1bbcdeaa0dc2da7859568b45",
+      "content": {
+        "title": "Genome-Wide Identification of AP2/ERF Transcription Factors in <i>Capsicum annuum</i> and Preliminary Functional Analysis of <i>CaBBM</i>.",
+        "heading": "辣椒AP2/ERF转录因子家族系统鉴定与CaBBM功能初探",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "基于辣椒最新的无 gaps 全基因组组装，重新注释了AP2/ERF转录因子家族，鉴定出155个高可信成员，并对其亚家族、基因结构与保守结构域进行了系统分析。确定CaBBM作为AP2亚家族关键基因，在雄蕊中特异高表达。异源表达CaBBM于拟南芥可引发根系短化、叶片和花器官缩小、花粉数目减少等生长发育表型。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "整合全基因组系统注释、进化树构建、基因结构与保守序列分析、顺式元件预测及基因表达谱，结合qRT-PCR、启动子GUS报告基因分析和亚细胞定位，全面揭示CaBBM功能特征。采用酵母双杂交筛选识别了12个潜在蛋白互作伙伴，但具体结合机制未有详细论述。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "该研究补充了辣椒22组织图谱中的AP2/ERF家族基因注释和表达数据，提供了CaBBM在雄蕊中可能的调控角色，为解析果实发育及理化状态调控转录因子网络提供新的候选基因。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "通过qRT-PCR和GUS染色实验证实了CaBBM的组织特异表达，结合亚细胞定位支持其核定位功能，有助于结合ATAC-seq和CUT&Tag数据深入理解其调控机制及在果实组织中的功能模块。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "异源表达结果展示了生长发育调控潜力，但辣椒本体的遗传功能验证与互作蛋白功能相关机制尚未阐明，未来需进行辣椒中基因敲除或过表达研究。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "关注辣椒AP2/ERF家族系统注释，CaBBM的表达谱及其功能分析，及酵母双杂交筛选候选互作蛋白，结合22组织图谱的基因表达和组蛋白标记数据。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Genome-wide identification of AP2/ERF transcription factors in Capsicum annuum and preliminary functional analysis of CaBBM",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Using the latest gap-free genome assembly of pepper, 155 high-confidence AP2/ERF family members were re-annotated and systematically analyzed by subfamily, gene structure, and conserved domains. CaBBM was identified as a key AP2 subfamily gene preferentially expressed in stamens. Heterologous expression of CaBBM in Arabidopsis caused phenotypes such as shortened roots, smaller leaves and floral organs, and decreased pollen number."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "Comprehensive approaches including genome-wide annotation, phylogenetics, gene structure and motif analysis, cis-element prediction, gene expression profiling, qRT-PCR, promoter-GUS reporter assay, subcellular localization, and yeast two-hybrid screening were integrated to characterize CaBBM function. Details of specific molecular interactions require further study."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This study enriches the AP2/ERF gene annotation and expression data in pepper 22-tissue atlas and highlights CaBBM’s possible regulatory role in stamen development, providing new candidate genes for fruit development and physiological regulation transcriptional networks."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Expression specificity validated by qRT-PCR and GUS assays and nuclear localization support functional roles, facilitating integration with ATAC-seq and CUT&Tag data for mechanistic insights in fruit tissues."
+              },
+              {
+                "label": "Limitations",
+                "text": "Heterologous expression shows developmental regulation potential, yet in vivo functional validation and detailed interaction mechanisms remain to be elucidated in pepper."
+              },
+              {
+                "label": "What to read first",
+                "text": "Focus on genome-wide AP2/ERF annotation, CaBBM expression and functional analyses, candidate interacting proteins from yeast two-hybrid, and integrate with multi-omics maps."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-07-24",
+        "journal": "Plants (Basel, Switzerland)",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3390/plants15152266",
+        "doi": "10.3390/plants15152266",
+        "classification": {
+          "species": [
+            "辣椒"
+          ],
+          "process": [
+            "营养生长"
+          ],
+          "regulation": [
+            "其他或未涉及"
+          ],
+          "methods": [
+            "多组学"
+          ],
+          "evidence_type": [
+            "组学关联"
+          ],
+          "article_type": [
+            "机制研究"
+          ]
+        },
+        "tags": [
+          "辣椒",
+          "转录因子",
+          "多组学"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3390/plants15152266",
+          "retrieved_at": "2026-09-11T05:52:49.055974+00:00",
+          "abstract": "The AP2/ERF transcription factor family is one of the largest transcription factor families in plants and plays essential roles in growth and development. Chili pepper, as a representative member of the Solanaceae family, is an important vegetable crop with enormous economic value. In this study, using the recently released gap-free telomere-to-telomere genome assembly of pepper, we re-annotated the AP2/ERF transcription factor family and identified 155 high-confidence members. Phylogenetic analysis classified these genes into five subfamilies: AP2 (19), ERF (82), DREB (51), RAV (1), and Soloist (2). Comprehensive analyses of gene structure, conserved motifs, chromosomal distribution, collinearity, cis-elements, and expression profiles revealed substantial structural conservation and functional diversification within the family. Expression profiling highlighted CaBBM, a key member of the AP2 subfamily, as a candidate developmental regulator, prompting further functional characterization. Expression analyses using qRT-PCR and promoter-GUS assays showed that CaBBM was preferentially expressed in stamens, while subcellular localization assays confirmed its nuclear localization. Preliminary analysis of biological functions suggests that heterologous expression of CaBBM in Arabidopsis can lead to phenotypes such as shorter primary roots, smaller leaves and floral organs, and decreased pollen number. In addition, yeast two-hybrid screening identified 12 candidate interacting proteins. These results provide a comprehensive framework for understanding the AP2/ERF family in chili pepper and lay a foundation for elucidating the function and regulatory mechanisms of CaBBM.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "rows": [
+            {
+              "gene": "CaBBM",
+              "gene_id": "CaT2T12g02487",
+              "type": "expression",
+              "allele": "",
+              "species": "Capsicum annuum",
+              "phenotype": null,
+              "expression": {
+                "zh": "辣椒花组织中表达较高。所有受检花蕾时期，雄蕊表达均高于雌蕊。",
+                "en": "Enriched in pepper flowers. Stamen expression exceeded pistil expression at every bud stage tested."
+              },
+              "function": null,
+              "source": {
+                "label": "§2.6–2.7 · Fig. 7A",
+                "url": "https://doi.org/10.3390/plants15152266",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "CaBBM",
+              "gene_id": "CaT2T12g02487",
+              "type": "direct_genetics",
+              "allele": "CaBBM-OE · Arabidopsis thaliana",
+              "species": "Capsicum annuum",
+              "phenotype": {
+                "zh": "拟南芥异源过表达后主根缩短、侧根减少、叶片变小。尚不能推断辣椒中的相同表型。",
+                "en": "Heterologous expression in Arabidopsis reduced primary root length, lateral root number and leaf size. Pepper phenotypes remain untested."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.6, §2.8 · Fig. 8",
+                "url": "https://doi.org/10.3390/plants15152266",
+                "kind": "open_text"
+              }
+            }
+          ],
+          "status": "found",
+          "scope": "open_text",
+          "manual_results": true
         }
       }
     }
@@ -3198,6 +4117,207 @@
           "retrieved_at": "2026-10-02T10:25:06.142501+00:00",
           "abstract": "Salt stress severely limits crop growth and productivity, particularly in horticultural crops. Cysteine-rich receptor-like kinases (CRKs) are important membrane-associated signaling proteins involved in plant environmental responses; however, their functions in salt stress adaptation in Solanaceae crops remain limited. In this study, a genome-wide identification and comparative analysis of the CRK gene family was performed in pepper (Capsicum annuum), eggplant (Solanum melongena), and tomato (Solanum lycopersicum). 37 CRK genes were identified in pepper. Comprehensive analyses, including phylogenetic relationships, conserved domain organization, motif composition, and evolutionary patterns, demonstrated that CRK proteins in Solanaceae share highly conserved structural characteristics, consisting of extracellular DUF26 domains, transmembrane regions, and intracellular serine/threonine kinase domains. Expression analysis revealed that multiple CRK genes responded to salt stress, among which CaCRK10 showed strong induction and was selected for functional characterization. Subcellular localization analysis indicated that CaCRK10 was mainly localized to the plasma membrane. Overexpression of CaCRK10 improved the salt tolerance of pepper plants, as indicated by stronger antioxidant activity and lower malondialdehyde accumulation under salt stress. The transgenic plants also showed a better balance between K+ and Na+, together with improved osmotic adjustment. In addition, CaCRK10 overexpression increased the transcript levels of several SOS- and NHX-related genes associated with ion homeostasis. A similar response was observed for the eggplant homolog SmCRK6, whose expression was strongly induced by salt treatment. Its overexpression also contributed to improved salt tolerance, which was associated with changes in antioxidant defense, ion homeostasis, and osmotic regulation. Together, these findings initially revealed that CRK members play conserved positive regulatory roles in salt stress adaptation in Solanaceae crops and provide potential genetic resources for molecular breeding of salt-tolerant varieties.",
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:42:43.515784+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "8c5dea1c8bc4ffd6bf5bd102796e218d35674b953385a6517c89ee9322049fa3",
+      "content": {
+        "title": "Genome-Wide Identification of CRK Family Members in Solanaceae Crops and Functional Characterization of <i>CaCRK10</i> and <i>SmCRK6</i> in Salt Stress Response.",
+        "heading": "补录｜辣椒CaCRK10过表达与耐盐表型改善相关，涉及离子稳态和渗透调节",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "研究在辣椒、茄子和番茄中鉴定CRK家族成员，并报告辣椒CaCRK10在盐处理下强烈诱导；CaCRK10过表达辣椒的耐盐表型改善，伴随抗氧化活性较强、丙二醛积累较低、K+/Na+平衡与渗透调节改善。摘要还报告过表达植株中若干SOS和NHX相关基因转录水平上升，并称茄子SmCRK6过表达也与耐盐改善相关。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "摘要描述了家族鉴定、表达分析、亚细胞定位和过表达功能表征；CaCRK10主要定位于质膜。离子稳态及SOS/NHX相关表达变化为可能的生理关联提供线索，但摘要未证明这些下游变化是CaCRK10改善耐盐性的直接中介，也未提供具体实验平台细节。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是直接在辣椒中开展的盐胁迫遗传功能研究，可将CaCRK10作为辣椒胁迫响应候选基因，而非仅由异种同源推测得到的靶点。摘要未说明不同辣椒品种、田间盐胁迫表现或产量和果实品质代价，应用范围仍需验证。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在22组织RNA-seq中检查CaCRK10及SOS/NHX相关基因的组织表达，并在盐处理条件下补充或对照相应的表达数据；若有胁迫样本，可将其与ATAC-seq、四类CUT&Tag标记及WGBS比较，寻找候选调控区和组织特异响应。当前摘要没有报告ATAC-seq、CUT&Tag或WGBS结果，因此这些整合属于待验证的后续设计。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "超表达实验支持该基因在所用实验条件下与耐盐改善相关，但不等于证明其在所有遗传背景下均有同样效果。摘要没有提供过表达材料的构建细节、效应大小、盐处理参数或生长和产量成本，且家族比较不能替代对辣椒不同材料的功能验证。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先查看CaCRK10过表达材料的耐盐表型评估、K+/Na+及抗氧化指标，以及SOS/NHX转录变化的实验依据；同时核实盐处理条件和对照设计。摘要未提供这些细节，本摘要未核查全文、图件或补充材料。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | Pepper CaCRK10 overexpression is associated with improved salt-stress phenotypes, including ion homeostasis and osmotic adjustment",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The study identified CRK-family members in pepper, eggplant, and tomato, and reports strong induction of pepper CaCRK10 under salt treatment; salt tolerance improved in CaCRK10-overexpressing pepper, accompanied by stronger antioxidant activity, lower malondialdehyde accumulation, and improved K+/Na+ balance and osmotic adjustment. The abstract also reports increased transcript levels of several SOS- and NHX-related genes in overexpressing plants, and states that SmCRK6 overexpression in eggplant was also associated with improved salt tolerance."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The abstract describes family identification, expression analysis, subcellular localization, and functional characterization by overexpression; CaCRK10 was mainly localized to the plasma membrane. Ion-homeostasis and SOS/NHX-related expression changes provide leads about possible physiological associations, but the abstract does not establish that these downstream changes directly mediate CaCRK10-associated salt tolerance or provide specific experimental-platform details."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This is a salt-stress genetic-function study conducted directly in pepper, so CaCRK10 can be considered a pepper stress-response candidate rather than a target inferred only from a heterologous homolog. The abstract does not specify performance across pepper varieties, field salt-stress responses, or costs to yield and fruit quality, so the scope of application remains to be tested."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: examine CaCRK10 and SOS/NHX-related genes across the 22-tissue RNA-seq atlas and add or compare corresponding expression data under salt treatment; if stress samples are available, compare them with ATAC-seq, the four CUT&Tag marks, and WGBS to identify candidate regulatory regions and tissue-specific responses. The abstract does not report ATAC-seq, CUT&Tag, or WGBS results, so these integrations are proposed follow-up analyses that remain to be tested."
+              },
+              {
+                "label": "Limitations",
+                "text": "Overexpression supports an association between the gene and improved salt tolerance under the experimental conditions used, but does not prove the same effect in every genetic background. The abstract provides no details on how overexpression lines were generated, effect sizes, salt-treatment parameters, or growth and yield costs, and family comparisons do not replace functional testing in different pepper materials."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine the salt-tolerance phenotyping of CaCRK10-overexpressing material, K+/Na+ and antioxidant measurements, and the experimental basis for SOS/NHX transcript changes; also verify the salt-treatment conditions and control design. The abstract does not provide these details, and this digest has not reviewed the full text, figures, or supplementary materials."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-09-21",
+        "journal": "Current issues in molecular biology",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3390/cimb48090965",
+        "doi": "10.3390/cimb48090965",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "补录",
+          "辣椒",
+          "盐胁迫",
+          "CRK受体激酶",
+          "遗传改良"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3390/cimb48090965",
+          "retrieved_at": "2026-10-02T10:25:06.142501+00:00",
+          "abstract": "Salt stress severely limits crop growth and productivity, particularly in horticultural crops. Cysteine-rich receptor-like kinases (CRKs) are important membrane-associated signaling proteins involved in plant environmental responses; however, their functions in salt stress adaptation in Solanaceae crops remain limited. In this study, a genome-wide identification and comparative analysis of the CRK gene family was performed in pepper (Capsicum annuum), eggplant (Solanum melongena), and tomato (Solanum lycopersicum). 37 CRK genes were identified in pepper. Comprehensive analyses, including phylogenetic relationships, conserved domain organization, motif composition, and evolutionary patterns, demonstrated that CRK proteins in Solanaceae share highly conserved structural characteristics, consisting of extracellular DUF26 domains, transmembrane regions, and intracellular serine/threonine kinase domains. Expression analysis revealed that multiple CRK genes responded to salt stress, among which CaCRK10 showed strong induction and was selected for functional characterization. Subcellular localization analysis indicated that CaCRK10 was mainly localized to the plasma membrane. Overexpression of CaCRK10 improved the salt tolerance of pepper plants, as indicated by stronger antioxidant activity and lower malondialdehyde accumulation under salt stress. The transgenic plants also showed a better balance between K+ and Na+, together with improved osmotic adjustment. In addition, CaCRK10 overexpression increased the transcript levels of several SOS- and NHX-related genes associated with ion homeostasis. A similar response was observed for the eggplant homolog SmCRK6, whose expression was strongly induced by salt treatment. Its overexpression also contributed to improved salt tolerance, which was associated with changes in antioxidant defense, ion homeostasis, and osmotic regulation. Together, these findings initially revealed that CRK members play conserved positive regulatory roles in salt stress adaptation in Solanaceae crops and provide potential genetic resources for molecular breeding of salt-tolerant varieties.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "rows": [
+            {
+              "gene": "CaCRK10",
+              "gene_id": "",
+              "type": "expression",
+              "allele": "",
+              "species": "Capsicum annuum",
+              "phenotype": null,
+              "expression": {
+                "zh": "盐胁迫下转录本丰度约为对照的 25 倍。",
+                "en": "Transcript abundance reached about 25 times the control under salt stress."
+              },
+              "function": null,
+              "source": {
+                "label": "§3.3",
+                "url": "https://doi.org/10.3390/cimb48090965",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "CaCRK24",
+              "gene_id": "",
+              "type": "expression",
+              "allele": "",
+              "species": "Capsicum annuum",
+              "phenotype": null,
+              "expression": {
+                "zh": "盐胁迫下表达上调。",
+                "en": "Upregulated under salt stress."
+              },
+              "function": null,
+              "source": {
+                "label": "§3.3",
+                "url": "https://doi.org/10.3390/cimb48090965",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "CaCRK36",
+              "gene_id": "",
+              "type": "expression",
+              "allele": "",
+              "species": "Capsicum annuum",
+              "phenotype": null,
+              "expression": {
+                "zh": "盐胁迫下表达上调。",
+                "en": "Upregulated under salt stress."
+              },
+              "function": null,
+              "source": {
+                "label": "§3.3",
+                "url": "https://doi.org/10.3390/cimb48090965",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "CaCRK40",
+              "gene_id": "",
+              "type": "expression",
+              "allele": "",
+              "species": "Capsicum annuum",
+              "phenotype": null,
+              "expression": {
+                "zh": "盐胁迫下表达上调。",
+                "en": "Upregulated under salt stress."
+              },
+              "function": null,
+              "source": {
+                "label": "§3.3",
+                "url": "https://doi.org/10.3390/cimb48090965",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "CaCRK10",
+              "gene_id": "",
+              "type": "direct_genetics",
+              "allele": "OE-CaCRK10",
+              "species": "Capsicum annuum",
+              "phenotype": {
+                "zh": "盐胁迫下过表达材料生长优于空载体对照，钾含量较高、钠含量较低。",
+                "en": "Under salinity, overexpression plants grew better, accumulated more potassium and less sodium than vector controls."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§3.5 · Fig. 5",
+                "url": "https://doi.org/10.3390/cimb48090965",
+                "kind": "open_text"
+              }
+            }
+          ],
+          "status": "found",
+          "scope": "open_text",
+          "manual_results": true
         }
       }
     }
@@ -5424,6 +6544,171 @@
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:42:43.571047+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "42f12d28999e84949bc797fad9c1da0196c22e749c78b955a20a4b9062a5c95e",
+      "content": {
+        "title": "Genome-wide association study of yield and yield-related traits in pepper (<i>Capsicum annuum</i> L.).",
+        "heading": "补录｜辣椒GWAS定位果形与产量性状候选区间，但候选基因仍待验证",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "补录：研究在两个环境中评估195份辣椒材料的6项果形和产量相关性状，以简化基因组测序获得SNP并进行GWAS，报告23个显著位点，其中12个关联果形、11个关联产量相关性状。果长位点qFL2和qFL5分别包含GA20ox1及与已功能表征CaOFP20对应的OVATE家族基因。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "这是群体遗传关联研究：位点和候选基因提供后续验证及标记开发线索，不构成候选基因因果功能的直接证明。摘要报告群体分为8个遗传亚群，并给出性状变异和广义遗传力范围；未说明各候选位点的精细定位或功能实验。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "物种和育种性状均直接相关，可把果长候选区间与成熟果实RNA-seq及调控组学候选基因交叉比对。研究启示：若不同材料的果形差异与成熟过程相关，应区分遗传变异效应和发育阶段表达差异；摘要不足以支持将这些GWAS位点解释为表观遗传调控位点。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在22组织RNA-seq中检查qFL2、qFL5附近候选基因的组织偏好表达，并将区域与ATAC-seq、四种CUT&Tag标记及WGBS结果叠加，形成待检验的顺式调控假说。只有在材料基因型、组织阶段与性状数据可对应时，这种整合才可用于提出候选机制；图谱本身不能验证GWAS因果。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "该记录发表于本期回看窗口较早时段，属补录。摘要中的关联信号来自有限数量的材料和两个环境；候选基因、位点与性状的因果关系、跨群体可迁移性及环境稳定性均不能仅凭摘要确认。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先核对六项性状的定义、两个环境的分析方式和群体结构校正，再检查qFL2、qFL5的关联及候选基因定位证据。优先阅读材料中CaOFP20对应基因的证据边界，以及作者对后续验证和标记开发的表述。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | Pepper GWAS identifies candidate regions for fruit and yield traits, but candidate genes remain to be validated",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Backfill: the study evaluated six fruit-morphology and yield-related traits in 195 pepper accessions across two environments, generated SNPs using reduced-representation sequencing, and conducted a GWAS. It reports 23 significant loci, 12 associated with fruit morphology and 11 with yield-related traits. Fruit-length loci qFL2 and qFL5 contain GA20ox1 and an OVATE-family gene corresponding to the functionally characterized CaOFP20, respectively."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "This is a population-genetic association study: loci and candidate genes provide leads for follow-up validation and marker development, but do not directly demonstrate causal gene function. The abstract reports eight genetic subgroups and ranges for trait variation and broad-sense heritability; it does not describe fine mapping or functional experiments for the candidate loci."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "Both the species and breeding traits are directly relevant, and fruit-length candidate regions can be cross-referenced with mature-fruit RNA-seq and regulatory-omics candidates. Research implication: if fruit-shape differences among accessions relate to ripening, distinguish genetic effects from developmental-stage expression differences; the abstract does not support interpreting these GWAS loci as epigenetic regulatory loci."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: examine tissue-biased expression of candidate genes near qFL2 and qFL5 in the 22-tissue RNA-seq atlas, and overlay the regions with ATAC-seq, the four CUT&Tag marks, and WGBS to develop testable cis-regulatory hypotheses. Such integration can suggest candidate mechanisms only when accession genotypes, tissue stages, and trait data can be matched; the atlas alone cannot establish GWAS causality."
+              },
+              {
+                "label": "Limitations",
+                "text": "This record is from earlier in the issue's retrieval window and is therefore backfill. The association signals come from a limited number of accessions and two environments; causality of candidate genes and loci, transferability across populations, and environmental stability cannot be established from the abstract alone."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the definitions of the six traits, the analysis across the two environments, and correction for population structure; then examine the association and candidate-gene localization evidence for qFL2 and qFL5. Focus on the evidence boundaries for the gene corresponding to CaOFP20 in this population and on how the authors describe future validation and marker development."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-10-22",
+        "journal": "Frontiers in plant science",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3389/fpls.2026.1926954",
+        "doi": "10.3389/fpls.2026.1926954",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "辣椒",
+          "果形",
+          "产量",
+          "GWAS",
+          "补录"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3389/fpls.2026.1926954",
+          "retrieved_at": "2026-11-13T06:35:10.943831+00:00",
+          "abstract": "Fruit morphology and yield are major determinants of pepper market value and productivity, but the genetic basis of these traits remains incompletely resolved. In this study, we evaluated 195 Capsicum annuum accessions for six fruit morphology and yield-related traits in two environments. The traits showed substantial variation, with coefficients of variation of 40.43-57.09% and broad-sense heritability of 0.59-0.97. Reduced-representation sequencing generated 76,418 high-quality single nucleotide polymorphisms, and population analyses resolved eight genetic subgroups. Genome-wide association analysis detected 23 significant loci, comprising 12 loci for fruit morphology and 11 loci for yield-related traits. These loci contained 318 unique genes. Notably, the major fruit-length loci qFL2 and qFL5 contained gibberellin 20 oxidase 1 (GA20ox1) and an OVATE family protein gene corresponding to the functionally characterized pepper fruit-elongation regulator CaOFP20, respectively. These loci, allele-trait associations, and putative candidate genes provide a basis for further validation and marker development in pepper breeding.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "rows": [
+            {
+              "gene": "CaGA20ox1",
+              "gene_id": "LOC107863364",
+              "type": "candidate_association",
+              "allele": "qFL2",
+              "species": "Capsicum annuum",
+              "phenotype": {
+                "zh": "果长关联区间内的候选基因，本研究未直接验证因果。",
+                "en": "Candidate in a fruit-length association interval. No direct causal test in this study."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§3.5 · qFL2",
+                "url": "https://doi.org/10.3389/fpls.2026.1926954",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "CaOFP20",
+              "gene_id": "LOC107845902",
+              "type": "candidate_association",
+              "allele": "qFL5",
+              "species": "Capsicum annuum",
+              "phenotype": {
+                "zh": "果长关联区间内的候选基因，本研究未直接验证因果。",
+                "en": "Candidate in a fruit-length association interval. No direct causal test in this study."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§3.5 · qFL5",
+                "url": "https://doi.org/10.3389/fpls.2026.1926954",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "PSB27-H2-like",
+              "gene_id": "LOC107864101",
+              "type": "candidate_association",
+              "allele": "qYld",
+              "species": "Capsicum annuum",
+              "phenotype": {
+                "zh": "产量关联区间内的候选基因，名称来自功能注释，未验证因果。",
+                "en": "Putative yield candidate named by annotation. Causality not established."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§3.5 · qYld",
+                "url": "https://doi.org/10.3389/fpls.2026.1926954",
+                "kind": "open_text"
+              }
+            }
+          ],
+          "status": "found",
+          "scope": "open_text",
+          "manual_results": true
+        }
+      }
     }
   ],
   "paper-755c1a4a201ff48a": [
@@ -6805,6 +8090,261 @@
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-18T06:42:43.608281+00:00",
+      "reason": "Bilingual commentary update",
+      "hash": "6db85e76e95279c2f810200db56fe61926dc375dfb7c351c993e8b2162b8f55c",
+      "content": {
+        "title": "Identification of a Major-Effect Locus on Tomato Chromosome 8 Associated with Tolerance to Tomato Brown Rugose Fruit Virus (ToBRFV).",
+        "heading": "补录｜番茄ToBRFV耐受定位到8号染色体主效区间，并开发共分离标记",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "在带有野生番茄Solanum habrochaites片段的抗性亲本与感病亲本构建的F2群体中，研究将ToBRFV无症状表型与番茄8号染色体约3.40 Mb区间关联起来。检测显示无症状植株仍有系统感染，因此作者将该表型界定为耐受而非抗性，并报告两个可重复共分离的CAPS标记。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究用甲基化含量敏感的双酶切RAD测序进行基因分型，并以全基因组关联分析定位区间；摘要没有将此描述为WGBS或甲基化机制研究。区间包含若干生物学上合理的候选基因，但摘要未提供候选基因的功能验证。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "该工作可作为茄科病毒耐受遗传定位与标记开发的参考，但其性状、病原和番茄染色体区间不能直接外推到辣椒。若辣椒研究涉及病毒胁迫，可借鉴区分症状耐受与病毒清除，并以独立感染和病毒载量测定验证表型。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "该研究不是辣椒表观组图谱，且其甲基化敏感基因分型不等于WGBS甲基化图谱。对22组织图谱的有限启示是：候选耐受位点若在辣椒中有独立遗传证据，可再用RNA-seq、ATAC-seq、CUT&Tag与WGBS检查相关组织中的调控状态；这属于待验证的后续应用。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "无症状植株仍系统感染，不能将该位点描述为阻止感染的抗性基因。摘要报告的是定位与标记共分离，并未证明区间内哪一个基因造成耐受，也未给出辣椒中的同源位点或抗病毒证据。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "先核对耐受与抗性的判定依据、F2分离结果、8号染色体定位区间及CAPS标记在自然感染温室群体中的一致性。再关注作者如何处理候选区间与标记的育种适用范围；摘要未给出可确认因果基因的验证实验。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | A major tomato ToBRFV-tolerance interval was mapped to chromosome 8, and co-segregating markers were developed",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "In an F2 population derived from a susceptible parent and a parent carrying a wild tomato Solanum habrochaites introgression, the study associated an asymptomatic ToBRFV phenotype with an approximately 3.40 Mb interval on tomato chromosome 8. Testing showed that asymptomatic plants were still systemically infected, so the authors classified the phenotype as tolerance rather than resistance, and reported two reproducibly co-segregating CAPS markers."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study used methylation-content-sensitive double-digest RAD sequencing for genotyping and genome-wide association analysis to map the interval; the abstract does not describe this as WGBS or as a study of methylation mechanisms. The interval contains several biologically plausible candidate genes, but the abstract does not report functional validation of those candidates."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This work is a reference for genetic mapping and marker development for virus tolerance in Solanaceae, but its trait, pathogen, and tomato chromosome interval cannot be transferred directly to pepper. If pepper research involves viral stress, the distinction between symptom tolerance and virus clearance could be adopted, with the phenotype tested using independent infection assays and viral-load measurements."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "This is not a pepper epigenome atlas, and methylation-sensitive genotyping is not equivalent to a WGBS methylation map. A limited implication for the 22-tissue atlas is that, if a candidate tolerance locus is independently supported in pepper, RNA-seq, ATAC-seq, CUT&Tag, and WGBS could then be used to examine regulatory states in relevant tissues; this is a proposed application that remains to be tested."
+              },
+              {
+                "label": "Limitations",
+                "text": "Asymptomatic plants remained systemically infected, so the locus should not be described as a resistance gene that prevents infection. The abstract reports mapping and marker co-segregation, but does not establish which gene in the interval causes tolerance or provide evidence for a homologous pepper locus or antiviral effect."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the basis for distinguishing tolerance from resistance, the F2 segregation results, the chromosome 8 interval, and consistency of the CAPS markers in naturally infected greenhouse populations. Then examine how the authors define the breeding applicability of the interval and markers; the abstract reports no experiment that identifies a causal gene."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-11-20",
+        "journal": "Plants (Basel, Switzerland)",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3390/plants15223632",
+        "doi": "10.3390/plants15223632",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "ToBRFV",
+          "耐受",
+          "遗传定位",
+          "分子标记"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3390/plants15223632",
+          "retrieved_at": "2026-12-04T13:36:42.002219+00:00",
+          "abstract": "Tomato brown rugose fruit virus (ToBRFV) is an emerging threat to tomato (Solanum lycopersicum L.) production worldwide, and new resistance sources are needed for sustainable disease control. We investigated the inheritance and genetic architecture of tolerance to ToBRFV in an F2 population derived from a resistant line carrying an introgression from Solanum habrochaites LA1777. After mechanical inoculation, 94 of 128 F2 plants remained asymptomatic and 34 were susceptible, fitting the 3:1 ratio expected for a single dominant determinant. DAS-ELISA on apical non-inoculated leaves showed that asymptomatic plants carrying the LA1777 allele were systemically infected, indicating tolerance rather than resistance. Genotyping of 110 F2 individuals by methylation-content-sensitive double-digest restriction-site-associated DNA sequencing (MCSeEd) yielded 70,379 high-confidence variants. Genome-wide association analysis identified 78 significant variants defining an approximately 3.40 Mb interval on chromosome 8, with the strongest association at SL4.0ch08_58258671, independently confirmed with TASSEL5, GAPIT3, and PLINK2. The interval contains biologically plausible candidate genes encoding an RPP13-like disease resistance protein, a lectin receptor-like kinase, transcription factors, and a DEAD-box RNA helicase. Of four cleaved amplified polymorphic sequence (CAPS) markers developed, two showed reproducible marker-trait co-segregation and were concordant with phenotypes in naturally infected greenhouse populations. These results provide a major chromosome 8 locus and breeding-ready markers for ToBRFV tolerance in tomato.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "rows": [
+            {
+              "gene": "RPP13-like",
+              "gene_id": "Solyc08g075980",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "G-type lectin receptor-like kinase",
+              "gene_id": "Solyc08g076050",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "MYB-related",
+              "gene_id": "Solyc08g076010",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "bZIP68-like",
+              "gene_id": "Solyc08g076100",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "RNA polymerase IV/V subunit 2-like",
+              "gene_id": "Solyc08g075940",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "DEAD-box RNA helicase 5-like",
+              "gene_id": "Solyc08g076200",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "XTH",
+              "gene_id": "Solyc08g076080",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            },
+            {
+              "gene": "VPS25 / ESCRT-II",
+              "gene_id": "Solyc08g076130",
+              "type": "candidate_association",
+              "allele": "Chr 8 · SL4.0",
+              "species": "Solanum lycopersicum",
+              "phenotype": {
+                "zh": "番茄褐色皱果病毒耐受性关联区间。名称为功能注释，单基因效应尚未验证。",
+                "en": "In the ToBRFV tolerance interval. Product annotation only, individual effect unverified."
+              },
+              "expression": null,
+              "function": null,
+              "source": {
+                "label": "§2.3",
+                "url": "https://doi.org/10.3390/plants15223632",
+                "kind": "open_text"
+              }
+            }
+          ],
+          "status": "found",
+          "scope": "open_text",
+          "manual_results": true
+        }
+      }
     }
   ],
   "paper-a0e869f775d25a11": [
@@ -7654,6 +9194,536 @@
           "status": "not_reported",
           "scope": "abstract",
           "rows": []
+        }
+      }
+    }
+  ],
+  "paper-df9552cb7c584e07": [
+    {
+      "version": 1,
+      "at": "2026-12-18T06:46:42.231256+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "0beaa01d370ba8f20268762bcbf94b02cf5c2e14fb93273a32c91fbe0b110bfc",
+      "content": {
+        "title": "Histone H4.9 overexpression promotes tomato locule formation through chromatin and transcriptional changes involving\n                    SlKNU",
+        "heading": "番茄H4.9过表达伴随SlKNU染色质可及性下降，并增加果实心室数与重量",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "番茄H4.9过表达促进额外心皮形成，并增加心室数、果实横径和重量；摘要称内在果实品质未受损。整合分析显示，H4.9过表达伴随全局染色质可及性降低，并将SlKNU启动子可及性和转录下调与果实结构变化联系起来。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究结合开花期子房ATAC-seq、早期花芽RNA-seq及SlKNU启动子ChIP-qPCR；过表达材料中该启动子区域的组蛋白H4富集增加。瞬时SlKNU过表达可缓和部分下游调控因子的表达差异，稳定共过表达则部分抑制额外心室表型，支持SlKNU参与其中，但摘要未给出H4.9直接作用于SlKNU启动子的证据。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是茄科果实结构和组蛋白剂量调控的直接参照，可为辣椒子房发育、果实大小与心室性状的调控网络提供候选比较框架。研究启示：可在辣椒花芽和开花期子房中考察组蛋白表达、SlKNU同源调控因子及其下游分生组织网络；摘要没有提供辣椒同源关系或功能证据。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在22组织图谱中优先比较花芽、开花期子房及不同发育阶段果实的RNA-seq与ATAC-seq信号，并将候选开放区域与H3K4me1、H3K4me3、H3K27ac、H3K27me3 CUT&Tag及WGBS联合分析。该研究提示可关注启动子开放度与转录的对应关系，但并未测量这些组蛋白标记或DNA甲基化，不能预设其方向。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "H4.9敲除材料呈野生型样表型，作者认为可能存在功能冗余；过表达结果不能直接等同于内源基因正常剂量变化的效应。摘要也没有提供辣椒验证、跨品种稳定性或田间产量表现。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "建议先读H4.9过表达与敲除的表型对照、ATAC-seq和RNA-seq的整合逻辑，以及SlKNU启动子H4富集和共过表达的遗传结果。重点判断其证据支持到哪一步，以及“果实重量增加而品质不受损”具体由哪些测量支持。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Tomato H4.9 overexpression accompanies reduced SlKNU chromatin accessibility and increases fruit locule number and weight",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Tomato H4.9 overexpression promotes additional carpel formation and increases locule number, fruit equatorial diameter and weight; the abstract reports no impairment of intrinsic fruit quality. Integrated analyses show that H4.9 overexpression accompanies a global reduction in chromatin accessibility and link reduced SlKNU promoter accessibility and transcription to changes in fruit architecture."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study combines ATAC-seq in ovaries at anthesis, RNA-seq in early floral buds and ChIP-qPCR at the SlKNU promoter; histone H4 enrichment in this promoter region increases in the overexpression lines. Transient SlKNU overexpression attenuates some expression differences in downstream regulators, while stable co-overexpression partially suppresses the extra-locule phenotype, supporting SlKNU involvement; however, the abstract does not establish direct action of H4.9 at the SlKNU promoter."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This is a direct Solanaceae reference for fruit architecture and histone-dosage regulation, and provides a comparative framework for regulatory networks affecting pepper ovary development, fruit size and locule traits. Research implication: examine histone expression, SlKNU homologous regulators and their downstream meristem network in pepper floral buds and ovaries at anthesis; the abstract provides no evidence for pepper orthology or function."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: prioritize comparisons of floral buds, ovaries at anthesis and fruit at different developmental stages in the 22-tissue atlas, integrating RNA-seq and ATAC-seq signals with CUT&Tag for H3K4me1, H3K4me3, H3K27ac and H3K27me3, and with WGBS. The study suggests examining correspondence between promoter accessibility and transcription, but it did not measure these histone marks or DNA methylation, so their direction should not be assumed."
+              },
+              {
+                "label": "Limitations",
+                "text": "H4.9 knockout lines have a wild-type-like phenotype, which the authors suggest may reflect functional redundancy; overexpression results cannot be equated directly with the effects of normal endogenous dosage changes. The abstract also provides no pepper validation, across-cultivar stability or field yield data."
+              },
+              {
+                "label": "What to read first",
+                "text": "First inspect the comparison of H4.9 overexpression and knockout phenotypes, the integration of ATAC-seq and RNA-seq, and the genetic results for SlKNU promoter H4 enrichment and co-overexpression. Focus on the limits of the evidence and on which measurements support the claim that fruit weight increased without compromising quality."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-12-14",
+        "journal": "Horticulture Research",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/hr/uhag531",
+        "doi": "10.1093/hr/uhag531",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "果实发育",
+          "组蛋白",
+          "染色质可及性",
+          "果实结构"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/hr/uhag531",
+          "retrieved_at": "2026-12-18T06:46:28.424899+00:00",
+          "abstract": "Abstract\n                  Histone H4 is a core component of nucleosomes, yet the developmental functions of individual H4-coding genes in plants remain poorly understood. Here, we investigated H4.9, an ovary-enriched canonical histone H4 gene, in tomato fruit development. Although CRISPR-Cas9-generated CR-H4.9 mutants displayed wild-type-like phenotypes, possibly due to functional redundancy, H4.9 overexpression promoted additional carpel initiation and increased locule number, equatorial diameter, and fruit weight, without compromising intrinsic fruit quality. Integrated analyses of ATAC-seq from anthesis-stage ovaries and RNA-seq from early floral buds during early gynoecium development revealed that H4.9 overexpression globally reduced chromatin accessibility and altered the expression of genes associated with reproductive development. Among these genes, SlKNU, a floral meristem regulator, showed reduced promoter accessibility and transcriptional downregulation. ChIP-qPCR further revealed increased histone H4 enrichment at the SlKNU promoter in H4.9 overexpression lines relative to wild-type AC. Reduced SlKNU expression was accompanied by altered transcript levels of SlWUS, SlCLV1, and SlCLV3, suggesting changes in the SlWUS-SlCLV meristem regulatory module. Transient SlKNU overexpression attenuated the H4.9-OE-associated expression differences in these downstream meristem regulators, stable H4.9/SlKNU co-overexpression partially suppressed the supernumerary-locule phenotype associated with H4.9 overexpression. Together, these results provide chromatin, transcriptional, and genetic evidence that reduced SlKNU expression contributes to the effects of H4.9 overexpression on locule development. These findings reveal a role for canonical histone H4 dosage in shaping tomato fruit architecture and highlight H4.9 as a potential target for improving yield-related traits without compromising fruit quality.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "H4.9",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "H4.9 overexpression",
+              "type": "direct_genetics",
+              "expression": {
+                "zh": "摘要报告H4.9在子房富集，未提供具体发育时期对照或定量方向。",
+                "en": "The abstract reports H4.9 enrichment in ovaries but provides no specific developmental-stage comparison or quantitative direction."
+              },
+              "phenotype": {
+                "zh": "过表达促进额外心皮形成，增加心室数、横径和果实重量；敲除材料呈野生型样表型。",
+                "en": "Overexpression promotes additional carpel formation and increases locule number, equatorial diameter and fruit weight; knockout lines have a wild-type-like phenotype."
+              },
+              "function": {
+                "zh": "摘要将其描述为富集于子房的经典组蛋白H4基因；过表达与染色质可及性整体降低相关。",
+                "en": "The abstract describes it as an ovary-enriched canonical histone H4 gene; overexpression is associated with a global reduction in chromatin accessibility."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/hr/uhag531",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "SlKNU",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "H4.9 overexpression",
+              "type": "direct_genetics",
+              "expression": {
+                "zh": "早期花芽RNA-seq显示，H4.9过表达时SlKNU转录下调；摘要未报告该比较的数值。",
+                "en": "RNA-seq of early floral buds shows reduced SlKNU transcription under H4.9 overexpression; the abstract reports no values for this comparison."
+              },
+              "phenotype": {
+                "zh": "稳定H4.9/SlKNU共过表达部分抑制H4.9过表达相关的额外心室表型。",
+                "en": "Stable H4.9/SlKNU co-overexpression partially suppresses the extra-locule phenotype associated with H4.9 overexpression."
+              },
+              "function": {
+                "zh": "摘要将SlKNU描述为花分生组织调控因子；其表达变化与SlWUS、SlCLV1和SlCLV3转录变化相伴。",
+                "en": "The abstract describes SlKNU as a floral meristem regulator; its expression change accompanies transcript changes in SlWUS, SlCLV1 and SlCLV3."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/hr/uhag531",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "SlWUS",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "H4.9 overexpression; transient SlKNU overexpression",
+              "type": "expression",
+              "expression": {
+                "zh": "H4.9过表达伴随SlWUS转录水平改变；摘要未说明变化方向。瞬时SlKNU过表达缓和了下游调控因子的表达差异，但未逐一报告SlWUS方向。",
+                "en": "H4.9 overexpression accompanies altered SlWUS transcript levels; the abstract does not state the direction. Transient SlKNU overexpression attenuated expression differences in downstream regulators, but the abstract does not report the SlWUS direction separately."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "摘要将其置于SlWUS-SlCLV分生组织调控模块中。",
+                "en": "The abstract places it in the SlWUS-SlCLV meristem regulatory module."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/hr/uhag531",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "SlCLV1",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "H4.9 overexpression; transient SlKNU overexpression",
+              "type": "expression",
+              "expression": {
+                "zh": "H4.9过表达伴随SlCLV1转录水平改变；摘要未说明变化方向。瞬时SlKNU过表达缓和了下游调控因子的表达差异，但未逐一报告SlCLV1方向。",
+                "en": "H4.9 overexpression accompanies altered SlCLV1 transcript levels; the abstract does not state the direction. Transient SlKNU overexpression attenuated expression differences in downstream regulators, but the abstract does not report the SlCLV1 direction separately."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "摘要将其置于SlWUS-SlCLV分生组织调控模块中。",
+                "en": "The abstract places it in the SlWUS-SlCLV meristem regulatory module."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/hr/uhag531",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "SlCLV3",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "H4.9 overexpression; transient SlKNU overexpression",
+              "type": "expression",
+              "expression": {
+                "zh": "H4.9过表达伴随SlCLV3转录水平改变；摘要未说明变化方向。瞬时SlKNU过表达缓和了下游调控因子的表达差异，但未逐一报告SlCLV3方向。",
+                "en": "H4.9 overexpression accompanies altered SlCLV3 transcript levels; the abstract does not state the direction. Transient SlKNU overexpression attenuated expression differences in downstream regulators, but the abstract does not report the SlCLV3 direction separately."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "摘要将其置于SlWUS-SlCLV分生组织调控模块中。",
+                "en": "The abstract places it in the SlWUS-SlCLV meristem regulatory module."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/hr/uhag531",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            }
+          ],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
+        }
+      }
+    }
+  ],
+  "paper-1b7fd9048f72d065": [
+    {
+      "version": 1,
+      "at": "2026-12-18T06:46:42.242209+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "472dfe6d3137f81778ae54d0eae4ba7db3338e45f723cff8539d8aa92f7a643c",
+      "content": {
+        "title": "A cold-repressed m6A demethylase PpALKBH9 modulates PpFUL4 transcript stability and ethylene-associated ripening in peach.",
+        "heading": "补录：桃PpALKBH9通过改变PpFUL4的m6A富集与转录本稳定性联系低温和成熟",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "补录：这项桃研究报告，低温贮藏抑制乙烯产生和软化，并抑制正常室温成熟时全局m6A丰度下降。PpALKBH9过表达提高桃果实乙烯产生，沉默则降低乙烯；其还降低PpFUL4 3′UTR的m6A富集并延长PpFUL4 mRNA半衰期。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究结合生理测量、RNA-seq、m6A-seq和桃组织及异源系统的功能实验；摘要报告PpALKBH9在体外和体内均有m6A去甲基化活性。冷藏与PpFUL4 3′UTR m6A富集增加、转录本丰度降低相关，PpFUL4过表达促进桃果实乙烯产生；这些证据支持调控模型，但摘要没有说明PpALKBH9直接结合PpFUL4 RNA。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "该研究提供果实成熟TF网络之外的转录后调控参照：可将候选TF表达变化与其转录本m6A状态、稳定性及乙烯相关输出并列考察。研究启示：若辣椒成熟过程中存在相应调控层，可分析候选成熟调控因子转录本的m6A和表达；摘要没有提供辣椒同源基因或辣椒果实实验。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在22组织图谱中对采后果实及成熟时间序列样本进行RNA-seq，并把表达结果与成熟相关TF网络及乙烯通路联系；若资源允许，另设m6A测序以检测转录后层。该研究未使用ATAC-seq、CUT&Tag或WGBS，因此不能据此推断辣椒成熟位点的染色质可及性、组蛋白标记或DNA甲基化状态。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "这是桃研究，且摘要还报告PpALKBH9过表达在转基因番茄中加速成熟；这并不等于已验证辣椒中的作用。摘要未报告辣椒正交关系、旁系拷贝、成熟品质的全面权衡或货架期量化结果，抑制乙烯是否能改善辣椒采后表现仍待验证。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "建议先检查冷藏与常温成熟的乙烯、软化和全局m6A变化，再看PpALKBH9对PpFUL4 3′UTR m6A及mRNA半衰期的证据。随后对照桃中的过表达、沉默结果和番茄异源表达实验，区分原物种证据与跨物种外推。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill: Peach PpALKBH9 links cold and ripening by changing PpFUL4 m6A enrichment and transcript stability",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Backfill: This peach study reports that cold storage suppresses ethylene production and softening, and restrains the decline in global m6A abundance seen during normal ambient ripening. PpALKBH9 overexpression increases ethylene production in peach fruit, whereas silencing reduces it; PpALKBH9 also reduces m6A enrichment in the PpFUL4 3′ UTR and extends the PpFUL4 mRNA half-life."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study combines physiological measurements, RNA-seq, m6A-seq and functional assays in peach tissues and heterologous systems; the abstract reports m6A demethylase activity of PpALKBH9 both in vitro and in vivo. Cold storage is associated with increased m6A enrichment in the PpFUL4 3′ UTR and reduced transcript abundance, while PpFUL4 overexpression promotes ethylene production in peach fruit; these findings support a regulatory model, but the abstract does not state that PpALKBH9 directly binds PpFUL4 RNA."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This study offers a post-transcriptional reference alongside fruit-ripening TF networks: candidate TF expression changes could be examined alongside m6A status, transcript stability and ethylene-related outputs. Research implication: if a corresponding regulatory layer exists during pepper ripening, examine m6A and expression of candidate ripening-regulator transcripts; the abstract provides no pepper homolog or pepper-fruit experiments."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: use RNA-seq in postharvest fruit and ripening time-course samples in the 22-tissue atlas, and relate expression to ripening TF networks and ethylene pathways; if resources permit, add m6A sequencing to assess the post-transcriptional layer. This study did not use ATAC-seq, CUT&Tag or WGBS, so it cannot support inferences about chromatin accessibility, histone marks or DNA methylation at pepper ripening loci."
+              },
+              {
+                "label": "Limitations",
+                "text": "This is a peach study, and the abstract also reports that PpALKBH9 overexpression accelerates ripening in transgenic tomato; this does not amount to validation in pepper. The abstract reports no pepper orthology, paralogy, comprehensive trade-offs in ripening quality or quantified shelf-life outcome, so whether reducing ethylene improves pepper postharvest performance remains to be tested."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine the cold-storage versus ambient-ripening changes in ethylene, softening and global m6A, then the evidence for PpALKBH9 effects on PpFUL4 3′ UTR m6A and mRNA half-life. Next compare the overexpression and silencing results in peach with the heterologous tomato expression experiment, distinguishing evidence in the original species from cross-species extrapolation."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-12-01",
+        "journal": "Plant physiology",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/plphys/kiag884",
+        "doi": "10.1093/plphys/kiag884",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "补录",
+          "桃",
+          "采后",
+          "果实成熟",
+          "m6A",
+          "PpFUL4"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/plphys/kiag884",
+          "retrieved_at": "2026-12-18T06:46:28.424968+00:00",
+          "abstract": "Cold storage is widely used to delay postharvest fruit ripening, yet the underlying epitranscriptomic mechanisms remain incompletely understood. Here, we investigated the role of N6-methyladenosine (m6A) modification in cold-delayed ripening of peach (Prunus persica) fruit through physiological measurements, RNA sequencing, m6A sequencing, and functional assays in peach tissues and heterologous systems. Cold storage delayed ethylene production and fruit softening while restraining the physiological decline in global m6A abundance observed during normal ambient ripening. Integrative transcriptome and epitranscriptome profiling revealed widespread m6A remodeling coupled with altered transcript abundance during storage. PpALKBH9, a cold-suppressed m6A regulator, exhibited m6A demethylase activity both in vitro and in vivo. Functionally, PpALKBH9 overexpression enhanced ethylene production in peach, whereas silencing of PpALKBH9 reduced ethylene production. Moreover, PpALKBH9 overexpression accelerated fruit ripening in transgenic tomato. Meanwhile, PpALKBH9 reduced m6A enrichment at the PpFUL4 3' untranslated region and extended PpFUL4 mRNA half-life in peach. Consistent with these observations, cold storage increased m6A enrichment at the PpFUL4 3' untranslated region and reduced PpFUL4 transcript abundance. Moreover, PpFUL4 overexpression in peach fruit promoted ethylene production and increased the expression of ripening-related genes. Collectively, our findings support a model in which cold-repressed m6A demethylase PpALKBH9 modulates PpFUL4 transcript stability to promote postharvest ethylene biosynthesis, providing insights into epitranscriptomic regulation of fruit senescent physiology and offering potential targets for optimizing postharvest shelf-life.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "PpALKBH9",
+              "gene_id": "",
+              "species": "Prunus persica",
+              "allele": "overexpression; silencing; cold storage",
+              "type": "direct_genetics",
+              "expression": {
+                "zh": "桃果实冷藏条件下PpALKBH9受抑；摘要未提供具体组织分区或数值。",
+                "en": "PpALKBH9 is suppressed under cold storage in peach fruit; the abstract provides no specific tissue subdivision or values."
+              },
+              "phenotype": {
+                "zh": "在桃中过表达提高乙烯产生，沉默降低乙烯产生；在转基因番茄中过表达加速果实成熟。",
+                "en": "Overexpression in peach increases ethylene production and silencing reduces it; overexpression in transgenic tomato accelerates fruit ripening."
+              },
+              "function": {
+                "zh": "摘要报告其在体外和体内具有m6A去甲基化活性，并降低PpFUL4 3′UTR的m6A富集、延长PpFUL4 mRNA半衰期。",
+                "en": "The abstract reports m6A demethylase activity in vitro and in vivo, and reduced m6A enrichment in the PpFUL4 3′ UTR with an extended PpFUL4 mRNA half-life."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/plphys/kiag884",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "PpFUL4",
+              "gene_id": "",
+              "species": "Prunus persica",
+              "allele": "cold storage; overexpression",
+              "type": "direct_genetics",
+              "expression": {
+                "zh": "冷藏增加PpFUL4 3′UTR的m6A富集并降低其转录本丰度；PpALKBH9过表达延长PpFUL4 mRNA半衰期。",
+                "en": "Cold storage increases m6A enrichment in the PpFUL4 3′ UTR and reduces its transcript abundance; PpALKBH9 overexpression extends the PpFUL4 mRNA half-life."
+              },
+              "phenotype": {
+                "zh": "桃果实中过表达促进乙烯产生。",
+                "en": "Overexpression in peach fruit promotes ethylene production."
+              },
+              "function": {
+                "zh": "摘要报告其过表达促进桃果实乙烯产生，并提高成熟相关基因表达。",
+                "en": "The abstract reports that its overexpression promotes ethylene production in peach fruit and increases expression of ripening-related genes."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/plphys/kiag884",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            }
+          ],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
+        }
+      }
+    }
+  ],
+  "paper-5d105d5f58c26c7b": [
+    {
+      "version": 1,
+      "at": "2026-12-18T06:46:42.252188+00:00",
+      "reason": "Weekly bilingual abstract commentary",
+      "hash": "03b43b99a1d5d85670098a5db6f39ff6155f8ab2524549f68451e10e012cf6e2",
+      "content": {
+        "title": "Functional Characterization of <i>PpLCYb</i> Reveals Its Role in β-Carotene Accumulation and Fruit Coloration in <i>Physalis pubescens</i>.",
+        "heading": "补录：毛酸浆PpLCYb参与果皮着色，异源番茄过表达促进转色并提高β-胡萝卜素",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "补录：毛酸浆PpLCYb在果皮中表达，并在果实着色起始阶段S2–S3显著上调。毛酸浆中VIGS沉默后出现持续绿色区域；在番茄异源过表达则加快果实转色并显著提高β-胡萝卜素，摘要报告约8.5倍增加。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究结合分子、遗传和代谢分析，报告PpLCYb定位于叶绿体，并将其功能与番茄红素β-环化及β-胡萝卜素积累联系起来。沉默与异源过表达提供了功能证据，但摘要没有说明辣椒中的基因关系、调控机制或性状效应。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "毛酸浆与辣椒同属茄科，因此该研究可作为茄科果实类胡萝卜素与颜色性状的比较参照。研究启示：在辣椒果实图谱中检查候选类胡萝卜素通路基因的组织和成熟阶段表达，并与果色及代谢物对应；是否存在功能相应的辣椒基因仍待验证。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：将果皮样本纳入成熟阶段对照，以RNA-seq捕捉着色启动时的表达变化，并与ATAC-seq及H3K4me1、H3K4me3、H3K27ac、H3K27me3 CUT&Tag和WGBS联合，筛查可能的顺式调控区域。该摘要没有提供任何染色质或甲基化数据，因此这些联用分析属于待验证的图谱应用。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "主要因果证据来自毛酸浆VIGS及番茄异源过表达，不能直接外推为辣椒中同一基因或同等效应。摘要未提供具体基因组位点、辣椒同源/旁系关系、其他果实品质指标或田间表现；约8.5倍β-胡萝卜素增加是摘要所述番茄转基因材料结果，不应当作辣椒预期值。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "建议先看毛酸浆果皮S2–S3表达、沉默后的绿色区域表型，以及番茄异源过表达的转色与β-胡萝卜素结果。重点区分原物种功能证据和异源表达结果，并核实摘要未说明的品种、测量背景及品质权衡。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill: Physalis pubescens PpLCYb is associated with peel coloration; heterologous overexpression in tomato promotes color transition and increases β-carotene",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Backfill: Physalis pubescens PpLCYb is expressed in the peel and is markedly upregulated at the onset of fruit coloration, stages S2–S3. VIGS silencing in Physalis results in persistent green sectors; heterologous overexpression in tomato accelerates fruit color transition and substantially increases β-carotene, with an approximately 8.5-fold increase reported in the abstract."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study combines molecular, genetic and metabolic analyses, reports chloroplast localization of PpLCYb, and links its function to lycopene β-cyclization and β-carotene accumulation. Silencing and heterologous overexpression provide functional evidence, but the abstract does not describe gene relationships, regulatory mechanisms or trait effects in pepper."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "Physalis pubescens and pepper are both Solanaceae, making this study a comparative reference for carotenoids and color traits in Solanaceae fruit. Research implication: examine tissue- and ripening-stage expression of candidate carotenoid-pathway genes in the pepper fruit atlas and relate it to fruit color and metabolites; whether pepper has a functionally corresponding gene remains to be tested."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: include peel samples across ripening stages, use RNA-seq to capture expression changes at color onset, and combine them with ATAC-seq, CUT&Tag for H3K4me1, H3K4me3, H3K27ac and H3K27me3, and WGBS to screen for possible cis-regulatory regions. The abstract provides no chromatin or methylation data, so these combined analyses are proposed atlas applications that remain to be tested."
+              },
+              {
+                "label": "Limitations",
+                "text": "The main causal evidence comes from VIGS in Physalis and heterologous overexpression in tomato, and cannot be directly extrapolated to the same gene or an equivalent effect in pepper. The abstract provides no specific genomic locus, pepper orthology or paralogy, other fruit-quality measures or field performance; the approximately 8.5-fold β-carotene increase is reported for transgenic tomato material and should not be treated as an expected pepper value."
+              },
+              {
+                "label": "What to read first",
+                "text": "First inspect the PpLCYb expression in Physalis peel at S2–S3, the green-sector phenotype after silencing, and the color-transition and β-carotene results from heterologous overexpression in tomato. Distinguish evidence in the original species from heterologous expression, and note cultivar, measurement context and quality trade-offs not specified in the abstract."
+              }
+            ]
+          }
+        },
+        "priority": "快速浏览",
+        "date": "2026-12-02",
+        "journal": "Plants (Basel, Switzerland)",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.3390/plants15233802",
+        "doi": "10.3390/plants15233802",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "补录",
+          "毛酸浆",
+          "茄科",
+          "色素代谢",
+          "β-胡萝卜素",
+          "果实品质"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.3390/plants15233802",
+          "retrieved_at": "2026-12-18T06:46:28.424995+00:00",
+          "abstract": "Physalis pubescens L. is a seasonally consumed fruit in northeastern China, recognized for its economic and nutritional importance, with yellow pigmentation primarily determined by β-carotene accumulation. However, the molecular mechanisms governing fruit coloration in this species remain largely uncharacterized. To address this, the objective of this study was to elucidate the regulatory role of PpLCYb in carotenoid biosynthesis and fruit coloration. Here, we identified and functionally characterized PpLCYb, a lycopene β-cyclase gene involved in β-carotene biosynthesis, through integrated molecular, genetic, and metabolic analyses. Promoter analysis revealed that PpLCYb contains multiple light-responsive elements (e.g., G-box, GT1-motif) and hormone-responsive elements (e.g., ABRE and TCA-element). Spatiotemporal expression profiling demonstrated that PpLCYb expression was predominantly in the peel, with pronounced upregulation observed during the onset of fruit coloration (S2-S3). Subcellular localization confirmed PpLCYb targeting to chloroplasts. Virus-induced gene silencing of PpLCYb in P. pubescens resulted in persistent green sectors with significantly elevated hue angles, highlighting its requirement for normal pigmentation. Heterologous overexpression in tomato accelerated fruit color transition and substantially increased β-carotene content, with approximately 8.5-fold increases in transgenic lines, revealing coordinated accumulation of PpLCYb expression and β-carotene during pigmentation. Collectively, these findings suggest that PpLCYb is required for normal fruit coloration in P. pubescens and functions as a lycopene β-cyclase in β-carotene biosynthesis. This work offers a valuable genetic target for quality improvement in underutilized Solanaceae crops through precision breeding.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "PpLCYb",
+              "gene_id": "",
+              "species": "Physalis pubescens",
+              "allele": "VIGS silencing; heterologous overexpression in tomato",
+              "type": "direct_genetics",
+              "expression": {
+                "zh": "毛酸浆果皮中表达；果实着色起始阶段S2–S3显著上调。",
+                "en": "Expressed in Physalis fruit peel; markedly upregulated at the onset of fruit coloration, stages S2–S3."
+              },
+              "phenotype": {
+                "zh": "毛酸浆VIGS沉默导致持续绿色区域；番茄异源过表达加快转色并提高β-胡萝卜素，摘要报告约8.5倍增加。",
+                "en": "VIGS silencing in Physalis results in persistent green sectors; heterologous overexpression in tomato accelerates color transition and increases β-carotene, with an approximately 8.5-fold increase reported in the abstract."
+              },
+              "function": {
+                "zh": "摘要将其描述为参与β-胡萝卜素生物合成的番茄红素β-环化酶，并报告其定位于叶绿体。",
+                "en": "The abstract describes it as a lycopene β-cyclase involved in β-carotene biosynthesis and reports chloroplast localization."
+              },
+              "source": {
+                "url": "https://doi.org/10.3390/plants15233802",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            }
+          ],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-18"
         }
       }
     }

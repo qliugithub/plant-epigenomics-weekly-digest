@@ -486,5 +486,29 @@
       }
     ],
     "provenance": "Europe PMC; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
+  },
+  {
+    "date": "2026-12-18",
+    "entry_type": "weekly",
+    "summary": "本期精选3篇果实研究：番茄H4.9过表达与果实结构及染色质变化的联系最贴近茄科果实发育；桃PpALKBH9研究为低温、m6A与成熟转录调控提供机制线索；毛酸浆PpLCYb研究则有果色和β-胡萝卜素的功能证据。后两篇发表于近28天检索窗口内但早于最近7天，标为补录。现有摘要未报告辣椒22组织图谱的直接数据；相关应用均作为研究启示，辣椒中的保守性和效应仍待验证。",
+    "summary_en": "This issue selects three fruit studies. Tomato H4.9 overexpression and its association with fruit architecture and chromatin changes are especially relevant to Solanaceae fruit development; the peach PpALKBH9 study offers mechanistic clues linking cold, m6A and ripening-related transcript regulation; and the Physalis PpLCYb study provides functional evidence for fruit color and β-carotene. The latter two papers fall within the 28-day retrieval window but predate the most recent seven days, so they are marked as backfill. The abstracts report no direct data from a pepper 22-tissue atlas; proposed applications are research implications, and conservation and effects in pepper remain to be tested.",
+    "entries": [
+      {
+        "paper_id": "paper-df9552cb7c584e07",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-1b7fd9048f72d065",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-5d105d5f58c26c7b",
+        "revision": 1,
+        "priority": "快速浏览"
+      }
+    ],
+    "provenance": "Europe PMC and Crossref; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
   }
 ]
