@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:29:57.442464+00:00",
+  "updated_at": "2026-12-18T09:53:40.388358+00:00",
   "records": [
     {
       "key": "10.1002/rcm.70223",
@@ -555,7 +555,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3389/fpls.2026.1998745",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -581,7 +581,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3389/fpls.2026.2012250",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -958,7 +958,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1007/s44281-026-00138-2",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -1041,9 +1041,9 @@
         "general"
       ],
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
-      "source": "Europe PMC + Crossref",
+      "source": "Crossref",
       "score": 7.0,
       "score_parts": {
         "topic": 4,
@@ -1119,7 +1119,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.5511/plantbiotechnology.26.0929a",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "general"
@@ -1335,7 +1335,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1093/hr/uhag531",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "general",
@@ -1417,7 +1417,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3389/fhort.2026.2042415",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -1713,7 +1713,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1038/s41598-026-80832-3",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -1739,7 +1739,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.51258/rjh.2026.04",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -1765,7 +1765,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.18016/ksutarimdoga.vi.1942752",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -1791,7 +1791,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1094/phyto-06-26-0196-fi",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -1844,7 +1844,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.70728/a.series.tab.v08.i11.145",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "general"
@@ -2221,7 +2221,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1007/s44279-026-00839-2",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -2247,7 +2247,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.51258/aar.2026.08.20",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -2273,7 +2273,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.23960/jtepl.v15i6.1935-1945",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -2299,7 +2299,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3389/fpls.2026.2037517",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -2425,7 +2425,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.55186/2413046x_2026_11_12_178",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -2451,7 +2451,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.32854/297c7s60",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -2504,7 +2504,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1094/pdis-01-26-0077-re",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -2530,7 +2530,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1094/pdis-05-26-0999-re",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -3385,7 +3385,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.55730/1300-011x.3506",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -4140,7 +4140,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.65322/j.srd.06202026.91",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -4653,7 +4653,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3390/genes17121576",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "general"
@@ -5197,7 +5197,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.47278/journal.ijab/2026.312",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -5223,7 +5223,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3389/fpls.2026.2016367",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -5276,13 +5276,12 @@
       "url": "https://doi.org/10.1111/jipb.70457",
       "abstract": "Radish is an economically important root vegetable crop worldwide. Hybrid radish generally outperforms its parental lines, particularly in taproot yield. However, the underlying molecular mechanism remains elusive. In this study, we generated two high-quality parental genome assemblies to systematically characterize genome-wide variations and constructed a genetic network to identify heterosis-related genes. Allele-specific expression genes in F1 hybrid taproots were significantly enriched in cytokinin metabolic processes, meristem development, and initiation pathways. A multifunctional protein, RsAGF2, exhibited a dominance effect in the F1 hybrid. A 260-bp deletion in the RsAGF2 promoter between the parental lines, coupled with reduced DNA methylation level in this region, resulted in higher RsAGF2 expression. RsAGF2 promoter activity was induced by indole acetic acid. Transgenic analysis showed that RsAGF2 functions as a positive regulator of radish taproot thickening. CUT&Tag analysis revealed that RsAGF2 regulates genes involved in plant hormone signal transduction and energy metabolism. Further experiments confirmed that RsAGF2 activates the expression of RsIPT1, RsSUS6, RsNPF7.2, and RsCYCD3;1, thereby contributing to expression dominance in the F1 hybrid and heterosis formation. RsARF5 directly induced RsAGF2 expression, forming a feedback loop that could further enhance RsAGF2 expression in the F1 hybrid. Together, these results provide insights into the molecular mechanism underlying heterosis and offer guidance for the genetic improvement of taproot thickening in radish and other root crops.",
       "lanes": [
-        "general",
-        "method"
+        "general"
       ],
       "first_seen": "2026-12-08T08:31:45.404744+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
-      "source": "Europe PMC + Crossref",
+      "source": "Crossref",
       "score": 10.0,
       "score_parts": {
         "topic": 7,
@@ -5304,7 +5303,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3897/ejfa.2026.212974",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -7108,7 +7107,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1111/pbi.70767",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -7161,7 +7160,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.7235/hort.20260057",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -7217,7 +7216,7 @@
         "solanaceae"
       ],
       "first_seen": "2026-12-08T08:30:59.823919+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
       "source": "Crossref",
       "score": 10.0,
@@ -7923,7 +7922,7 @@
         "solanaceae"
       ],
       "first_seen": "2026-12-04T13:34:25.600073+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": true,
       "source": "Crossref",
       "score": 16.0,
@@ -8110,7 +8109,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3390/horticulturae12121518",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -8326,7 +8325,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.21608/ijesr.2026.543577",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -8352,7 +8351,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.7744/kjoas.530418",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -8378,7 +8377,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.21608/ijesr.2026.543574",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -8404,7 +8403,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.21608/ejss.2026.533584.2721",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11384,7 +11383,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.molp.2026.09.004",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11410,7 +11409,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.sajb.2026.10.007",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -11436,7 +11435,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.jfca.2026.109707",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -11462,7 +11461,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.pbi.2026.102990",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "general"
@@ -11488,7 +11487,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.sajb.2026.10.046",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11514,7 +11513,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.coviro.2026.101592",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11540,7 +11539,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.biocontrol.2026.106176",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11566,7 +11565,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.plantsci.2026.113474",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11592,7 +11591,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.foodchem.2026.152641",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11618,7 +11617,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.postharvbio.2026.114597",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11644,7 +11643,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.envexpbot.2026.106502",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11670,7 +11669,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.agwat.2026.110860",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11696,7 +11695,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.atech.2026.102625",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11722,7 +11721,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.foohum.2026.101563",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11748,7 +11747,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.4067/s0718-58392026000600871",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11774,7 +11773,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1002/pld3.70222",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "general"
@@ -11800,7 +11799,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1016/j.foodres.2026.120993",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "pepper"
@@ -11911,9 +11910,9 @@
         "pepper"
       ],
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
-      "source": "Europe PMC + Crossref",
+      "source": "Crossref",
       "score": 12.0,
       "score_parts": {
         "topic": 12,
@@ -11962,7 +11961,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1186/s12870-026-10413-z",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -11988,7 +11987,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1094/pdis-07-26-1320-pdn",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -13092,7 +13091,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3390/su182312097",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -14008,7 +14007,7 @@
         "solanaceae"
       ],
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
       "source": "Crossref",
       "score": 10.0,
@@ -14032,7 +14031,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3390/horticulturae12121486",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -14058,7 +14057,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1071/fp26151",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -15295,7 +15294,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1038/s41437-026-00905-x",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -16075,7 +16074,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.3390/agronomy16232375",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -16236,13 +16235,12 @@
       "url": "https://doi.org/10.3390/plants15233687",
       "abstract": "Flavonoids are crucial secondary metabolites in plants, significantly contributing to plant physiology, environmental adaptation, and human health. DNA methylation serves as a key epigenetic mechanism that dynamically regulates gene expression and phenotypic characteristics. However, a systematic synthesis of how it modulates the flavonoid biosynthetic pathway across its various stages is still lacking. In this review, we synthesized current evidence on the interplay between DNA methylation and flavonoid biosynthesis in plants, organized according to the key stages of the pathway, from the initial phenylpropanoid precursors, through core skeleton formation, to branch-specific and end-product genes and their transcriptional regulators. We showed that the transcriptional consequence of methylation is not uniformly repressive but depends on genomic context, including sequence position relative to the transcription start site and gene body, and on the tissue and developmental stage examined. We also summarized the environmental and developmental cues associated with methylation remodeling at flavonoid loci, and the technologies and tools available for studying these interactions, with an emphasis on base-resolution and emerging single-cell approaches. Finally, we prospected the opportunities and current limitations of applying DNA methylation to plant breeding and outline directions for future research in the field.",
       "lanes": [
-        "general",
-        "method"
+        "general"
       ],
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
-      "source": "Europe PMC + Crossref",
+      "source": "Crossref",
       "score": 4.0,
       "score_parts": {
         "topic": 4,
@@ -16926,7 +16924,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1094/pdis-09-26-1728-sc",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -17927,7 +17925,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1007/s13562-026-01167-8",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -18198,7 +18196,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.9734/jerr/2026/v28i112053",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -18224,7 +18222,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.84000/znasj.v3i3.30",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -18250,7 +18248,7 @@
       "kind": "期刊记录（审稿状态请核对原文）",
       "url": "https://doi.org/10.1080/26895293.2026.2763894",
       "first_seen": "2026-12-18T06:42:51.672312+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "source": "Crossref",
       "lanes": [
         "solanaceae"
@@ -18507,9 +18505,9 @@
         "solanaceae"
       ],
       "first_seen": "2026-11-27T09:52:41.187866+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": true,
-      "source": "Europe PMC + Crossref",
+      "source": "Crossref",
       "score": 14.0,
       "score_parts": {
         "topic": 14,
@@ -21428,7 +21426,7 @@
         "general"
       ],
       "first_seen": "2026-11-20T08:40:52.758534+00:00",
-      "last_seen": "2026-12-18T06:42:51.672312+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
       "source": "Crossref",
       "full_text_id": "",
@@ -22384,7 +22382,7 @@
         "solanaceae"
       ],
       "first_seen": "2026-11-20T08:40:13.852762+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": true,
       "source": "Crossref",
       "full_text_id": "",
@@ -29261,7 +29259,7 @@
         "general"
       ],
       "first_seen": "2026-11-13T06:33:23.361847+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
       "source": "Crossref",
       "score_parts": {
@@ -47304,7 +47302,7 @@
         "general"
       ],
       "first_seen": "2026-10-23T06:04:19.731965+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
       "source": "Crossref",
       "score_parts": {
@@ -85282,7 +85280,7 @@
         "solanaceae"
       ],
       "first_seen": "2026-09-04T05:51:12.062162+00:00",
-      "last_seen": "2026-12-18T08:29:57.442464+00:00",
+      "last_seen": "2026-12-18T09:53:40.388358+00:00",
       "recommended": false,
       "source": "Crossref",
       "score_parts": {
@@ -123161,18 +123159,18 @@
   "searches": [
     {
       "lane": "pepper",
-      "ok": true,
-      "count": 59,
+      "ok": false,
+      "count": 0,
       "query": "((Capsicum OR pepper OR peppers OR chili OR chilli OR chilies OR chillies OR \"chile pepper\") AND (epigenom* OR methylation OR histone OR chromatin OR \"multi-omics\" OR genom* OR \"fruit development\" OR ripen* OR \"gene function\" OR CRISPR OR transcriptom* OR postharvest OR capsaicin*)) AND (FIRST_PDATE:[2026-11-20 TO 2026-12-18] OR FIRST_IDATE:[2026-11-20 TO 2026-12-18])",
-      "at": "2026-12-18T08:30:48.932955+00:00",
-      "error": null
+      "at": "2026-12-18T09:53:43.064999+00:00",
+      "error": "HTTPError 503"
     },
     {
       "lane": "improvement",
       "ok": false,
-      "count": 100,
+      "count": 0,
       "query": "((plant OR crop OR Capsicum OR tomato OR Solanaceae) AND (\"gene editing\" OR CRISPR OR \"gene function\" OR overexpression OR \"loss of function\") AND (\"disease resistance\" OR \"stress tolerance\" OR architecture OR flowering OR yield OR \"nutritional quality\")) AND (FIRST_PDATE:[2026-11-20 TO 2026-12-18] OR FIRST_IDATE:[2026-11-20 TO 2026-12-18])",
-      "at": "2026-12-18T08:31:18.711048+00:00",
+      "at": "2026-12-18T09:53:45.190749+00:00",
       "error": "HTTPError 503"
     },
     {
@@ -123180,28 +123178,28 @@
       "ok": false,
       "count": 0,
       "query": "((Capsicum OR tomato OR Solanaceae OR potato) AND (epigenom* OR methylation OR histone OR chromatin OR \"multi-omics\" OR \"fruit development\" OR \"fruit ripening\")) AND (FIRST_PDATE:[2026-11-20 TO 2026-12-18] OR FIRST_IDATE:[2026-11-20 TO 2026-12-18])",
-      "at": "2026-12-18T08:31:44.792337+00:00",
+      "at": "2026-12-18T09:53:47.299536+00:00",
       "error": "HTTPError 503"
     },
     {
       "lane": "general",
-      "ok": true,
-      "count": 408,
+      "ok": false,
+      "count": 0,
       "query": "((plant OR Arabidopsis OR fruit) AND (\"DNA methylation\" OR \"histone modification\" OR \"chromatin accessibility\" OR \"chromatin remodeling\" OR \"H3K27me3\")) AND (FIRST_PDATE:[2026-11-20 TO 2026-12-18] OR FIRST_IDATE:[2026-11-20 TO 2026-12-18])",
-      "at": "2026-12-18T08:32:16.911772+00:00",
-      "error": null
+      "at": "2026-12-18T09:53:50.180859+00:00",
+      "error": "HTTPError 503"
     },
     {
       "lane": "method",
-      "ok": true,
-      "count": 94,
+      "ok": false,
+      "count": 0,
       "query": "((plant OR Capsicum OR tomato OR Arabidopsis) AND (\"Fiber-seq\" OR \"CUT&Tag\" OR \"single-cell multiome\" OR \"single-nucleus\" OR \"epigenome editing\" OR \"multi-omics database\" OR \"cis-regulatory grammar\")) AND (FIRST_PDATE:[2026-11-20 TO 2026-12-18] OR FIRST_IDATE:[2026-11-20 TO 2026-12-18])",
-      "at": "2026-12-18T08:32:36.166957+00:00",
-      "error": null
+      "at": "2026-12-18T09:53:52.591053+00:00",
+      "error": "HTTPError 503"
     },
     {
       "lane": "crossref",
-      "count": 82,
+      "count": 83,
       "ok": true,
       "error": null,
       "queries": [
@@ -123217,7 +123215,7 @@
         ],
         [
           "plant DNA methylation histone",
-          10,
+          11,
           true
         ],
         [
@@ -123226,9 +123224,9 @@
           true
         ]
       ],
-      "at": "2026-12-18T08:32:51.383906+00:00"
+      "at": "2026-12-18T09:54:01.803405+00:00"
     }
   ],
-  "retrieved": 743,
+  "retrieved": 83,
   "partial": true
 }

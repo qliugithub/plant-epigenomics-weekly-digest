@@ -1,13 +1,21 @@
 {
-  "snapshot_at": "2026-12-18T08:32:52.563916+00:00",
+  "snapshot_at": "2026-12-18T09:54:03.406366+00:00",
   "runs": {
     "weekly": [
       {
-        "id": 50257284808,
+        "id": 50270528284,
         "status": "in_progress",
         "conclusion": null,
+        "created_at": "2026-12-18T09:53:25Z",
+        "updated_at": "2026-12-18T09:53:32Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/50270528284"
+      },
+      {
+        "id": 50257284808,
+        "status": "completed",
+        "conclusion": "success",
         "created_at": "2026-12-18T08:29:44Z",
-        "updated_at": "2026-12-18T08:29:51Z",
+        "updated_at": "2026-12-18T08:33:19Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/50257284808"
       },
       {
@@ -73,14 +81,6 @@
         "created_at": "2026-12-08T08:29:28Z",
         "updated_at": "2026-12-08T08:37:41Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/48020055449"
-      },
-      {
-        "id": 48017655806,
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2026-12-08T08:14:08Z",
-        "updated_at": "2026-12-08T08:26:11Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/48017655806"
       }
     ],
     "publish": [
@@ -167,21 +167,21 @@
     ]
   },
   "last_attempt": {
-    "at": "2026-12-18T08:32:51.585659+00:00",
+    "at": "2026-12-18T09:54:01.966016+00:00",
     "outcome": "existing_issue_skipped",
-    "retrieved": 743,
+    "retrieved": 83,
     "partial": true,
     "lanes": [
       {
         "lane": "pepper",
-        "ok": true,
-        "count": 59,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError 503"
       },
       {
         "lane": "improvement",
         "ok": false,
-        "count": 100,
+        "count": 0,
         "error": "HTTPError 503"
       },
       {
@@ -192,20 +192,20 @@
       },
       {
         "lane": "general",
-        "ok": true,
-        "count": 408,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError 503"
       },
       {
         "lane": "method",
-        "ok": true,
-        "count": 94,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError 503"
       },
       {
         "lane": "crossref",
         "ok": true,
-        "count": 82,
+        "count": 83,
         "error": null
       }
     ]
