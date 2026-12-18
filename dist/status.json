@@ -1,13 +1,21 @@
 {
-  "snapshot_at": "2026-12-18T06:47:11.753841+00:00",
+  "snapshot_at": "2026-12-18T08:32:52.563916+00:00",
   "runs": {
     "weekly": [
       {
-        "id": 50242120065,
+        "id": 50257284808,
         "status": "in_progress",
         "conclusion": null,
+        "created_at": "2026-12-18T08:29:44Z",
+        "updated_at": "2026-12-18T08:29:51Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/50257284808"
+      },
+      {
+        "id": 50242120065,
+        "status": "completed",
+        "conclusion": "success",
         "created_at": "2026-12-18T06:42:23Z",
-        "updated_at": "2026-12-18T06:42:37Z",
+        "updated_at": "2026-12-18T06:47:41Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/50242120065"
       },
       {
@@ -73,14 +81,6 @@
         "created_at": "2026-12-08T08:14:08Z",
         "updated_at": "2026-12-08T08:26:11Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/48017655806"
-      },
-      {
-        "id": 47347360317,
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-04T13:48:13Z",
-        "updated_at": "2026-12-04T13:53:22Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/47347360317"
       }
     ],
     "publish": [
@@ -167,12 +167,9 @@
     ]
   },
   "last_attempt": {
-    "at": "2026-12-18T06:47:04.233591+00:00",
-    "outcome": "generated",
-    "candidates": 1101,
-    "analyzed": 24,
-    "recommended": 3,
-    "retrieved": 1582,
+    "at": "2026-12-18T08:32:51.585659+00:00",
+    "outcome": "existing_issue_skipped",
+    "retrieved": 743,
     "partial": true,
     "lanes": [
       {
@@ -184,14 +181,14 @@
       {
         "lane": "improvement",
         "ok": false,
-        "count": 500,
-        "error": "retrieval_cap"
+        "count": 100,
+        "error": "HTTPError 503"
       },
       {
         "lane": "solanaceae",
-        "ok": true,
-        "count": 438,
-        "error": null
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError 503"
       },
       {
         "lane": "general",
@@ -208,7 +205,7 @@
       {
         "lane": "crossref",
         "ok": true,
-        "count": 83,
+        "count": 82,
         "error": null
       }
     ]
