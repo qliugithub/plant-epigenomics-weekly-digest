@@ -510,5 +510,39 @@
       }
     ],
     "provenance": "Europe PMC and Crossref; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
+  },
+  {
+    "date": "2026-12-25",
+    "entry_type": "weekly",
+    "summary": "本期纳入5篇近7日内记录及1篇28日窗口内的补录，重点覆盖番茄成熟期转录因子与果实品质、茄科基因注释可靠性，以及番茄/辣椒栽培性状。番茄SlERF.F4研究最贴近成熟调控与组蛋白乙酰化；两篇预印本提示辣椒TF家族分析应先核验基因模型，避免把注释缺陷误判为真实结构变化。直接辣椒相关记录中，LED研究提供了栽培试验结果，AP2/ERF研究提供辣椒基因组比较证据；所选文献没有直接建立辣椒果实成熟表观调控机制。柑橘CsCit1研究为果实酸度改良提供跨物种实验线索，但其在辣椒中的适用性尚待验证。",
+    "summary_en": "This issue includes five records from the past seven days and one backfill within the 28-day window, emphasizing tomato ripening transcription factors and fruit quality, Solanaceae gene-annotation reliability, and tomato/pepper cultivation traits. The tomato SlERF.F4 study is most relevant to ripening regulation and histone acetylation; two preprints indicate that pepper transcription-factor family analyses should verify gene models before interpreting apparent structural changes as genuine. Among the direct pepper-related records, the LED study provides cultivation-trial results, while the AP2/ERF study provides comparative pepper-genome evidence; none of the selected papers directly establishes an epigenetic mechanism of pepper fruit ripening. The citrus CsCit1 study offers cross-species experimental leads for fruit-acidity improvement, but its applicability to pepper remains to be tested.",
+    "entries": [
+      {
+        "paper_id": "paper-24ac5c3d7d7f398c",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-f2458298a9659a1c",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-a9fcabb952075a36",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-a572c8daf3501569",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-da06c1e0b6f6cc82",
+        "revision": 1,
+        "priority": "快速浏览"
+      }
+    ],
+    "provenance": "Europe PMC and Crossref; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
   }
 ]

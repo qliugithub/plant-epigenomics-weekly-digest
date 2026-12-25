@@ -88,7 +88,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:38.178084+00:00",
+      "checked_at": "2026-12-25T11:10:05.523162+00:00",
       "source_url": "https://api.crossref.org/works?query.title=iCUT%26Tag-based+pan-fruit+epigenomic+profiling+identifies+recurrent+H3K9+acetylation+enrichment+during+fleshy+fruit+ripening&rows=1",
       "update_check": "completed"
     },
@@ -177,8 +177,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:48.748345+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:49.676354+00:00",
+      "source_updated_at": "2026-12-15T07:48:57.085620",
       "id": "https://openalex.org/W7204867699",
       "doi": "10.1016/j.xplc.2026.102078",
       "cited_by_count": 1,
@@ -364,7 +364,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:39.588410+00:00",
+      "checked_at": "2026-12-25T11:10:07.639527+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.25.747117",
       "update_check": "completed"
     },
@@ -453,7 +453,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:48.816639+00:00",
+      "checked_at": "2026-12-25T11:09:49.977059+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7204246348",
       "doi": "10.64898/2026.08.25.747117",
@@ -661,7 +661,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:39.764275+00:00",
+      "checked_at": "2026-12-25T11:10:09.921846+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag182",
       "update_check": "completed"
     },
@@ -750,16 +750,16 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:48.887179+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2026-12-25T11:09:50.115220+00:00",
+      "source_updated_at": "2026-12-17T07:06:39.104651",
       "id": "https://openalex.org/W7164754159",
       "doi": "10.1093/plcell/koag182",
-      "cited_by_count": 7,
+      "cited_by_count": 9,
       "referenced_works_count": 86,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 1
+          "cited_by_count": 3
         },
         {
           "year": 2025,
@@ -918,7 +918,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:08.128180+00:00",
+      "checked_at": "2026-12-25T11:10:12.082073+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.14.744917",
       "update_check": "completed"
     },
@@ -1048,7 +1048,7 @@
       "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/19/2026.08.14.744917.full.pdf",
       "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/19/2026.08.14.744917.full.pdf",
       "is_retracted": false,
-      "last_attempt_at": "2026-12-12T05:52:48.948384+00:00",
+      "last_attempt_at": "2026-12-25T11:09:50.236710+00:00",
       "last_error": "conflict"
     },
     "gene_evidence": {
@@ -1152,7 +1152,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:40.928494+00:00",
+      "checked_at": "2026-12-25T11:10:14.921393+00:00",
       "source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-75947-0",
       "update_check": "completed"
     },
@@ -1241,16 +1241,16 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.032213+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:50.389747+00:00",
+      "source_updated_at": "2026-12-16T07:09:27.436939",
       "id": "https://openalex.org/W7172383872",
       "doi": "10.1038/s41467-026-75947-0",
-      "cited_by_count": 3,
+      "cited_by_count": 6,
       "referenced_works_count": 96,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 6
         }
       ],
       "authors": [
@@ -1429,7 +1429,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:41.297733+00:00",
+      "checked_at": "2026-12-25T11:10:17.492425+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.19.745791",
       "update_check": "completed"
     },
@@ -1518,7 +1518,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.093287+00:00",
+      "checked_at": "2026-12-25T11:09:50.563570+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7203826908",
       "doi": "10.64898/2026.08.19.745791",
@@ -1714,7 +1714,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:41.417877+00:00",
+      "checked_at": "2026-12-25T11:10:20.073396+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.12.744101",
       "update_check": "completed"
     },
@@ -1722,7 +1722,7 @@
     "priority": "快速浏览",
     "reading": "关注数据层、工具层与代理层的分工。",
     "relevance": "对图谱浏览器的参考在于基因版本统一、可组合查询、开放 API 与结果预览。",
-    "revision": 1,
+    "revision": 2,
     "sections": [
       {
         "kind": "reported",
@@ -1803,7 +1803,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.177315+00:00",
+      "checked_at": "2026-12-25T11:09:50.715467+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7202349180",
       "doi": "10.64898/2026.08.12.744101",
@@ -1909,6 +1909,14 @@
       "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/13/2026.08.12.744101.full.pdf",
       "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/13/2026.08.12.744101.full.pdf",
       "is_retracted": false
+    },
+    "gene_evidence": {
+      "status": "unavailable",
+      "scope": "abstract",
+      "rows": [],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
     }
   },
   {
@@ -1983,7 +1991,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:41.647453+00:00",
+      "checked_at": "2026-12-25T11:10:22.755126+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.08.13.744595",
       "update_check": "completed"
     },
@@ -1991,7 +1999,7 @@
     "priority": "背景参考",
     "reading": "先了解 SWI3B–MTA 互作和 WOX8 / 生长素极性模型。",
     "relevance": "为染色质开放不能完全解释 RNA 丰度的现象提供跨层机制参考。",
-    "revision": 1,
+    "revision": 2,
     "sections": [
       {
         "kind": "reported",
@@ -2072,8 +2080,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.232795+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2026-12-25T11:09:50.861536+00:00",
+      "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7202363539",
       "doi": "10.64898/2026.08.13.744595",
       "cited_by_count": 0,
@@ -2118,6 +2126,14 @@
       "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/13/2026.08.13.744595.full.pdf",
       "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/13/2026.08.13.744595.full.pdf",
       "is_retracted": false
+    },
+    "gene_evidence": {
+      "status": "unavailable",
+      "scope": "abstract",
+      "rows": [],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
     }
   },
   {
@@ -2215,7 +2231,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:42.931498+00:00",
+      "checked_at": "2026-12-25T11:10:24.925897+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fhr%2Fuhag076",
       "update_check": "completed",
       "history": [
@@ -2233,7 +2249,7 @@
     "priority": "全文精读",
     "reading": "重点看 subcompartment、TAD-like domain、fruit-specific genes，以及 HiCExplorer / Calder / ChromHMM 整合。",
     "relevance": "数据类型与辣椒图谱高度重叠，可参考多尺度整合、TAD 分类和图形组织。",
-    "revision": 2,
+    "revision": 3,
     "sections": [
       {
         "kind": "reported",
@@ -2323,8 +2339,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.297402+00:00",
-      "source_updated_at": "2026-11-29T10:15:13.290424",
+      "checked_at": "2026-12-25T11:09:50.989397+00:00",
+      "source_updated_at": "2026-12-15T07:48:57.085620",
       "id": "https://openalex.org/W7133733891",
       "doi": "10.1093/hr/uhag076",
       "cited_by_count": 0,
@@ -2399,6 +2415,14 @@
       "oa_url": "https://doi.org/10.1093/hr/uhag076",
       "pdf_url": null,
       "is_retracted": false
+    },
+    "gene_evidence": {
+      "status": "not_reported",
+      "scope": "open_text",
+      "rows": [],
+      "reviewed_parts": 2,
+      "total_parts": 2,
+      "checked_on": "2026-12-25"
     }
   },
   {
@@ -2529,7 +2553,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:44.080115+00:00",
+      "checked_at": "2026-12-25T11:10:27.016829+00:00",
       "source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-73180-3",
       "update_check": "completed",
       "history": [
@@ -2544,7 +2568,7 @@
     "priority": "全文精读",
     "reading": "关注 direct targets 与 ATAC-seq 交集，以及药理和遗传验证如何补强组学结果。",
     "relevance": "提供 TF / 伴侣复合物到染色质、靶基因和果实表型的机制范例。",
-    "revision": 2,
+    "revision": 3,
     "sections": [
       {
         "kind": "reported",
@@ -2626,7 +2650,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.381649+00:00",
+      "checked_at": "2026-12-25T11:09:51.143564+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W7164880810",
       "doi": "10.1038/s41467-026-73180-3",
@@ -2816,6 +2840,364 @@
       "oa_url": "https://www.nature.com/articles/s41467-026-73180-3_reference.pdf",
       "pdf_url": "https://www.nature.com/articles/s41467-026-73180-3_reference.pdf",
       "is_retracted": false
+    },
+    "gene_evidence": {
+      "status": "found",
+      "scope": "open_text",
+      "rows": [
+        {
+          "gene": "CrJAG",
+          "gene_id": "Carub.0002s1499",
+          "species": "Capsella rubella",
+          "allele": "Crjag",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "Crjag功能缺失导致果瓣外生长受损、心形果实重塑被 abolish，果实呈倒三角形；果瓣表皮细胞分裂约减少20倍，细胞生长和顶端各向异性生长模式也发生改变。",
+            "en": "Crjag loss of function compromises valve outgrowth and abolishes heart-shaped fruit reshaping, producing inverted-triangular fruits; valve epidermal cell divisions are reduced approximately 20-fold, and growth and apical anisotropic-growth patterns are altered."
+          },
+          "function": {
+            "zh": "CrJAG是参与果实形状形成的C2H2锌指转录因子。",
+            "en": "CrJAG is a C2H2 zinc-finger transcription factor involved in fruit shape determination."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / The Crjag mutant produces deformed fruits with reduced cell divisions and cell growth",
+            "kind": "open_text"
+          },
+          "id_source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / Genetic validation of CrJAG"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig1",
+            "label": "Fig. 1"
+          }
+        },
+        {
+          "gene": "CrJAG",
+          "gene_id": "Carub.0002s1499",
+          "species": "Capsella rubella",
+          "allele": "Crjagge",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "Crjagge果实完全模拟Crjag；Crjag与Crjagge杂交的F1未发生遗传互补。",
+            "en": "Crjagge fruits perfectly phenocopy Crjag; F1 plants from a Crjag × Crjagge cross show no genetic complementation."
+          },
+          "function": {
+            "zh": "独立的CrJAG突变等位基因验证了CrJAG对果实发育的遗传作用；CrJAG-GFP互补可恢复Crjag果实缺陷。",
+            "en": "An independent CrJAG mutant allele provides genetic validation of its role in fruit development; CrJAG-GFP complementation rescues Crjag fruit defects."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / Genetic validation of CrJAG",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig2",
+            "label": "Fig. 2"
+          }
+        },
+        {
+          "gene": "CrJAG",
+          "gene_id": "Carub.0002s1499",
+          "species": "Capsella rubella",
+          "allele": "pCrJAG:GUS",
+          "type": "expression",
+          "expression": {
+            "zh": "GUS报告分析显示，CrJAG在子房的表达从阶段8可检测到，随后增强；阶段12–13在侧部果瓣区域达到最高，阶段14后逐渐下降；阶段12–14果瓣边缘也有强表达。",
+            "en": "GUS reporter analysis detected CrJAG expression in the ovary from stage 8; it increased to a maximum in lateral valve regions at stages 12–13, declined after stage 14, and was also strong in valve margins during stages 12–14."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG is dynamically expressed during fruit development",
+            "kind": "open_text"
+          },
+          "id_source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / Genetic validation of CrJAG"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig2",
+            "label": "Fig. 2"
+          }
+        },
+        {
+          "gene": "CrMSI2",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "Crmsi2; Crmsi2;Crmsi3",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "Crmsi2单突变体及Crmsi2;Crmsi3双突变体均未显示可检测的果实缺陷。",
+            "en": "Neither the Crmsi2 single mutant nor the Crmsi2;Crmsi3 double mutant showed detectable fruit defects."
+          },
+          "function": {
+            "zh": "CrMSI2与CrJAG发生相互作用；CrJAG DNA结合域-CrMSI2融合蛋白可互补Crjag果实缺陷。",
+            "en": "CrMSI2 interacts with CrJAG; a CrJAG DNA-binding-domain–CrMSI2 fusion rescues Crjag fruit defects."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig4",
+            "label": "Fig. 4"
+          }
+        },
+        {
+          "gene": "CrMSI2",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "pCrMSI2:GUS",
+          "type": "expression",
+          "expression": {
+            "zh": "GUS报告分析显示，CrMSI2在发育中的果瓣有强表达。",
+            "en": "GUS reporter analysis showed strong CrMSI2 expression in developing valves."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig4",
+            "label": "Fig. 4"
+          }
+        },
+        {
+          "gene": "CrMSI2",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "pCrJAG:DBD-CrMSI2:GFP",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "该融合构建体有效挽救Crjag果实缺陷。",
+            "en": "The fusion construct effectively rescues Crjag fruit defects."
+          },
+          "function": {
+            "zh": "CrJAG DNA结合域-CrMSI2融合蛋白在Crjag背景中恢复CrAUR2表达，并挽救果实形状缺陷。",
+            "en": "The CrJAG DNA-binding-domain–CrMSI2 fusion restores CrAUR2 expression and rescues fruit-shape defects in the Crjag background."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig4",
+            "label": "Fig. 4"
+          }
+        },
+        {
+          "gene": "CrMSI3",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "Crmsi3; Crmsi2;Crmsi3",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "Crmsi3单突变体及Crmsi2;Crmsi3双突变体均未显示可检测的果实缺陷。",
+            "en": "Neither the Crmsi3 single mutant nor the Crmsi2;Crmsi3 double mutant showed detectable fruit defects."
+          },
+          "function": {
+            "zh": "CrMSI3与CrJAG发生相互作用；CrJAG DNA结合域-CrMSI3融合蛋白可互补Crjag果实缺陷。",
+            "en": "CrMSI3 interacts with CrJAG; a CrJAG DNA-binding-domain–CrMSI3 fusion rescues Crjag fruit defects."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig4",
+            "label": "Fig. 4"
+          }
+        },
+        {
+          "gene": "CrMSI3",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "pCrMSI3:GUS",
+          "type": "expression",
+          "expression": {
+            "zh": "GUS报告分析显示，CrMSI3在发育中的果瓣有强表达。",
+            "en": "GUS reporter analysis showed strong CrMSI3 expression in developing valves."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig4",
+            "label": "Fig. 4"
+          }
+        },
+        {
+          "gene": "CrMSI3",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "pCrJAG:DBD-CrMSI3:GFP",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "该融合构建体有效挽救Crjag果实缺陷。",
+            "en": "The fusion construct effectively rescues Crjag fruit defects."
+          },
+          "function": {
+            "zh": "CrJAG DNA结合域-CrMSI3融合蛋白在Crjag背景中恢复CrAUR2表达，并挽救果实形状缺陷。",
+            "en": "The CrJAG DNA-binding-domain–CrMSI3 fusion restores CrAUR2 expression and rescues fruit-shape defects in the Crjag background."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig4",
+            "label": "Fig. 4"
+          }
+        },
+        {
+          "gene": "CrMSI4",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "pCrMSI4:GUS",
+          "type": "expression",
+          "expression": {
+            "zh": "GUS报告分析显示，CrMSI4启动子在果瓣中的活性较弱。",
+            "en": "GUS reporter analysis showed weak CrMSI4 promoter activity in valves."
+          },
+          "phenotype": null,
+          "function": {
+            "zh": "CrMSI4与CrJAG的相互作用在研究中得到报告。",
+            "en": "CrMSI4 was reported to interact with CrJAG."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CrMSI1",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "CrMSI1",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "酵母双杂交检测中，CrMSI1与CrJAG仅显示弱相互作用。",
+            "en": "In the yeast two-hybrid assay, CrMSI1 showed only weak interaction with CrJAG."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CrMSI5",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "CrMSI5",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "酵母双杂交检测中未检测到CrMSI5与CrJAG的相互作用。",
+            "en": "No interaction between CrMSI5 and CrJAG was detected in the yeast two-hybrid assay."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / CrJAG interacts with histone chaperones to regulate fruit development",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CrAUR2",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "pCrAUR2:GUS; Crjag",
+          "type": "expression",
+          "expression": {
+            "zh": "pCrAUR2:GUS报告显示发育中果瓣有强表达；该果瓣表达在Crjag果实中几乎消失。",
+            "en": "The pCrAUR2:GUS reporter showed strong expression in developing valves; this valve expression was almost abolished in Crjag fruits."
+          },
+          "phenotype": null,
+          "function": {
+            "zh": "CrAUR2是CrJAG靶基因；研究报告其果瓣表达需要CrJAG维持。",
+            "en": "CrAUR2 is a CrJAG target; the study reports that its valve expression requires CrJAG for maintenance."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / The CrJAG–CrMSI2/3 complex governs fruit shape determination by sustaining the expression of CrAUR2",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig5",
+            "label": "Fig. 5"
+          }
+        },
+        {
+          "gene": "CrAUR2",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "Crjag;pCrJAG:DBD-CrMSI2:GFP; Crjag;pCrJAG:DBD-CrMSI3:GFP; Crjag;pCrJAG:DBD:GFP",
+          "type": "expression",
+          "expression": {
+            "zh": "RNA-seq的FPKM分析显示，CrAUR2表达在Crjag;pCrJAG:DBD-CrMSI2:GFP和Crjag;pCrJAG:DBD-CrMSI3:GFP果实中恢复，而在Crjag;pCrJAG:DBD:GFP中未恢复。",
+            "en": "RNA-seq FPKM analysis showed that CrAUR2 expression was restored in Crjag;pCrJAG:DBD-CrMSI2:GFP and Crjag;pCrJAG:DBD-CrMSI3:GFP fruits, but not in Crjag;pCrJAG:DBD:GFP."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / The CrJAG–CrMSI2/3 complex governs fruit shape determination by sustaining the expression of CrAUR2",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/#Fig5",
+            "label": "Fig. 5"
+          }
+        },
+        {
+          "gene": "CrAUR2",
+          "gene_id": "",
+          "species": "Capsella rubella",
+          "allele": "Aurora Kinase Inhibitor II treatment; CrWT and Crjag",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": {
+            "zh": "抑制剂处理CrWT阶段12果实主要抑制心形果实发育，并增加果瓣组织的4C核和内复制指数；Crjag果实对该处理无响应。",
+            "en": "Inhibitor treatment predominantly suppressed heart-shaped fruit development in stage-12 CrWT fruits and increased 4C nuclei and endoreduplication index in valve tissue; Crjag fruits did not respond."
+          },
+          "function": {
+            "zh": "研究以Aurora激酶抑制剂处理评估果实发育中的Aurora激酶活性；该处理结果与CrAUR2相关，但不是CrAUR2突变体表型。",
+            "en": "The study used an Aurora kinase inhibitor to assess kinase activity during fruit development; this treatment result is associated with CrAUR2 but is not a CrAUR2 mutant phenotype."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434561/",
+            "label": "Results and Discussion / The CrJAG–CrMSI2/3 complex governs fruit shape determination by sustaining the expression of CrAUR2",
+            "kind": "open_text"
+          }
+        }
+      ],
+      "reviewed_parts": 2,
+      "total_parts": 2,
+      "checked_on": "2026-12-25"
     }
   },
   {
@@ -2899,7 +3281,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:45.371400+00:00",
+      "checked_at": "2026-12-25T11:10:31.617059+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.07.22.740070",
       "update_check": "completed"
     },
@@ -2907,7 +3289,7 @@
     "priority": "全文精读",
     "reading": "重点看 motif 组合、方向与核小体尺度间距的解释方法。",
     "relevance": "可在 distal ACR、H3K27ac 富集 ACR 和成熟网络靶区中分析 motif pair。",
-    "revision": 1,
+    "revision": 2,
     "sections": [
       {
         "kind": "reported",
@@ -2988,16 +3370,16 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.461969+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2026-12-25T11:09:51.267237+00:00",
+      "source_updated_at": "2026-12-25T07:10:31.123549",
       "id": "https://openalex.org/W7170093169",
       "doi": "10.64898/2026.07.22.740070",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "referenced_works_count": 51,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 1
+          "cited_by_count": 2
         }
       ],
       "authors": [
@@ -3059,6 +3441,14 @@
       "oa_url": "https://doi.org/10.64898/2026.07.22.740070",
       "pdf_url": null,
       "is_retracted": false
+    },
+    "gene_evidence": {
+      "status": "unavailable",
+      "scope": "abstract",
+      "rows": [],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
     }
   },
   {
@@ -3127,7 +3517,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:45.477323+00:00",
+      "checked_at": "2026-12-25T11:10:34.208578+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.07.15.738754",
       "update_check": "completed"
     },
@@ -3135,7 +3525,7 @@
     "priority": "快速浏览",
     "reading": "关注核提取、文库结构、每核 reads、TSS enrichment 与 RNA 检出量。",
     "relevance": "对果皮和胎座的复杂细胞组成有吸引力，可减少分开测量后计算匹配的不确定性。",
-    "revision": 1,
+    "revision": 2,
     "sections": [
       {
         "kind": "reported",
@@ -3216,7 +3606,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.526657+00:00",
+      "checked_at": "2026-12-25T11:09:51.399944+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7169856371",
       "doi": "10.64898/2026.07.15.738754",
@@ -3252,6 +3642,14 @@
       "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/21/2026.07.15.738754.full.pdf",
       "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/21/2026.07.15.738754.full.pdf",
       "is_retracted": false
+    },
+    "gene_evidence": {
+      "status": "unavailable",
+      "scope": "abstract",
+      "rows": [],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
     }
   },
   {
@@ -3367,7 +3765,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:46.689189+00:00",
+      "checked_at": "2026-12-25T11:10:36.710538+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.07.09.737558",
       "update_check": "completed"
     },
@@ -3456,8 +3854,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.602056+00:00",
-      "source_updated_at": "2026-12-10T08:27:13.731797",
+      "checked_at": "2026-12-25T11:09:51.592508+00:00",
+      "source_updated_at": "2026-12-24T06:58:32.768515",
       "id": "https://openalex.org/W7167934589",
       "doi": "10.64898/2026.07.09.737558",
       "cited_by_count": 0,
@@ -3520,7 +3918,7 @@
           "orcid": "https://orcid.org/0000-0002-9156-8763"
         },
         {
-          "name": "Dong He Xu",
+          "name": "Dong Xu",
           "url": "https://openalex.org/A5082428303",
           "orcid": "https://orcid.org/0000-0002-4809-0514"
         },
@@ -3535,7 +3933,7 @@
           "orcid": "https://orcid.org/0000-0002-9105-6266"
         },
         {
-          "name": "Laura Elizabeth Bartley",
+          "name": "Laura Bartley",
           "url": "https://openalex.org/A5038022178",
           "orcid": "https://orcid.org/0000-0001-8610-7551"
         }
@@ -3702,13 +4100,18 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.673955+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:51.708083+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7170598721",
       "doi": "10.3390/plants15152266",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 61,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
           "name": "Tong Mao Zhao",
@@ -3815,7 +4218,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:46.914503+00:00",
+      "checked_at": "2026-12-25T11:10:38.562228+00:00",
       "source_url": "https://api.crossref.org/works/10.3390%2Fplants15152266",
       "update_check": "completed"
     },
@@ -3980,7 +4383,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.759173+00:00",
+      "checked_at": "2026-12-25T11:09:51.835057+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7212121768",
       "doi": "10.1007/s00299-026-03965-9",
@@ -4090,7 +4493,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:47.226758+00:00",
+      "checked_at": "2026-12-25T11:10:45.254504+00:00",
       "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-03965-9",
       "update_check": "completed"
     },
@@ -4210,8 +4613,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.826550+00:00",
-      "source_updated_at": "2026-11-29T10:15:13.290424",
+      "checked_at": "2026-12-25T11:09:51.946309+00:00",
+      "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7204174654",
       "doi": "10.1016/j.plaphy.2026.111692",
       "cited_by_count": 0,
@@ -4267,7 +4670,7 @@
         }
       ],
       "is_oa": true,
-      "oa_status": "hybrid",
+      "oa_status": "gold",
       "oa_url": "https://www.sciencedirect.com/science/article/pii/S0981942826006789/pdf",
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0981942826006789/pdf",
       "is_retracted": false
@@ -4310,7 +4713,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:48.415816+00:00",
+      "checked_at": "2026-12-25T11:10:49.633195+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.plaphy.2026.111692",
       "update_check": "completed"
     },
@@ -4432,8 +4835,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.888629+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:52.091609+00:00",
+      "source_updated_at": "2026-12-12T07:42:16.572039",
       "id": "https://openalex.org/W7203636572",
       "doi": "10.3390/plants15162475",
       "cited_by_count": 0,
@@ -4504,7 +4907,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:49.832888+00:00",
+      "checked_at": "2026-12-25T11:10:52.305245+00:00",
       "source_url": "https://api.crossref.org/works/10.3390%2Fplants15162475",
       "update_check": "completed"
     },
@@ -4628,8 +5031,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:49.956093+00:00",
-      "source_updated_at": "2026-11-25T09:40:18.809321",
+      "checked_at": "2026-12-25T11:09:52.203273+00:00",
+      "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7203840859",
       "doi": "10.1111/pce.70807",
       "cited_by_count": 1,
@@ -4742,7 +5145,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:09.730536+00:00",
+      "checked_at": "2026-12-25T11:10:54.835163+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70807",
       "update_check": "completed"
     },
@@ -4864,16 +5267,21 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.013619+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:52.323308+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7204155339",
       "doi": "10.3389/fpls.2026.1916999",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 78,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
-          "name": "N. Bharathy",
+          "name": "Nagarajan Bharathy",
           "url": "https://openalex.org/A5055214742",
           "orcid": "https://orcid.org/0000-0002-0635-303X"
         },
@@ -4916,9 +5324,20 @@
         "type": "journal-article"
       },
       "differences": [],
-      "relations": [],
+      "relations": [
+        {
+          "type": "has-part",
+          "id": "https://doi.org/10.3389/fpls.2026.1916999.s001",
+          "url": "https://doi.org/https://doi.org/10.3389/fpls.2026.1916999.s001"
+        },
+        {
+          "type": "has-part",
+          "id": "https://doi.org/10.3389/fpls.2026.1916999.s002",
+          "url": "https://doi.org/https://doi.org/10.3389/fpls.2026.1916999.s002"
+        }
+      ],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:51.063980+00:00",
+      "checked_at": "2026-12-25T11:11:00.189773+00:00",
       "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.1916999",
       "update_check": "completed"
     },
@@ -5041,16 +5460,16 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.084383+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:52.485496+00:00",
+      "source_updated_at": "2026-12-25T07:10:31.123549",
       "id": "https://openalex.org/W7208793033",
       "doi": "10.3390/plants15172715",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "referenced_works_count": 225,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 1
+          "cited_by_count": 2
         }
       ],
       "authors": [
@@ -5244,7 +5663,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:51.354811+00:00",
+      "checked_at": "2026-12-25T11:11:02.761392+00:00",
       "source_url": "https://api.crossref.org/works/10.3390%2Fplants15172715",
       "update_check": "completed"
     },
@@ -5365,13 +5784,18 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.163491+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:52.689236+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7204491876",
       "doi": "10.3390/plants15172620",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 94,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
           "name": "Daise Feitoza da Rocha",
@@ -5560,7 +5984,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:51.487029+00:00",
+      "checked_at": "2026-12-25T11:11:04.859974+00:00",
       "source_url": "https://api.crossref.org/works/10.3390%2Fplants15172620",
       "update_check": "completed"
     },
@@ -5684,7 +6108,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.229860+00:00",
+      "checked_at": "2026-12-25T11:09:52.905115+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7206191766",
       "doi": "10.1007/s00299-026-03960-0",
@@ -5762,7 +6186,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:52.618094+00:00",
+      "checked_at": "2026-12-25T11:11:09.320175+00:00",
       "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-03960-0",
       "update_check": "completed"
     },
@@ -5891,7 +6315,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.295107+00:00",
+      "checked_at": "2026-12-25T11:09:53.024104+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7213498349",
       "doi": "10.64898/2026.09.15.751767",
@@ -5964,7 +6388,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:52.801977+00:00",
+      "checked_at": "2026-12-25T11:11:13.807655+00:00",
       "source_url": "https://api.crossref.org/works/10.64898%2F2026.09.15.751767",
       "update_check": "completed",
       "history": [
@@ -6103,7 +6527,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.435330+00:00",
+      "checked_at": "2026-12-25T11:09:53.162940+00:00",
       "source_updated_at": "2026-11-30T10:53:49.223530",
       "id": "https://openalex.org/W7214329449",
       "doi": "10.21203/rs.3.rs-10699801/v1",
@@ -6284,7 +6708,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:54.177458+00:00",
+      "checked_at": "2026-12-25T11:11:15.744545+00:00",
       "source_url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-10699801%2Fv1",
       "update_check": "completed"
     },
@@ -6396,7 +6820,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.496543+00:00",
+      "checked_at": "2026-12-25T11:09:53.320150+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W7214014298",
       "doi": "10.3390/cimb48090965",
@@ -6528,7 +6952,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:54.258454+00:00",
+      "checked_at": "2026-12-25T11:11:19.346725+00:00",
       "source_url": "https://api.crossref.org/works/10.3390%2Fcimb48090965",
       "update_check": "completed"
     },
@@ -6738,7 +7162,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.557282+00:00",
+      "checked_at": "2026-12-25T11:09:53.465574+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7214210840",
       "doi": "10.1007/s00299-026-03981-9",
@@ -6865,7 +7289,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:55.589346+00:00",
+      "checked_at": "2026-12-25T11:11:21.562056+00:00",
       "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-03981-9",
       "update_check": "completed"
     },
@@ -6977,8 +7401,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.619602+00:00",
-      "source_updated_at": "2026-12-09T08:50:49.936800",
+      "checked_at": "2026-12-25T11:09:53.695749+00:00",
+      "source_updated_at": "2026-12-24T06:58:32.768515",
       "id": "https://openalex.org/W7214038376",
       "doi": "10.1007/s00425-026-05169-7",
       "cited_by_count": 0,
@@ -7002,7 +7426,7 @@
         },
         {
           "name": "Peng Wang",
-          "url": "https://openalex.org/A5159583280",
+          "url": "https://openalex.org/A5148928397",
           "orcid": null
         },
         {
@@ -7063,7 +7487,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:56.706423+00:00",
+      "checked_at": "2026-12-25T11:11:26.413161+00:00",
       "source_url": "https://api.crossref.org/works/10.1007%2Fs00425-026-05169-7",
       "update_check": "completed"
     },
@@ -7175,7 +7599,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.677844+00:00",
+      "checked_at": "2026-12-25T11:09:53.801366+00:00",
       "source_updated_at": "2026-11-29T10:15:13.290424",
       "id": "https://openalex.org/W7167547493",
       "doi": "10.1039/d6np00009f",
@@ -7304,7 +7728,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:57.827434+00:00",
+      "checked_at": "2026-12-25T11:11:28.983235+00:00",
       "source_url": "https://api.crossref.org/works/10.1039%2Fd6np00009f",
       "update_check": "completed"
     },
@@ -7416,7 +7840,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.754406+00:00",
+      "checked_at": "2026-12-25T11:09:53.917042+00:00",
       "source_updated_at": "2026-12-01T09:48:08.866793",
       "id": "https://openalex.org/W7214073317",
       "doi": "10.1093/plcell/koag298",
@@ -7493,7 +7917,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:58.057806+00:00",
+      "checked_at": "2026-12-25T11:11:33.059504+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag298",
       "update_check": "completed"
     },
@@ -7605,7 +8029,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.833905+00:00",
+      "checked_at": "2026-12-25T11:09:54.059771+00:00",
       "source_updated_at": "2026-11-29T10:15:13.290424",
       "id": "https://openalex.org/W7160068250",
       "doi": "10.1093/hr/uhag181",
@@ -7778,7 +8202,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:59.591141+00:00",
+      "checked_at": "2026-12-25T11:11:36.401618+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fhr%2Fuhag181",
       "update_check": "completed"
     },
@@ -7890,7 +8314,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.928544+00:00",
+      "checked_at": "2026-12-25T11:09:54.237147+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W7213536178",
       "doi": "10.1111/tpj.71129",
@@ -8003,7 +8427,7 @@
       ],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:59.758272+00:00",
+      "checked_at": "2026-12-25T11:11:40.163109+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Ftpj.71129",
       "update_check": "completed"
     },
@@ -8115,7 +8539,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:50.990251+00:00",
+      "checked_at": "2026-12-25T11:09:54.356603+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7218709698",
       "doi": "10.1007/s00299-026-04002-5",
@@ -8225,7 +8649,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:56:59.878185+00:00",
+      "checked_at": "2026-12-25T11:11:43.642951+00:00",
       "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-04002-5",
       "update_check": "completed"
     },
@@ -8337,8 +8761,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:51.062238+00:00",
-      "source_updated_at": "2026-11-29T10:15:13.290424",
+      "checked_at": "2026-12-25T11:09:54.488854+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7214434271",
       "doi": "10.1016/j.plantsci.2026.113473",
       "cited_by_count": 0,
@@ -8393,7 +8817,7 @@
         {
           "name": "Li Lin",
           "url": "https://openalex.org/A5126728614",
-          "orcid": "https://orcid.org/0000-0003-3219-6020"
+          "orcid": null
         }
       ],
       "institutions": [
@@ -8468,7 +8892,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:00.961962+00:00",
+      "checked_at": "2026-12-25T11:11:47.835569+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.plantsci.2026.113473",
       "update_check": "completed"
     },
@@ -8580,8 +9004,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:51.138674+00:00",
-      "source_updated_at": "2026-12-02T15:51:56.393564",
+      "checked_at": "2026-12-25T11:09:54.601628+00:00",
+      "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7223101067",
       "doi": "10.1111/pce.70978",
       "cited_by_count": 0,
@@ -8693,7 +9117,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:01.049401+00:00",
+      "checked_at": "2026-12-25T11:11:49.947041+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70978",
       "update_check": "completed"
     },
@@ -8805,7 +9229,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.231430+00:00",
+      "checked_at": "2026-12-25T11:09:54.740624+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7144122856",
       "doi": "10.1007/s00299-026-04024-z",
@@ -8870,7 +9294,7 @@
         }
       ],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:11.411101+00:00",
+      "checked_at": "2026-12-25T11:11:52.321641+00:00",
       "source_url": "https://api.crossref.org/works/10.1007%2Fs00299-026-04024-z",
       "update_check": "completed"
     },
@@ -8982,8 +9406,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.298978+00:00",
-      "source_updated_at": "2026-12-02T15:51:56.393564",
+      "checked_at": "2026-12-25T11:09:54.850595+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7221824106",
       "doi": "10.1111/pce.70979",
       "cited_by_count": 0,
@@ -9054,7 +9478,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:13.266115+00:00",
+      "checked_at": "2026-12-25T11:11:54.258933+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fpce.70979",
       "update_check": "completed"
     },
@@ -9165,7 +9589,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.369089+00:00",
+      "checked_at": "2026-12-25T11:09:54.977823+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7221616358",
       "doi": "10.1093/jxb/erag512",
@@ -9273,7 +9697,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:03.307542+00:00",
+      "checked_at": "2026-12-25T11:11:56.072763+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fjxb%2Ferag512",
       "update_check": "completed",
       "history": [
@@ -9432,7 +9856,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.447203+00:00",
+      "checked_at": "2026-12-25T11:09:55.094443+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7221028613",
       "doi": "10.1111/pbi.70761",
@@ -9663,7 +10087,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:03.648058+00:00",
+      "checked_at": "2026-12-25T11:11:58.030655+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fpbi.70761",
       "update_check": "completed"
     },
@@ -9774,7 +10198,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.509147+00:00",
+      "checked_at": "2026-12-25T11:09:55.250954+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7223372600",
       "doi": "10.1007/s00122-026-05413-4",
@@ -9873,7 +10297,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:03.907298+00:00",
+      "checked_at": "2026-12-25T11:12:02.240845+00:00",
       "source_url": "https://api.crossref.org/works/10.1007%2Fs00122-026-05413-4",
       "update_check": "completed"
     },
@@ -9984,8 +10408,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.591135+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:55.360417+00:00",
+      "source_updated_at": "2026-12-18T07:30:05.520858",
       "id": "https://openalex.org/W7223443370",
       "doi": "10.1016/j.plantsci.2026.113544",
       "cited_by_count": 0,
@@ -10088,7 +10512,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:04.978066+00:00",
+      "checked_at": "2026-12-25T11:12:10.471698+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.plantsci.2026.113544",
       "update_check": "completed"
     },
@@ -10200,8 +10624,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.656475+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2026-12-25T11:09:55.467027+00:00",
+      "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7224251713",
       "doi": "10.1111/nph.71672",
       "cited_by_count": 0,
@@ -10364,7 +10788,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:05.049279+00:00",
+      "checked_at": "2026-12-25T11:12:12.611100+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fnph.71672",
       "update_check": "completed"
     },
@@ -10476,7 +10900,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.737987+00:00",
+      "checked_at": "2026-12-25T11:09:55.670540+00:00",
       "source_updated_at": "2026-11-20T13:11:24.684918",
       "id": "https://openalex.org/W7225040716",
       "doi": "10.1002/advs.78518",
@@ -10648,7 +11072,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:06.150400+00:00",
+      "checked_at": "2026-12-25T11:12:15.606506+00:00",
       "source_url": "https://api.crossref.org/works/10.1002%2Fadvs.78518",
       "update_check": "completed"
     },
@@ -10760,8 +11184,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.813134+00:00",
-      "source_updated_at": "2026-12-09T08:50:49.936800",
+      "checked_at": "2026-12-25T11:09:55.823293+00:00",
+      "source_updated_at": "2026-12-24T06:58:32.768515",
       "id": "https://openalex.org/W7224134878",
       "doi": "10.1111/pbi.70782",
       "cited_by_count": 0,
@@ -10774,9 +11198,9 @@
           "orcid": "https://orcid.org/0009-0006-2727-0862"
         },
         {
-          "name": "Ying Huang",
-          "url": "https://openalex.org/A5101467264",
-          "orcid": "https://orcid.org/0000-0002-4627-1661"
+          "name": "Yixuan Huang",
+          "url": "https://openalex.org/A5170597960",
+          "orcid": null
         },
         {
           "name": "Huaiqi Miao",
@@ -10873,7 +11297,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:06.304450+00:00",
+      "checked_at": "2026-12-25T11:12:18.879137+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fpbi.70782",
       "update_check": "completed"
     },
@@ -10985,13 +11409,18 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.877229+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:55.946103+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7224757714",
       "doi": "10.1016/j.xplc.2026.102165",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 165,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
           "name": "Mirza Muhammad Ahad Baig",
@@ -11059,9 +11488,9 @@
           "orcid": null
         },
         {
-          "name": "成真 梁",
-          "url": "https://openalex.org/A5098076948",
-          "orcid": null
+          "name": "Chengzhen Liang",
+          "url": "https://openalex.org/A5033542000",
+          "orcid": "https://orcid.org/0000-0001-5385-2360"
         }
       ],
       "institutions": [
@@ -11167,7 +11596,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:07.667007+00:00",
+      "checked_at": "2026-12-25T11:12:23.015421+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.xplc.2026.102165",
       "update_check": "completed",
       "history": [
@@ -11350,8 +11779,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:52.941772+00:00",
-      "source_updated_at": "2026-12-04T08:57:22.847569",
+      "checked_at": "2026-12-25T11:09:56.068467+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7225702329",
       "doi": "10.1111/pce.71044",
       "cited_by_count": 0,
@@ -11496,7 +11925,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:08.742620+00:00",
+      "checked_at": "2026-12-25T11:12:27.243340+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fpce.71044",
       "update_check": "completed"
     },
@@ -11608,8 +12037,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.001887+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:56.183699+00:00",
+      "source_updated_at": "2026-12-12T07:42:16.572039",
       "id": "https://openalex.org/W7223180826",
       "doi": "10.3389/fpls.2026.1926954",
       "cited_by_count": 0,
@@ -11749,7 +12178,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:08.824084+00:00",
+      "checked_at": "2026-12-25T11:12:30.679831+00:00",
       "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.1926954",
       "update_check": "completed"
     },
@@ -11922,8 +12351,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.058058+00:00",
-      "source_updated_at": "2026-12-10T08:27:13.731797",
+      "checked_at": "2026-12-25T11:09:56.293463+00:00",
+      "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7222933457",
       "doi": "10.1016/j.plaphy.2026.111851",
       "cited_by_count": 0,
@@ -12009,7 +12438,7 @@
         }
       ],
       "is_oa": true,
-      "oa_status": "hybrid",
+      "oa_status": "gold",
       "oa_url": "https://doi.org/10.1016/j.plaphy.2026.111851",
       "pdf_url": null,
       "is_retracted": false
@@ -12076,7 +12505,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:10.047302+00:00",
+      "checked_at": "2026-12-25T11:12:35.724956+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.plaphy.2026.111851",
       "update_check": "completed"
     },
@@ -12188,8 +12617,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.127746+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:56.465116+00:00",
+      "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7223153727",
       "doi": "10.3389/fgeed.2026.1927877",
       "cited_by_count": 0,
@@ -12227,7 +12656,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:14.910291+00:00",
+      "checked_at": "2026-12-25T11:12:40.162645+00:00",
       "source_url": "https://api.crossref.org/works/10.3389%2Ffgeed.2026.1927877",
       "update_check": "completed"
     },
@@ -12339,8 +12768,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.216919+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:56.576395+00:00",
+      "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7223016123",
       "doi": "10.3389/fpls.2026.1945830",
       "cited_by_count": 0,
@@ -12434,7 +12863,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:12.267868+00:00",
+      "checked_at": "2026-12-25T11:12:44.259905+00:00",
       "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.1945830",
       "update_check": "completed"
     },
@@ -12546,8 +12975,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.305072+00:00",
-      "source_updated_at": "2026-11-30T10:53:49.223530",
+      "checked_at": "2026-12-25T11:09:56.794459+00:00",
+      "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7234570746",
       "doi": "10.1016/j.plaphy.2026.111974",
       "cited_by_count": 0,
@@ -12578,9 +13007,9 @@
         }
       ],
       "is_oa": true,
-      "oa_status": "hybrid",
-      "oa_url": "https://doi.org/10.1016/j.plaphy.2026.111974",
-      "pdf_url": null,
+      "oa_status": "gold",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0981942826009605/pdf",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0981942826009605/pdf",
       "is_retracted": false
     },
     "metadata": {
@@ -12605,7 +13034,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:12.319244+00:00",
+      "checked_at": "2026-12-25T11:12:46.830215+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.plaphy.2026.111974",
       "update_check": "completed"
     },
@@ -12717,7 +13146,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.381131+00:00",
+      "checked_at": "2026-12-25T11:09:56.929072+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W4416589464",
       "doi": "10.1038/s42003-026-11289-3",
@@ -12927,7 +13356,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:12.396821+00:00",
+      "checked_at": "2026-12-25T11:12:49.408047+00:00",
       "source_url": "https://api.crossref.org/works/10.1038%2Fs42003-026-11289-3",
       "update_check": "completed"
     },
@@ -13040,12 +13469,12 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.446780+00:00",
-      "source_updated_at": "2026-11-20T13:11:24.684918",
+      "checked_at": "2026-12-25T11:09:57.056685+00:00",
+      "source_updated_at": "2026-12-25T07:10:31.123549",
       "id": "https://openalex.org/W7225328522",
       "doi": "10.1093/plphys/kiag823",
       "cited_by_count": 0,
-      "referenced_works_count": 0,
+      "referenced_works_count": 62,
       "counts_by_year": [],
       "authors": [
         {
@@ -13115,7 +13544,7 @@
     "metadata": {
       "status": "matched",
       "bibliography": {
-        "title": "An Anther-Specific Sugar Transporter\n                    SlSTP9\n                    Is Modulated by SlDof12 to Regulate Anther Elongation and Reproductive Success in Tomato",
+        "title": "An anther-specific sugar transporter\n                    SlSTP9\n                    is modulated by SlDof12 to regulate anther elongation and reproductive success in tomato",
         "doi": "10.1093/plphys/kiag823",
         "journal": "Plant Physiology",
         "date": "2026-11-05",
@@ -13162,9 +13591,60 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:13.485479+00:00",
+      "checked_at": "2026-12-25T11:12:51.205798+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fplphys%2Fkiag823",
-      "update_check": "completed"
+      "update_check": "completed",
+      "history": [
+        {
+          "at": "2026-12-12T05:57:13.485479+00:00",
+          "status": "matched",
+          "bibliography": {
+            "title": "An Anther-Specific Sugar Transporter\n                    SlSTP9\n                    Is Modulated by SlDof12 to Regulate Anther Elongation and Reproductive Success in Tomato",
+            "doi": "10.1093/plphys/kiag823",
+            "journal": "Plant Physiology",
+            "date": "2026-11-05",
+            "authors": [
+              {
+                "family": "Wang",
+                "given": "Xingyi"
+              },
+              {
+                "family": "Li",
+                "given": "Shihui"
+              },
+              {
+                "family": "Liu",
+                "given": "Zijian"
+              },
+              {
+                "family": "Liang",
+                "given": "Meiting"
+              },
+              {
+                "family": "Tang",
+                "given": "Yuxi"
+              },
+              {
+                "family": "Li",
+                "given": "Xin"
+              },
+              {
+                "family": "Gao",
+                "given": "Lihong"
+              },
+              {
+                "family": "Tian",
+                "given": "Yongqiang"
+              },
+              {
+                "family": "Ma",
+                "given": "Si"
+              }
+            ],
+            "type": "journal-article"
+          }
+        }
+      ]
     },
     "issues": [
       "2026-11-20"
@@ -13274,7 +13754,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.514733+00:00",
+      "checked_at": "2026-12-25T11:09:57.216588+00:00",
       "source_updated_at": "2026-11-24T14:10:38.155754",
       "id": "https://openalex.org/W7237365182",
       "doi": "10.1093/plcell/koag364",
@@ -13382,7 +13862,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:16.468585+00:00",
+      "checked_at": "2026-12-25T11:12:53.823784+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag364",
       "update_check": "completed"
     },
@@ -13494,8 +13974,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.592110+00:00",
-      "source_updated_at": "2026-11-26T09:34:50.682384",
+      "checked_at": "2026-12-25T11:09:57.333339+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7238797936",
       "doi": "10.21203/rs.3.rs-11317447/v1",
       "cited_by_count": 0,
@@ -13529,12 +14009,12 @@
         },
         {
           "name": "Zhengguo Li",
-          "url": "https://openalex.org/A5100700920",
-          "orcid": "https://orcid.org/0000-0003-3178-5210"
+          "url": "https://openalex.org/A5100700918",
+          "orcid": "https://orcid.org/0000-0002-4643-9540"
         },
         {
           "name": "Qigao Guo",
-          "url": "https://openalex.org/A5163966344",
+          "url": "https://openalex.org/A5158523988",
           "orcid": null
         }
       ],
@@ -13598,7 +14078,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:14.620664+00:00",
+      "checked_at": "2026-12-25T11:12:57.058590+00:00",
       "source_url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-11317447%2Fv1",
       "update_check": "completed"
     },
@@ -13711,8 +14191,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.657561+00:00",
-      "source_updated_at": "2026-12-02T15:51:56.393564",
+      "checked_at": "2026-12-25T11:09:57.467649+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7171790036",
       "doi": "10.1093/jxb/erag385",
       "cited_by_count": 0,
@@ -13775,7 +14255,7 @@
           "orcid": "https://orcid.org/0000-0002-7191-4729"
         },
         {
-          "name": "Tsanko Gechev",
+          "name": "Tsanko S. Gechev",
           "url": "https://openalex.org/A5025838658",
           "orcid": "https://orcid.org/0000-0002-3328-0243"
         },
@@ -13894,7 +14374,7 @@
       ],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:14.738981+00:00",
+      "checked_at": "2026-12-25T11:12:59.438574+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fjxb%2Ferag385",
       "update_check": "completed"
     },
@@ -14006,8 +14486,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.741181+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:57.597187+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7225186094",
       "doi": "10.3389/fpls.2026.2003849",
       "cited_by_count": 0,
@@ -14027,7 +14507,7 @@
         {
           "name": "Lihu Wang",
           "url": "https://openalex.org/A5104297453",
-          "orcid": null
+          "orcid": "https://orcid.org/0009-0006-1243-297X"
         },
         {
           "name": "Minjuan Lin",
@@ -14097,7 +14577,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:15.838216+00:00",
+      "checked_at": "2026-12-25T11:13:01.545773+00:00",
       "source_url": "https://api.crossref.org/works/10.3389%2Ffpls.2026.2003849",
       "update_check": "completed"
     },
@@ -14210,8 +14690,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.898916+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2026-12-25T11:09:57.754346+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7237343630",
       "doi": "10.1093/plcell/koag367",
       "cited_by_count": 0,
@@ -14406,7 +14886,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:16.011950+00:00",
+      "checked_at": "2026-12-25T11:13:04.831819+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag367",
       "update_check": "completed"
     },
@@ -14518,8 +14998,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:53.963013+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:57.921257+00:00",
+      "source_updated_at": "2026-12-16T07:09:27.436939",
       "id": "https://openalex.org/W7235547879",
       "doi": "10.3389/fmicb.2026.1956208",
       "cited_by_count": 0,
@@ -14659,7 +15139,7 @@
         }
       ],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:17.164366+00:00",
+      "checked_at": "2026-12-25T11:13:07.581002+00:00",
       "source_url": "https://api.crossref.org/works/10.3389%2Ffmicb.2026.1956208",
       "update_check": "completed"
     },
@@ -14771,8 +15251,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:54.119122+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:58.048167+00:00",
+      "source_updated_at": "2026-12-19T07:32:56.254426",
       "id": "https://openalex.org/W7165899379",
       "doi": "10.3390/plants15223632",
       "cited_by_count": 0,
@@ -14849,8 +15329,8 @@
       ],
       "is_oa": true,
       "oa_status": "gold",
-      "oa_url": "https://doi.org/10.3390/plants15223632",
-      "pdf_url": null,
+      "oa_url": "https://www.mdpi.com/2223-7747/15/22/3632/pdf",
+      "pdf_url": "https://www.mdpi.com/2223-7747/15/22/3632/pdf",
       "is_retracted": false
     },
     "metadata": {
@@ -14899,7 +15379,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:17.256258+00:00",
+      "checked_at": "2026-12-25T11:13:12.321064+00:00",
       "source_url": "https://api.crossref.org/works/10.3390%2Fplants15223632",
       "update_check": "completed"
     },
@@ -15162,8 +15642,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:54.186933+00:00",
-      "source_updated_at": "2026-12-04T08:57:22.847569",
+      "checked_at": "2026-12-25T11:09:58.198237+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7080229062",
       "doi": "10.1111/pce.71094",
       "cited_by_count": 0,
@@ -15176,8 +15656,8 @@
           "orcid": "https://orcid.org/0000-0003-1905-3922"
         },
         {
-          "name": "Víctor Fernández Roces",
-          "url": "https://openalex.org/A5095106008",
+          "name": "Víctor Roces",
+          "url": "https://openalex.org/A5043284160",
           "orcid": "https://orcid.org/0000-0002-9441-3732"
         },
         {
@@ -15306,7 +15786,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:18.400860+00:00",
+      "checked_at": "2026-12-25T11:13:14.471164+00:00",
       "source_url": "https://api.crossref.org/works/10.1111%2Fpce.71094",
       "update_check": "completed"
     },
@@ -15504,7 +15984,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-17T04:35:57.988020+00:00",
+      "checked_at": "2026-12-25T11:09:58.317737+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W7201984573",
       "doi": "10.1093/pcp/pcag117",
@@ -15600,7 +16080,7 @@
       ],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:17.875285+00:00",
+      "checked_at": "2026-12-25T11:13:17.620307+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fpcp%2Fpcag117",
       "update_check": "completed"
     },
@@ -15717,8 +16197,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-17T04:35:58.203048+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2026-12-25T11:09:58.430699+00:00",
+      "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7233620268",
       "doi": "10.1016/j.foodres.2026.121198",
       "cited_by_count": 0,
@@ -15732,7 +16212,7 @@
         },
         {
           "name": "Ning Ji",
-          "url": "https://openalex.org/A5162138001",
+          "url": "https://openalex.org/A5153536203",
           "orcid": null
         },
         {
@@ -15854,7 +16334,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:19.519885+00:00",
+      "checked_at": "2026-12-25T11:13:20.248528+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.foodres.2026.121198",
       "update_check": "completed"
     },
@@ -15971,8 +16451,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-17T04:35:58.395232+00:00",
-      "source_updated_at": "2026-12-10T08:27:13.731797",
+      "checked_at": "2026-12-25T11:09:58.551091+00:00",
+      "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7233579698",
       "doi": "10.1016/j.foodres.2026.121211",
       "cited_by_count": 0,
@@ -16016,7 +16496,7 @@
         },
         {
           "name": "Yuan Cheng",
-          "url": "https://openalex.org/A5162133014",
+          "url": "https://openalex.org/A5137226403",
           "orcid": null
         },
         {
@@ -16107,7 +16587,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:21.142277+00:00",
+      "checked_at": "2026-12-25T11:13:22.740592+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.foodres.2026.121211",
       "update_check": "completed"
     },
@@ -16224,8 +16704,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:54.303293+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2026-12-25T11:09:58.696264+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7233545627",
       "doi": "10.1016/j.foodres.2026.121239",
       "cited_by_count": 0,
@@ -16264,7 +16744,7 @@
         },
         {
           "name": "Qiaomei Wang",
-          "url": "https://openalex.org/A5162149608",
+          "url": "https://openalex.org/A5161902770",
           "orcid": null
         }
       ],
@@ -16333,7 +16813,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:18.526101+00:00",
+      "checked_at": "2026-12-25T11:13:26.913396+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.foodres.2026.121239",
       "update_check": "completed"
     },
@@ -16449,8 +16929,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:54.377321+00:00",
-      "source_updated_at": "2026-12-10T08:27:13.731797",
+      "checked_at": "2026-12-25T11:09:58.809095+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W4408426124",
       "doi": "10.1093/gpbjnl/qzag113",
       "cited_by_count": 2,
@@ -16639,7 +17119,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-12T05:57:19.638544+00:00",
+      "checked_at": "2026-12-25T11:13:29.107719+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fgpbjnl%2Fqzag113",
       "update_check": "completed"
     },
@@ -16755,8 +17235,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-12T05:52:54.438486+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2026-12-25T11:09:58.951306+00:00",
+      "source_updated_at": "2026-12-18T07:30:05.520858",
       "id": "https://openalex.org/W7233542088",
       "doi": "10.1016/j.plantsci.2026.113596",
       "cited_by_count": 0,
@@ -16764,7 +17244,7 @@
       "counts_by_year": [],
       "authors": [
         {
-          "name": "Jyoti Chauhan",
+          "name": "Jyoti Bala Chauhan",
           "url": "https://openalex.org/A5009642161",
           "orcid": "https://orcid.org/0000-0002-7115-1709"
         },
@@ -16859,7 +17339,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-17T04:36:23.187980+00:00",
+      "checked_at": "2026-12-25T11:13:35.085303+00:00",
       "source_url": "https://api.crossref.org/works/10.1016%2Fj.plantsci.2026.113596",
       "update_check": "completed"
     },
@@ -17091,8 +17571,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-18T06:47:04.627500+00:00",
-      "source_updated_at": "2026-12-17T07:06:39.104651",
+      "checked_at": "2026-12-25T11:09:59.124168+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7251794118",
       "doi": "10.1093/hr/uhag531",
       "cited_by_count": 0,
@@ -17146,7 +17626,7 @@
         },
         {
           "name": "Junhong Zhang",
-          "url": "https://openalex.org/A5137052943",
+          "url": "https://openalex.org/A5100400218",
           "orcid": "https://orcid.org/0000-0001-8125-2397"
         },
         {
@@ -17241,7 +17721,7 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-18T06:47:05.421248+00:00",
+      "checked_at": "2026-12-25T11:13:37.333642+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fhr%2Fuhag531",
       "update_check": "completed"
     },
@@ -17411,8 +17891,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-18T06:47:04.885715+00:00",
-      "source_updated_at": "2026-12-10T08:27:13.731797",
+      "checked_at": "2026-12-25T11:09:59.244716+00:00",
+      "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7240101833",
       "doi": "10.1093/plphys/kiag884",
       "cited_by_count": 0,
@@ -17515,7 +17995,7 @@
       ],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-18T06:47:07.471111+00:00",
+      "checked_at": "2026-12-25T11:13:41.391206+00:00",
       "source_url": "https://api.crossref.org/works/10.1093%2Fplphys%2Fkiag884",
       "update_check": "completed"
     },
@@ -17661,7 +18141,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-18T06:47:05.143283+00:00",
+      "checked_at": "2026-12-25T11:09:59.373306+00:00",
       "source_updated_at": "2026-12-15T07:48:57.085620",
       "id": "https://openalex.org/W7242290302",
       "doi": "10.3390/plants15233802",
@@ -17760,12 +18240,1674 @@
       "differences": [],
       "relations": [],
       "updates": [],
-      "checked_at": "2026-12-18T06:47:09.128341+00:00",
+      "checked_at": "2026-12-25T11:13:43.686716+00:00",
       "source_url": "https://api.crossref.org/works/10.3390%2Fplants15233802",
       "update_check": "completed"
     },
     "issues": [
       "2026-12-18"
+    ],
+    "related_papers": []
+  },
+  {
+    "title": "SlERF.F4 acts as a repressor and activator to decouple fruit softening and phenylalanine-derived volatile formation in tomato.",
+    "date": "2026-12-23",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "kind": "期刊记录（审稿状态请核对原文）",
+    "url": "https://doi.org/10.1073/pnas.2617280123",
+    "priority": "全文精读",
+    "tags": [
+      "番茄",
+      "果实成熟",
+      "转录因子网络",
+      "组蛋白乙酰化",
+      "果实品质"
+    ],
+    "heading": "番茄SlERF.F4双向调节软化与香气相关通路，提示成熟品质可分开优化",
+    "sections": [
+      {
+        "label": "真正的新发现",
+        "text": "摘要报告SlERF.F4在番茄中兼具转录抑制与激活作用：抑制细胞壁降解相关基因，同时促进苯丙氨酸来源挥发物合成相关基因表达。研究据此提出软化与香气形成可以被解耦调节，但摘要没有给出辣椒中的验证。",
+        "kind": "reported"
+      },
+      {
+        "label": "机制或方法上的关键点",
+        "text": "转录组与ChIP-seq支持SlERF.F4直接调节两类基因；抑制支路涉及TPL4-HDT1复合体及H3K9Ac、H3K27Ac变化，激活支路与SlERF.F4的SDSS基序及SlMPK8介导的磷酸化相关。摘要未说明染色质标记变化是否为这些性状差异的唯一原因。",
+        "kind": "reported"
+      },
+      {
+        "label": "与你的辣椒研究关系",
+        "text": "研究给辣椒果实成熟TF网络提供了可检验的组织与通路假设：软化相关细胞壁基因和风味代谢基因可能受不同调控支路控制。研究启示是筛查辣椒成熟阶段的ERF候选因子及对应靶基因；辣椒同源关系、功能和调控方向均待验证。",
+        "kind": "application"
+      },
+      {
+        "label": "对22组织图谱的具体启示",
+        "text": "可在22组织RNA-seq中先定位成熟果实及相关组织的候选TF和软化、挥发物通路表达，再用ATAC-seq与H3K4me3/H3K27ac标记检视启动子活性，用H3K4me1辅助识别候选远端调控区。WGBS和H3K27me3可作为并行层次；这些分析是研究启示，摘要没有提供相应辣椒数据，也未证明这些标记在辣椒中具有相同作用。",
+        "kind": "application"
+      },
+      {
+        "label": "需要注意",
+        "text": "这是番茄研究；摘要虽称果实类ERF.F4同源蛋白中存在保守的双重功能，但没有给出辣椒同源基因、旁系同源关系或辣椒实验。ChIP-seq和表达变化支持调控模型，但不能据此把番茄因果关系直接移植到辣椒。",
+        "kind": "limitation"
+      },
+      {
+        "label": "建议优先看",
+        "text": "优先阅读摘要所述的SlERF.F4直接调控证据、TPL4-HDT1与组蛋白乙酰化支路，以及苯丙氨酸来源挥发物激活支路；再核对研究如何区分软化与风味相关表达结果。",
+        "kind": "reading"
+      }
+    ],
+    "classification": {
+      "species": [],
+      "process": [],
+      "regulation": [],
+      "methods": [],
+      "evidence_type": [],
+      "article_type": []
+    },
+    "translations": {
+      "en": {
+        "heading": "Tomato SlERF.F4 regulates softening and aroma-related pathways in opposite directions, suggesting that ripening quality traits may be optimized separately",
+        "sections": [
+          {
+            "label": "What is new",
+            "text": "The abstract reports that SlERF.F4 has both transcriptional repressive and activating functions in tomato: it represses genes related to cell-wall degradation while promoting expression of genes involved in phenylalanine-derived volatile biosynthesis. The study thus proposes that softening and aroma formation can be regulated separately, but the abstract provides no validation in pepper."
+          },
+          {
+            "label": "Mechanistic or methodological key point",
+            "text": "Transcriptomic and ChIP-seq analyses support direct regulation of two classes of genes by SlERF.F4; the repressive branch involves the TPL4-HDT1 complex and changes in H3K9Ac and H3K27Ac, whereas the activating branch is associated with the SlERF.F4 SDSS motif and SlMPK8-mediated phosphorylation. The abstract does not establish whether chromatin-mark changes are the sole cause of these trait differences."
+          },
+          {
+            "label": "Relevance to pepper research",
+            "text": "The study provides testable hypotheses for pepper-fruit ripening TF networks: softening-related cell-wall genes and flavor-metabolism genes may be controlled by distinct regulatory branches. A research implication is to screen candidate ERFs and target genes during pepper ripening; pepper homology, function, and regulatory direction remain to be verified."
+          },
+          {
+            "label": "Implications for the 22-tissue atlas",
+            "text": "In the 22-tissue RNA-seq atlas, candidate TFs and softening and volatile pathways could first be located in ripe fruit and related tissues, then promoter activity examined using ATAC-seq and H3K4me3/H3K27ac, with H3K4me1 helping identify candidate distal regulatory regions. WGBS and H3K27me3 could be analyzed as parallel layers; these are research implications, and the abstract provides no corresponding pepper data or proof that these marks have the same roles in pepper."
+          },
+          {
+            "label": "Limitations",
+            "text": "This is a tomato study; although the abstract states that dual functions are conserved among ERF.F4 homologs in fleshy fruits, it does not provide a pepper homolog, paralogy relationships, or pepper experiments. ChIP-seq and expression changes support the regulatory model, but tomato causal relationships should not be transferred directly to pepper."
+          },
+          {
+            "label": "What to read first",
+            "text": "First inspect the reported evidence for direct regulation by SlERF.F4, the TPL4-HDT1 and histone-acetylation branch, and the activation branch for phenylalanine-derived volatiles; then examine how the study distinguishes softening-related and flavor-related expression outcomes."
+          }
+        ]
+      }
+    },
+    "doi": "10.1073/pnas.2617280123",
+    "evidence": {
+      "source_type": "abstract",
+      "reading_depth": "仅摘要",
+      "verification": "待核验",
+      "classification_status": "由摘要自动归类，待核验",
+      "source_url": "https://doi.org/10.1073/pnas.2617280123",
+      "retrieved_at": "2026-12-25T11:07:25.039288+00:00",
+      "abstract": "Fruit softening and flavor quality are two critical traits in tomato while firmness often impacts fruit flavor. However, the genetic basis for delaying fruit softening without compromising flavor remains largely unknown. Here, we show that a bifunctional transcription factor (TF) SlERF.F4 decouples fruit softening and phenylalanine-derived volatile formation in tomato. Integrated transcriptomic and chromatin immunoprecipitation followed by high-throughput sequencing (ChIP-seq) analyses revealed that SlERF.F4 directly represses the expression of cell wall degradation genes while stimulates the expression of genes involved in phenylalanine-derived volatile biosynthesis. SlERF.F4 recruits TPL4-HDT1 repressive complex dependent on its second ethylene response factors-associated amphiphilic repression motif and represses fruit softening by modulating H3K9Ac and H3K27Ac associated with cell wall degradation genes. On the other hand, SlERF.F4 activates transcription of genes linked with increase in biosynthesis of phenylalanine-derived flavor volatiles via a SDSS motif. Such transcriptional activator activity of SlERF.F4 is modulated via the SlMPK8-mediated phosphorylation. Moreover, the dual transcription-repressing and activating functions are conserved among ERF.F4 homologs in fleshy fruits. Collectively, our study uncovers the role and mode of action of a bifunctional TF in regulation of two distinct quality traits and opens up avenues for genetically improving fruit firmness without compromising flavor of fruit crops.",
+      "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+    },
+    "id": "paper-24ac5c3d7d7f398c",
+    "gene_evidence": {
+      "status": "found",
+      "scope": "abstract",
+      "rows": [
+        {
+          "gene": "SlERF.F4",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要称其双重转录功能可解耦果实软化与苯丙氨酸来源挥发物形成；未报告辣椒表型。",
+            "en": "The abstract states that its dual transcriptional functions can decouple fruit softening from phenylalanine-derived volatile formation; no pepper phenotype is reported."
+          },
+          "function": {
+            "zh": "转录因子；摘要报告其抑制细胞壁降解相关基因表达，并促进苯丙氨酸来源挥发物合成相关基因表达。",
+            "en": "Transcription factor; the abstract reports repression of cell-wall degradation gene expression and promotion of genes involved in phenylalanine-derived volatile biosynthesis."
+          },
+          "source": {
+            "url": "https://doi.org/10.1073/pnas.2617280123",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "SlMPK8",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "",
+          "type": "reported_elsewhere",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未单独报告SlMPK8的表型。",
+            "en": "The abstract does not report a phenotype for SlMPK8 itself."
+          },
+          "function": {
+            "zh": "摘要报告SlMPK8介导的磷酸化调节SlERF.F4的转录激活功能。",
+            "en": "The abstract reports that SlMPK8-mediated phosphorylation modulates the transcriptional activation function of SlERF.F4."
+          },
+          "source": {
+            "url": "https://doi.org/10.1073/pnas.2617280123",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "TPL4",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "",
+          "type": "reported_elsewhere",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未单独报告TPL4表型。",
+            "en": "The abstract does not report a phenotype for TPL4 itself."
+          },
+          "function": {
+            "zh": "摘要报告TPL4参与SlERF.F4招募的抑制复合体。",
+            "en": "The abstract reports that TPL4 is part of the repressive complex recruited by SlERF.F4."
+          },
+          "source": {
+            "url": "https://doi.org/10.1073/pnas.2617280123",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "HDT1",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "",
+          "type": "reported_elsewhere",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未单独报告HDT1表型。",
+            "en": "The abstract does not report a phenotype for HDT1 itself."
+          },
+          "function": {
+            "zh": "摘要报告HDT1参与SlERF.F4招募的抑制复合体。",
+            "en": "The abstract reports that HDT1 is part of the repressive complex recruited by SlERF.F4."
+          },
+          "source": {
+            "url": "https://doi.org/10.1073/pnas.2617280123",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        }
+      ],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
+    },
+    "entry_type": "weekly",
+    "revision": 1,
+    "openalex": {
+      "status": "matched",
+      "match_method": "doi_title",
+      "checked_at": "2026-12-25T11:09:59.511948+00:00",
+      "source_updated_at": "2026-12-25T07:10:31.123549",
+      "id": "https://openalex.org/W7254188335",
+      "doi": "10.1073/pnas.2617280123",
+      "cited_by_count": 0,
+      "referenced_works_count": 45,
+      "counts_by_year": [],
+      "authors": [
+        {
+          "name": "Senlin Zheng",
+          "url": "https://openalex.org/A5025466898",
+          "orcid": null
+        },
+        {
+          "name": "Yanpeng Yin",
+          "url": "https://openalex.org/A5101112813",
+          "orcid": null
+        },
+        {
+          "name": "Zhifeng Zeng",
+          "url": "https://openalex.org/A5157478449",
+          "orcid": null
+        },
+        {
+          "name": "Yu Ma",
+          "url": "https://openalex.org/A5115596215",
+          "orcid": "https://orcid.org/0009-0008-4395-1240"
+        },
+        {
+          "name": "Mengbo Wu",
+          "url": "https://openalex.org/A5044593187",
+          "orcid": "https://orcid.org/0000-0002-2396-1192"
+        },
+        {
+          "name": "Xinyan Zhang",
+          "url": "https://openalex.org/A5100393356",
+          "orcid": "https://orcid.org/0000-0001-6269-3138"
+        },
+        {
+          "name": "Zhaoqiao Liu",
+          "url": "https://openalex.org/A5057645093",
+          "orcid": "https://orcid.org/0000-0002-4839-3419"
+        },
+        {
+          "name": "Caiyu Wu",
+          "url": "https://openalex.org/A5170633956",
+          "orcid": null
+        },
+        {
+          "name": "Mondher Bouzayen",
+          "url": "https://openalex.org/A5016799724",
+          "orcid": "https://orcid.org/0000-0001-7630-1449"
+        },
+        {
+          "name": "Yiguo Hong",
+          "url": "https://openalex.org/A5020457527",
+          "orcid": "https://orcid.org/0000-0002-3352-9686"
+        },
+        {
+          "name": "Zhaobo Lang",
+          "url": "https://openalex.org/A5047409887",
+          "orcid": "https://orcid.org/0000-0002-5551-0126"
+        },
+        {
+          "name": "Mingchun Liu",
+          "url": "https://openalex.org/A5101938924",
+          "orcid": "https://orcid.org/0000-0001-8004-1758"
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Sichuan University",
+          "url": "https://openalex.org/I24185976",
+          "country": "CN"
+        },
+        {
+          "name": "Southern University of Science and Technology",
+          "url": "https://openalex.org/I3045169105",
+          "country": "CN"
+        },
+        {
+          "name": "Centre National de la Recherche Scientifique",
+          "url": "https://openalex.org/I1294671590",
+          "country": "FR"
+        },
+        {
+          "name": "Université Toulouse III - Paul Sabatier",
+          "url": "https://openalex.org/I134560555",
+          "country": "FR"
+        },
+        {
+          "name": "Institut National Polytechnique de Toulouse",
+          "url": "https://openalex.org/I205747304",
+          "country": "FR"
+        },
+        {
+          "name": "Laboratoire de Recherche en Sciences Végétales",
+          "url": "https://openalex.org/I4210140000",
+          "country": "FR"
+        },
+        {
+          "name": "Université de Toulouse",
+          "url": "https://openalex.org/I4405258862",
+          "country": "FR"
+        },
+        {
+          "name": "Hebei Agricultural University",
+          "url": "https://openalex.org/I108160477",
+          "country": "CN"
+        },
+        {
+          "name": "University of Warwick",
+          "url": "https://openalex.org/I39555362",
+          "country": "GB"
+        }
+      ],
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.1073/pnas.2617280123",
+      "pdf_url": null,
+      "is_retracted": false
+    },
+    "metadata": {
+      "status": "matched",
+      "bibliography": {
+        "title": "SlERF.F4 acts as a repressor and activator to decouple fruit softening and phenylalanine-derived volatile formation in tomato",
+        "doi": "10.1073/pnas.2617280123",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "date": "2026-12-23",
+        "authors": [
+          {
+            "family": "Zheng",
+            "given": "Senlin"
+          },
+          {
+            "family": "Yin",
+            "given": "Yanpeng"
+          },
+          {
+            "family": "Zeng",
+            "given": "Zhifeng"
+          },
+          {
+            "family": "Ma",
+            "given": "Yu"
+          },
+          {
+            "family": "Wu",
+            "given": "Mengbo"
+          },
+          {
+            "family": "Zhang",
+            "given": "Xinyan"
+          },
+          {
+            "family": "Liu",
+            "given": "Zhaoqiao"
+          },
+          {
+            "family": "Wu",
+            "given": "Caiyu"
+          },
+          {
+            "family": "Bouzayen",
+            "given": "Mondher"
+          },
+          {
+            "family": "Hong",
+            "given": "Yiguo"
+          },
+          {
+            "family": "Lang",
+            "given": "Zhaobo"
+          },
+          {
+            "family": "Liu",
+            "given": "Mingchun"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "differences": [],
+      "relations": [],
+      "updates": [],
+      "checked_at": "2026-12-25T11:13:46.058735+00:00",
+      "source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2617280123",
+      "update_check": "completed"
+    },
+    "issues": [
+      "2026-12-25"
+    ],
+    "related_papers": []
+  },
+  {
+    "title": "MEXverify: genome-level detection of missing microexons in plant transcription factor annotations",
+    "date": "2026-12-23",
+    "journal": "Europe PMC",
+    "kind": "预印本",
+    "url": "https://doi.org/10.21203/rs.3.rs-12212612/v1",
+    "priority": "快速浏览",
+    "tags": [
+      "预印本",
+      "茄科",
+      "转录因子注释",
+      "微外显子",
+      "计算方法"
+    ],
+    "heading": "MEXverify以基因组证据核验短外显子缺失，适合作为茄科TF家族分类前的注释质控",
+    "sections": [
+      {
+        "label": "真正的新发现",
+        "text": "该预印本提出通用流程，寻找跨物种保守短编码外显子，并核验注释模型是否在预期剪接位置缺失；九物种测试中报告了34个经基因组确认的缺失外显子。番茄和马铃薯AN1模型中的一个15 nt微外显子由独立马铃薯cDNA支持。",
+        "kind": "reported"
+      },
+      {
+        "label": "机制或方法上的关键点",
+        "text": "MEXverify包含家族发现与位点核验流程：前者以profile HMM和跨物种比较找候选微外显子，后者结合蛋白到基因组比对及可选RNA-seq剪接证据，把模型归为注释错误、真实退化或未定。摘要还报告其AP2阳性对照复现了既有预印本的383个位点判定；这属于方法表现，不是生物学功能验证。",
+        "kind": "reported"
+      },
+      {
+        "label": "与你的辣椒研究关系",
+        "text": "该测试面板包括辣椒基因组，且作者强调大型辣椒基因组也可运行这一流程。研究启示：在辣椒AP2/ERF等TF家族的结构、亚家族归属或退化判断之前，可先把基因模型错误与真实基因变化区分；该流程对辣椒22组织图谱的实际收益仍需本地评估。",
+        "kind": "application"
+      },
+      {
+        "label": "对22组织图谱的具体启示",
+        "text": "RNA-seq中可利用剪接接头证据检查候选模型，但该摘要所述MEXverify并非ATAC-seq、CUT&Tag或WGBS分析工具。研究启示是先做模型质控，再解释ATAC峰、H3K4me1/H3K4me3/H3K27ac/H3K27me3信号与TF网络；摘要没有展示辣椒22组织数据或成熟调控机制。",
+        "kind": "application"
+      },
+      {
+        "label": "需要注意",
+        "text": "这是预印本，结果与资源描述尚需独立核验；部分RNA-seq支持来自不同栽培品种，作者明确把它视为同种层面的证据。流程仅针对profile HMM定义的家族及相关模型问题，不能替代所有基因结构与功能验证。",
+        "kind": "limitation"
+      },
+      {
+        "label": "建议优先看",
+        "text": "先看discover与locus两部分如何分别发现候选外显子和分类模型，再看AN1微外显子、AP2阳性对照及WRKY无保守短外显子时的阴性结果。",
+        "kind": "reading"
+      }
+    ],
+    "classification": {
+      "species": [],
+      "process": [],
+      "regulation": [],
+      "methods": [],
+      "evidence_type": [],
+      "article_type": []
+    },
+    "translations": {
+      "en": {
+        "heading": "MEXverify uses genome evidence to check short-exon omissions and could serve as annotation quality control before Solanaceae TF-family classification",
+        "sections": [
+          {
+            "label": "What is new",
+            "text": "This preprint proposes a general workflow to find short coding exons conserved across species and check whether annotation models omit them at the expected splice junction; its nine-species test reports 34 genome-confirmed missing exons. A 15-nt microexon in tomato and potato AN1 models is supported by an independent potato cDNA."
+          },
+          {
+            "label": "Mechanistic or methodological key point",
+            "text": "MEXverify has family-discovery and locus-verification workflows: the former uses profile HMMs and cross-species comparison to find candidate microexons, while the latter combines protein-to-genome alignment and optional RNA-seq junction evidence to classify models as annotation errors, real degeneration, or undetermined. The abstract also reports that its AP2 positive control reproduced 383 locus calls from an earlier preprint; this is method performance, not biological functional validation."
+          },
+          {
+            "label": "Relevance to pepper research",
+            "text": "The test panel includes the pepper genome, and the authors state that the workflow also runs on the large pepper genome. A research implication is to distinguish model errors from genuine gene changes before assessing structure, subfamily assignment, or degeneration in pepper TF families such as AP2/ERF; the practical benefit for the pepper 22-tissue atlas still needs local assessment."
+          },
+          {
+            "label": "Implications for the 22-tissue atlas",
+            "text": "RNA-seq splice-junction evidence could be used to check candidate models, but the MEXverify described in the abstract is not an ATAC-seq, CUT&Tag, or WGBS analysis tool. A research implication is to perform model quality control before interpreting ATAC peaks, H3K4me1/H3K4me3/H3K27ac/H3K27me3 signals, and TF networks; the abstract does not present pepper 22-tissue data or a ripening-regulatory mechanism."
+          },
+          {
+            "label": "Limitations",
+            "text": "This is a preprint, and its results and resource description require independent verification; some RNA-seq support came from different cultivars, which the authors explicitly treat as same-species evidence. The workflow addresses families defined by profile HMMs and related model problems; it does not replace all gene-structure and functional validation."
+          },
+          {
+            "label": "What to read first",
+            "text": "First inspect how the discover and locus components separately find candidate exons and classify models, then examine the AN1 microexon, the AP2 positive control, and the negative result for WRKY when no conserved short exon is present."
+          }
+        ]
+      }
+    },
+    "doi": "10.21203/rs.3.rs-12212612/v1",
+    "evidence": {
+      "source_type": "abstract",
+      "reading_depth": "仅摘要",
+      "verification": "待核验",
+      "classification_status": "由摘要自动归类，待核验",
+      "source_url": "https://doi.org/10.21203/rs.3.rs-12212612/v1",
+      "retrieved_at": "2026-12-25T11:07:25.039355+00:00",
+      "abstract": "Abstract  Background. Gene family studies classify members from the predicted proteins of a genome annotation. When a model drops a short coding exon or splits a gene, the protein appears to have lost part of a domain, and the gene can be assigned to the wrong subfamily or reported as degenerated. We previously showed this for AP2/ERF genes in six Solanaceae genomes (Choi 2026a, Research Square preprint), with a single-family pipeline. Results. MEXverify generalizes that pipeline. mexverify discover works for any family defined by profile HMMs. From multi-species genomes and GFF3 annotations, it finds short internal coding exons (≤51 nt) conserved across species, identifies family members whose models lack them at the expected junction (ortholog-based comparison), searches the genome for the missing exon (flanked by AG and GT, in frame), and writes repaired protein, CDS and GFF3 models. mexverify locus (shipped with AP2 as the example preset; other families use the same preset format) classifies each family model as annotation error, real degeneration, or undetermined, using protein-to-genome alignment and optional RNA-seq junction support. On the AP2/ERF positive control, mexverify locus reproduced all 383 locus calls of the preprint exactly. On a nine-species panel (tomato, pepper, potato, Arabidopsis, rice, maize, soybean, grape, Physcomitrium patens), discover found 117 conserved short-exon clusters in transcription factor families and 34 genome-confirmed missing exons in community annotations, none in the Arabidopsis RefSeq/Araport11 annotation. Besides the known AP2 VYL microexon, it found a 15-nt microexon missing from the AN1 (bHLH IIIf) models of tomato and potato, confirmed by an independent potato cDNA (GenBank JX848660). Public RNA-seq classified 25 of the 34 as annotation errors (PSI ≥ 0.9; 5 of them supported only by runs of a different cultivar, which give same-species evidence only) and 4 as putative unannotated alternative splicing, and 5 lacked sufficient reads. WRKY, which has no conserved short exon, gave no conserved cluster and therefore no missing call. On the 34 confirmed errors, Helixer predicted 12 exons, PSAURON flagged none and OMArk two, while the microexon scanner MEPmodeler tagged 30 in the genome without linking them to gene models. A discover run on all nine species, including the 3.1-Gb pepper and 2.2-Gb maize genomes, took 125 s on 4 vCPUs and 235 s on 2 vCPUs, with a peak of 1.1 GB per process. Conclusions. MEXverify gives a reproducible, gene-by-gene check of family annotations that can be run before family classification. Code, presets, a test dataset and expected outputs are available at https://github.com/Bluewolf31666/MEXverify and archived at https://doi.org/10.5281/zenodo.25525112.",
+      "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+    },
+    "id": "paper-f2458298a9659a1c",
+    "gene_evidence": {
+      "status": "found",
+      "scope": "abstract",
+      "rows": [
+        {
+          "gene": "AN1",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未报告AN1生物学表型；报告的是注释模型缺失短外显子。",
+            "en": "The abstract reports no biological phenotype for AN1; it reports a short-exon omission in its annotation model."
+          },
+          "function": {
+            "zh": "摘要未报告AN1在该研究中的生物学功能。",
+            "en": "The abstract does not report the biological function of AN1 in this study."
+          },
+          "source": {
+            "url": "https://doi.org/10.21203/rs.3.rs-12212612/v1",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "AN1",
+          "gene_id": "",
+          "species": "Solanum tuberosum",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未报告AN1生物学表型；独立马铃薯cDNA支持其模型存在短外显子缺失。",
+            "en": "The abstract reports no biological phenotype for AN1; an independent potato cDNA supports a short-exon omission in its model."
+          },
+          "function": {
+            "zh": "摘要未报告AN1在该研究中的生物学功能。",
+            "en": "The abstract does not report the biological function of AN1 in this study."
+          },
+          "source": {
+            "url": "https://doi.org/10.21203/rs.3.rs-12212612/v1",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        }
+      ],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
+    },
+    "entry_type": "weekly",
+    "revision": 1,
+    "openalex": {
+      "status": "matched",
+      "match_method": "doi_title",
+      "checked_at": "2026-12-25T11:09:59.710470+00:00",
+      "source_updated_at": "2026-12-25T07:10:31.123549",
+      "id": "https://openalex.org/W7254184069",
+      "doi": "10.21203/rs.3.rs-12212612/v1",
+      "cited_by_count": 0,
+      "referenced_works_count": 23,
+      "counts_by_year": [],
+      "authors": [
+        {
+          "name": "Hyeon Ho Choi",
+          "url": "https://openalex.org/A5012107787",
+          "orcid": "https://orcid.org/0000-0003-4248-4587"
+        }
+      ],
+      "institutions": [],
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://www.researchsquare.com/article/rs-12212612/v1.pdf?c=1798039990000",
+      "pdf_url": "https://www.researchsquare.com/article/rs-12212612/v1.pdf?c=1798039990000",
+      "is_retracted": false
+    },
+    "metadata": {
+      "status": "matched",
+      "bibliography": {
+        "title": "MEXverify: genome-level detection of missing microexons in plant transcription factor annotations",
+        "doi": "10.21203/rs.3.rs-12212612/v1",
+        "journal": "",
+        "date": "2026-12-23",
+        "authors": [
+          {
+            "family": "Choi",
+            "given": "Hyeon Ho"
+          }
+        ],
+        "type": "posted-content"
+      },
+      "differences": [],
+      "relations": [],
+      "updates": [],
+      "checked_at": "2026-12-25T11:13:51.862358+00:00",
+      "source_url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-12212612%2Fv1",
+      "update_check": "completed"
+    },
+    "issues": [
+      "2026-12-25"
+    ],
+    "related_papers": []
+  },
+  {
+    "title": "Annotation errors masquerade as domain defects: gene-level verification of AP2/ERF classification in six Solanaceae genomes",
+    "date": "2026-12-20",
+    "journal": "Europe PMC",
+    "kind": "预印本",
+    "url": "https://doi.org/10.21203/rs.3.rs-12112418/v1",
+    "priority": "全文精读",
+    "tags": [
+      "预印本",
+      "辣椒",
+      "AP2/ERF",
+      "基因注释",
+      "比较基因组"
+    ],
+    "heading": "茄科AP2/ERF中不少“结构缺陷”源于注释错误，辣椒的谱系缺失与真实退化需分别判断",
+    "sections": [
+      {
+        "label": "真正的新发现",
+        "text": "六种茄科植物的基因组优先核查显示，AP2型基因的许多表观结构缺陷来自分裂模型、漏注外显子或未注释基因；同时也识别出真实退化和谱系差异。摘要特别报告TOE2La谱系在辣椒和茄子中缺失，而辣椒另有一个假基因及一个退化拷贝。",
+        "kind": "reported"
+      },
+      {
+        "label": "机制或方法上的关键点",
+        "text": "作者以六框ORF/HMM扫描和剪接比对独立于现有注释检查基因组位点，再用同种RNA-seq剪接接头支持部分修正；预注册终轮中54个注释错误判定有33个获接头支持且无判定被推翻。这里的核心是区分注释缺陷与真实基因变化，而不是TF调控机制实验。",
+        "kind": "reported"
+      },
+      {
+        "label": "与你的辣椒研究关系",
+        "text": "辣椒AP2/ERF家族规模、结构和跨组织表达解释应先确认基因模型可靠，避免将漏注外显子误作结构域丢失或将谱系缺失误作技术错误。该预印本直接纳入辣椒基因组，但摘要没有给出与果实成熟有关的辣椒AP2/ERF表达或功能验证。",
+        "kind": "application"
+      },
+      {
+        "label": "对22组织图谱的具体启示",
+        "text": "在整合RNA-seq与候选TF表达网络前，可先用基因组位点和剪接证据审查AP2/ERF注释；模型修正后再重新量化RNA-seq并映射到ATAC-seq、CUT&Tag和WGBS。研究启示是修正后的TF清单可作为22组织网络分析入口，但摘要没有展示这些表观组学数据或任何辣椒成熟相关染色质标记。",
+        "kind": "application"
+      },
+      {
+        "label": "需要注意",
+        "text": "这是预印本，且摘要说明RNA-seq只确认了部分错误判定；未获接头支持不等于模型必然正确或错误。所谓谱系缺失、退化与注释错误是不同类别，不能把其中任一结果直接解释为果实性状差异。",
+        "kind": "limitation"
+      },
+      {
+        "label": "建议优先看",
+        "text": "优先查看基因组优先的判别流程、RNA-seq接头验证边界，以及辣椒TOE2La谱系缺失和单拷贝退化的分类依据；不要把摘要中的基因家族总量变化当作功能效应。",
+        "kind": "reading"
+      }
+    ],
+    "classification": {
+      "species": [],
+      "process": [],
+      "regulation": [],
+      "methods": [],
+      "evidence_type": [],
+      "article_type": []
+    },
+    "translations": {
+      "en": {
+        "heading": "Many apparent AP2/ERF structural defects in Solanaceae arise from annotation errors; pepper lineage loss and genuine degeneration must be distinguished",
+        "sections": [
+          {
+            "label": "What is new",
+            "text": "Genome-first checks in six Solanaceae species show that many apparent structural defects in AP2-type genes arise from split models, omitted exons, or unannotated genes; the study also identifies genuine degeneration and lineage differences. The abstract specifically reports that the TOE2La lineage is absent from pepper and eggplant, while pepper also has one pseudogene and one degenerated copy."
+          },
+          {
+            "label": "Mechanistic or methodological key point",
+            "text": "The authors independently check genomic loci using six-frame ORF/HMM scans and spliced alignments, then use same-species RNA-seq splice junctions to support some corrections; 33 of 54 annotation-error calls in the preregistered final round had junction support, and none were overturned. The key contribution is distinguishing annotation defects from genuine gene changes, not an experiment on TF regulatory mechanisms."
+          },
+          {
+            "label": "Relevance to pepper research",
+            "text": "Pepper AP2/ERF family size, structure, and cross-tissue expression should be interpreted only after gene models are checked, to avoid treating omitted exons as domain loss or lineage loss as a technical error. This preprint directly includes the pepper genome, but the abstract provides no pepper AP2/ERF expression or functional validation related to fruit ripening."
+          },
+          {
+            "label": "Implications for the 22-tissue atlas",
+            "text": "Before integrating RNA-seq and candidate TF expression networks, AP2/ERF annotations could first be checked using genomic loci and splice evidence; after model correction, RNA-seq could be requantified and mapped to ATAC-seq, CUT&Tag, and WGBS. A research implication is to use the corrected TF list as an entry point for 22-tissue network analysis, but the abstract presents no such epigenomic data or pepper-ripening chromatin marks."
+          },
+          {
+            "label": "Limitations",
+            "text": "This is a preprint, and the abstract states that RNA-seq confirmed only some error calls; lack of junction support does not mean a model is necessarily correct or incorrect. Lineage loss, degeneration, and annotation error are distinct categories, and none should be directly interpreted as a fruit-trait difference."
+          },
+          {
+            "label": "What to read first",
+            "text": "First inspect the genome-first decision workflow, the limits of RNA-seq junction validation, and the criteria for classifying pepper TOE2La lineage loss and single-copy degeneration; do not interpret changes in family totals in the abstract as functional effects."
+          }
+        ]
+      }
+    },
+    "doi": "10.21203/rs.3.rs-12112418/v1",
+    "evidence": {
+      "source_type": "abstract",
+      "reading_depth": "仅摘要",
+      "verification": "待核验",
+      "classification_status": "由摘要自动归类，待核验",
+      "source_url": "https://doi.org/10.21203/rs.3.rs-12112418/v1",
+      "retrieved_at": "2026-12-25T11:07:25.039381+00:00",
+      "abstract": "Abstract    AP2/ERF transcription factors are classified largely by the number of AP2 domains in each annotated protein, but the conserved 9-nt VYL microexon and the long first introns of some AP2 lineages are known sources of annotation error. We searched six Solanaceae genomes (tomato,  Solanum pennellii  , potato, eggplant, pepper and  Nicotiana attenuata  ) independently of annotation, using six-frame ORF/HMM scans and spliced alignment of 1,276 AP2/ERF proteins. Most apparent domain defects in AP2-type genes were annotation errors: models split at the VYL microexon or across 10–14 kb first introns, omitted exons, retained introns and intact genes missing from the annotation, including the potato AP2S gene. A further 23 models lacked only the VYL microexon. A smaller set of defects was real: the single-R1 architecture of the AP2S lineage, R2 degeneration in the TOE2La lineage of tomato and potato, a pseudogene and a degenerated copy in pepper, and loss of the TOE2La lineage from pepper and eggplant. Same-species RNA-seq junctions joined the split models into single transcripts and confirmed 33 of 54 annotation-error calls in a pre-registered final round, with none contradicted. Correction changed AP2/ERF totals by only 1% (1,131 to 1,142 genes) but reduced single-domain AP2 genes from 20 to 12 and removed an apparent AP2 contraction in potato (deficit from 5.8 to 0.6 genes against the mean of the other five species). A domain-defective AP2 model is not evidence of domain loss until its genomic locus has been checked, and our genome-first procedure separates annotation error from real degeneration before classification.",
+      "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+    },
+    "id": "paper-a9fcabb952075a36",
+    "gene_evidence": {
+      "status": "found",
+      "scope": "abstract",
+      "rows": [
+        {
+          "gene": "AP2S",
+          "gene_id": "",
+          "species": "Solanum tuberosum",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未报告性状表型；报告的是单R1结构属于AP2S谱系特征。",
+            "en": "The abstract reports no trait phenotype; it reports the single-R1 architecture as a feature of the AP2S lineage."
+          },
+          "function": {
+            "zh": "摘要未报告AP2S的生物学功能；提及的是马铃薯注释中曾漏掉的基因。",
+            "en": "The abstract does not report the biological function of AP2S; it is mentioned as a gene previously missing from potato annotation."
+          },
+          "source": {
+            "url": "https://doi.org/10.21203/rs.3.rs-12112418/v1",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "TOE2La",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": {
+            "zh": "番茄TOE2La谱系模型报告R2退化；摘要未报告性状表型。",
+            "en": "R2 degeneration is reported in tomato TOE2La-lineage models; the abstract reports no trait phenotype."
+          },
+          "function": {
+            "zh": "摘要未报告该谱系的生物学功能。",
+            "en": "The abstract does not report the biological function of this lineage."
+          },
+          "source": {
+            "url": "https://doi.org/10.21203/rs.3.rs-12112418/v1",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "TOE2La",
+          "gene_id": "",
+          "species": "Solanum tuberosum",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": {
+            "zh": "马铃薯TOE2La谱系模型报告R2退化；摘要未报告性状表型。",
+            "en": "R2 degeneration is reported in potato TOE2La-lineage models; the abstract reports no trait phenotype."
+          },
+          "function": {
+            "zh": "摘要未报告该谱系的生物学功能。",
+            "en": "The abstract does not report the biological function of this lineage."
+          },
+          "source": {
+            "url": "https://doi.org/10.21203/rs.3.rs-12112418/v1",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "TOE2La",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": {
+            "zh": "报告TOE2La谱系在辣椒中缺失；摘要未报告与性状有关的表型。",
+            "en": "The TOE2La lineage is reported absent from pepper; the abstract reports no trait-related phenotype."
+          },
+          "function": {
+            "zh": "摘要未报告该谱系的生物学功能。",
+            "en": "The abstract does not report the biological function of this lineage."
+          },
+          "source": {
+            "url": "https://doi.org/10.21203/rs.3.rs-12112418/v1",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        }
+      ],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
+    },
+    "entry_type": "weekly",
+    "revision": 1,
+    "openalex": {
+      "status": "matched",
+      "match_method": "doi_title",
+      "checked_at": "2026-12-25T11:09:59.843517+00:00",
+      "source_updated_at": "2026-12-23T07:11:59.697180",
+      "id": "https://openalex.org/W7253761482",
+      "doi": "10.21203/rs.3.rs-12112418/v1",
+      "cited_by_count": 0,
+      "referenced_works_count": 90,
+      "counts_by_year": [],
+      "authors": [
+        {
+          "name": "Hyeon Ho Choi",
+          "url": "https://openalex.org/A5012107787",
+          "orcid": "https://orcid.org/0000-0003-4248-4587"
+        }
+      ],
+      "institutions": [],
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://www.researchsquare.com/article/rs-12112418/v1.pdf",
+      "pdf_url": "https://www.researchsquare.com/article/rs-12112418/v1.pdf",
+      "is_retracted": false
+    },
+    "metadata": {
+      "status": "matched",
+      "bibliography": {
+        "title": "Annotation errors masquerade as domain defects: gene-level verification of AP2/ERF classification in six Solanaceae genomes",
+        "doi": "10.21203/rs.3.rs-12112418/v1",
+        "journal": "",
+        "date": "2026-12-20",
+        "authors": [
+          {
+            "family": "Choi",
+            "given": "Hyeon Ho"
+          }
+        ],
+        "type": "posted-content"
+      },
+      "differences": [],
+      "relations": [],
+      "updates": [],
+      "checked_at": "2026-12-25T11:13:56.978109+00:00",
+      "source_url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-12112418%2Fv1",
+      "update_check": "completed"
+    },
+    "issues": [
+      "2026-12-25"
+    ],
+    "related_papers": []
+  },
+  {
+    "title": "Calcium sensor-kinase modules activate a tonoplast citrate transporter to reduce citrus fruit citrate content.",
+    "date": "2026-12-01",
+    "journal": "The Plant cell",
+    "kind": "期刊记录（审稿状态请核对原文）",
+    "url": "https://doi.org/10.1093/plcell/koag376",
+    "priority": "全文精读",
+    "tags": [
+      "补录",
+      "柑橘",
+      "番茄",
+      "果实成熟",
+      "酸度",
+      "钙信号"
+    ],
+    "heading": "柑橘CsCit1过表达降低柑橘和番茄果实柠檬酸，为辣椒酸度品质提供待验证的跨物种线索（补录）",
+    "sections": [
+      {
+        "label": "真正的新发现",
+        "text": "这篇补录研究报告液泡柠檬酸转运蛋白CsCit1与柑橘成熟期柠檬酸下降相关，过表达可降低柑橘和番茄果实柠檬酸。研究还提出CsAGL9、CsCIPK6和钙传感器共同参与转录与转运蛋白调控。",
+        "kind": "reported"
+      },
+      {
+        "label": "机制或方法上的关键点",
+        "text": "摘要提出CsAGL9激活CsCit1转录；CsCIPK6受CsCBL1/CsCBL7钙传感模块调节，并由定位于液泡膜的复合体直接磷酸化CsCit1的Ser484和Thr490。遗传及生化分析支持降低柠檬酸依赖CsCit1及其磷酸化，属于摘要所述的遗传与生化证据。",
+        "kind": "reported"
+      },
+      {
+        "label": "与你的辣椒研究关系",
+        "text": "果实有机酸是风味品质组成部分，研究启示是考察辣椒成熟期间液泡酸度及相关转运调控是否存在可比机制。柑橘基因在辣椒中的同源、旁系同源、底物特异性和功能均未由摘要证明；不能把番茄或柑橘结果当作辣椒结果。",
+        "kind": "application"
+      },
+      {
+        "label": "对22组织图谱的具体启示",
+        "text": "RNA-seq可用于筛查辣椒果实发育和成熟阶段的有机酸转运、MADS-box TF及钙信号候选模块；ATAC-seq和H3K4me3/H3K27ac可作为候选启动子活性线索。WGBS、H3K27me3及其他CUT&Tag标记可补充比较，但这些是研究启示，摘要未提供相应辣椒表观组学证据。",
+        "kind": "application"
+      },
+      {
+        "label": "需要注意",
+        "text": "这是跨柑橘、番茄的研究，文献日期为28日回溯窗口内较早记录，故标为补录。摘要报告在柑橘和番茄过表达结果，但没有提供辣椒实验、辣椒基因身份或辣椒酸度效应。",
+        "kind": "limitation"
+      },
+      {
+        "label": "建议优先看",
+        "text": "优先核对CsCit1过表达对果实柠檬酸的结果、CsAGL9转录激活证据，以及CsCBL7/CsCIPK6对CsCit1磷酸化的证据；重点区分直接磷酸化与跨物种外推。",
+        "kind": "reading"
+      }
+    ],
+    "classification": {
+      "species": [],
+      "process": [],
+      "regulation": [],
+      "methods": [],
+      "evidence_type": [],
+      "article_type": []
+    },
+    "translations": {
+      "en": {
+        "heading": "Citrus CsCit1 overexpression lowers citrate in citrus and tomato fruit, offering a cross-species lead for pepper acidity quality that remains to be tested (backfill)",
+        "sections": [
+          {
+            "label": "What is new",
+            "text": "This backfill study reports that the tonoplast citrate transporter CsCit1 is associated with declining citrate during citrus ripening, and that overexpression lowers citrate in citrus and tomato fruits. The study also proposes that CsAGL9, CsCIPK6, and calcium sensors jointly participate in transcriptional and transporter regulation."
+          },
+          {
+            "label": "Mechanistic or methodological key point",
+            "text": "The abstract proposes that CsAGL9 activates CsCit1 transcription; CsCIPK6 is regulated by the CsCBL1/CsCBL7 calcium-sensor module, and a tonoplast-localized complex directly phosphorylates CsCit1 at Ser484 and Thr490. Genetic and biochemical analyses support citrate reduction as dependent on CsCit1 and its phosphorylation, as described in the abstract."
+          },
+          {
+            "label": "Relevance to pepper research",
+            "text": "Fruit organic acids contribute to flavor quality, so a research implication is to investigate whether comparable mechanisms regulate vacuolar acidity during pepper ripening. The abstract does not establish homology, paralogy, substrate specificity, or function of the citrus genes in pepper; citrus or tomato results should not be treated as pepper results."
+          },
+          {
+            "label": "Implications for the 22-tissue atlas",
+            "text": "RNA-seq could be used to screen candidate organic-acid transporters, MADS-box TFs, and calcium-signaling modules across pepper fruit-development and ripening stages; ATAC-seq and H3K4me3/H3K27ac could provide candidate promoter-activity clues. WGBS, H3K27me3, and other CUT&Tag marks could add parallel comparisons, but these are research implications and the abstract provides no corresponding pepper epigenomic evidence."
+          },
+          {
+            "label": "Limitations",
+            "text": "This study spans citrus and tomato, and its publication date is an earlier record within the 28-day lookback, so it is marked as backfill. The abstract reports overexpression results in citrus and tomato, but no pepper experiment, pepper gene identity, or pepper acidity effect."
+          },
+          {
+            "label": "What to read first",
+            "text": "First check the CsCit1 overexpression results for fruit citrate, evidence for CsAGL9 transcriptional activation, and evidence for CsCBL7/CsCIPK6 phosphorylation of CsCit1; distinguish direct phosphorylation from cross-species extrapolation."
+          }
+        ]
+      }
+    },
+    "doi": "10.1093/plcell/koag376",
+    "evidence": {
+      "source_type": "abstract",
+      "reading_depth": "仅摘要",
+      "verification": "待核验",
+      "classification_status": "由摘要自动归类，待核验",
+      "source_url": "https://doi.org/10.1093/plcell/koag376",
+      "retrieved_at": "2026-12-25T11:07:25.039404+00:00",
+      "abstract": "The flavor of citrus fruits heavily depends on the levels of organic acids in the vacuoles. However, the molecular mechanisms of organic acid transport and regulation remain incompletely understood. We identified a tonoplast citrate transporter named CsCit1 from sweet orange (Citrus sinensis) that is associated with lower citric acid content in citrus fruits during ripening. We show that overexpression of CsCit1 decreases citric acid levels in both citrus and tomato fruits. The CsCit1 gene is activated by the transcription factor CsAGL9, whose transcriptional activity is enhanced upon phosphorylation by the protein kinase CsCIPK6. Notably, CsCIPK6 interacts with 2 calcium sensors, CsCBL1 and CsCBL7, localized to the nucleus and tonoplast, respectively. The tonoplast-recruited CsCBL7/CIPK6 complex directly phosphorylates CsCit1 at Ser484 and Thr490, thereby modulating its citrate transport activity. Genetic and biochemical analyses further demonstrate that CsCIPK6-mediated or calcium-induced reduction in citric acid requires CsCit1 and its phosphorylation. Together, our data identify calcium sensor-kinase modules that transcriptionally and post-translationally control citrate homeostasis, providing novel mechanistic insights into the regulation of fruit flavor.",
+      "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+    },
+    "id": "paper-a572c8daf3501569",
+    "gene_evidence": {
+      "status": "found",
+      "scope": "open_text",
+      "rows": [
+        {
+          "gene": "CsCit1",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "CsCit1S484AT490A",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "表达该突变体的柑橘愈伤组织柠檬酸含量未显著低于CsCit1过表达愈伤组织。",
+            "en": "Citrus calli expressing the mutant did not have significantly lower citric acid content than CsCit1-overexpressing calli."
+          },
+          "function": {
+            "zh": "HEK293T细胞中该突变体的柠檬酸诱导电流显著低于CsCit1；共表达CsCIPK6未能增强电流。",
+            "en": "In HEK293T cells, the mutant had significantly lower citrate-evoked currents than CsCit1; co-expression of CsCIPK6 did not enhance the currents."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / CsCIPK6 phosphorylates CsCit1 to activate its transport activity",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/#koag376-F6",
+            "label": "Figure 6"
+          }
+        },
+        {
+          "gene": "CsCit1",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "expression",
+          "expression": {
+            "zh": "甜橙果实多个发育阶段中，CsCit1转录本和蛋白水平与柠檬酸含量呈负相关；文中称其表达在成熟过程中升高。",
+            "en": "Across multiple sweet-orange fruit developmental stages, CsCit1 transcript and protein levels negatively correlated with citric acid content; the text reports that its expression increases during ripening."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The tonoplast-localized CsCit1 reduces citric acid content in citrus fruits",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/#koag376-F1",
+            "label": "Figure 1"
+          }
+        },
+        {
+          "gene": "CsAGL9",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "CsAGL9-OE",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "金柑果实和柑橘愈伤组织中过表达均降低柠檬酸含量；愈伤组织中CsCit1水平升高。",
+            "en": "Overexpression reduced citric acid content in kumquat fruits and citrus calli; CsCit1 levels increased in calli."
+          },
+          "function": {
+            "zh": "转录因子，激活CsCit1启动子转录。",
+            "en": "Transcription factor that activates transcription from the CsCit1 promoter."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / CsAGL9 lowers citric acid content by mediating the expression of CsCit1",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/#koag376-F3",
+            "label": "Figure 3"
+          }
+        },
+        {
+          "gene": "CsAGL9",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "CsAGL9-Ri",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "金柑果实和柑橘愈伤组织中RNA干扰均使柠檬酸含量升高；愈伤组织中CsCit1水平降低。",
+            "en": "RNA interference increased citric acid content in kumquat fruits and citrus calli; CsCit1 levels decreased in calli."
+          },
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / CsAGL9 lowers citric acid content by mediating the expression of CsCit1",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/#koag376-F3",
+            "label": "Figure 3"
+          }
+        },
+        {
+          "gene": "CsAGL9",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "expression",
+          "expression": {
+            "zh": "文中报告CsAGL9在果实组织中高表达，并测量了甜橙果实六个发育阶段的表达。",
+            "en": "CsAGL9 was reported as highly expressed in fruit tissues; its expression was measured across six sweet-orange fruit developmental stages."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / CsAGL9 transcriptionally activates the expression of CsCit1",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/#koag376-F2",
+            "label": "Figure 2"
+          }
+        },
+        {
+          "gene": "CsCIPK6",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "CsCIPK6-OE",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "金柑果实和柑橘愈伤组织中过表达均降低柠檬酸含量；愈伤组织中CsCit1表达升高。",
+            "en": "Overexpression reduced citric acid content in kumquat fruits and citrus calli; CsCit1 expression increased in calli."
+          },
+          "function": {
+            "zh": "与CsCit1相互作用并磷酸化CsCit1；激酶活性对增强其转运活性是必需的。",
+            "en": "Interacts with and phosphorylates CsCit1; its kinase activity is required to enhance CsCit1 transport activity."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / CsCIPK6 and calcium lower citric acid content through CsCit1",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/#koag376-F7",
+            "label": "Figure 7"
+          }
+        },
+        {
+          "gene": "CsCIPK6",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "CsCIPK6-Ri",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "金柑果实和柑橘愈伤组织中RNA干扰均使柠檬酸含量升高；愈伤组织中CsCit1水平降低。",
+            "en": "RNA interference increased citric acid content in kumquat fruits and citrus calli; CsCit1 levels decreased in calli."
+          },
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / CsCIPK6 and calcium lower citric acid content through CsCit1",
+            "kind": "open_text"
+          },
+          "figure": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/#koag376-F7",
+            "label": "Figure 7"
+          }
+        },
+        {
+          "gene": "CsCBL1",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "与CsCIPK6相互作用；该相互作用定位于细胞质和细胞核。",
+            "en": "Interacts with CsCIPK6; the interaction was localized to the cytoplasm and nucleus."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The calcium sensor proteins CsCBL1 and CsCBL7 recruit CsCIPK6 to different subcellular locations",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsCBL7",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "与CsCIPK6相互作用；该相互作用定位于液泡膜，且CsCBL7使CsCIPK6-GFP募集并锚定于液泡膜。",
+            "en": "Interacts with CsCIPK6 at the tonoplast; CsCBL7 recruited and anchored CsCIPK6-GFP there."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The calcium sensor proteins CsCBL1 and CsCBL7 recruit CsCIPK6 to different subcellular locations",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsCBL4",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "与CsCIPK6的体内LCI互作信号未检出。",
+            "en": "No in vivo LCI interaction signal with CsCIPK6 was detected."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The calcium sensor proteins CsCBL1 and CsCBL7 recruit CsCIPK6 to different subcellular locations",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsCBL5",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "与CsCIPK6的体内LCI互作信号未检出。",
+            "en": "No in vivo LCI interaction signal with CsCIPK6 was detected."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The calcium sensor proteins CsCBL1 and CsCBL7 recruit CsCIPK6 to different subcellular locations",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsCIPK14",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "comparative",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "作为阴性对照，未观察到与CsAGL9的BiFC信号，也未观察到与CsCit1的BiFC互作信号。",
+            "en": "Used as a negative control; no BiFC signal was observed with CsAGL9 or CsCit1."
+          },
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / CsCIPK6 interacts with and phosphorylates CsAGL9 to enhance its transcriptional activation",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsGAD4",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "expression",
+          "expression": {
+            "zh": "柑橘愈伤组织中，CsCit1过表达时CsGAD4转录水平显著上调，CsCit1 RNA干扰时显著下调。",
+            "en": "In citrus calli, CsGAD4 transcript levels were significantly upregulated with CsCit1 overexpression and downregulated with CsCit1 RNA interference."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The tonoplast-localized CsCit1 reduces citric acid content in citrus fruits",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsGAD5",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "expression",
+          "expression": {
+            "zh": "柑橘愈伤组织中，CsCit1过表达时CsGAD5转录水平显著上调，CsCit1 RNA干扰时显著下调。",
+            "en": "In citrus calli, CsGAD5 transcript levels were significantly upregulated with CsCit1 overexpression and downregulated with CsCit1 RNA interference."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The tonoplast-localized CsCit1 reduces citric acid content in citrus fruits",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsACL1",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "expression",
+          "expression": {
+            "zh": "柑橘愈伤组织中，CsCit1过表达时CsACL1转录水平显著上调，CsCit1 RNA干扰时显著下调。",
+            "en": "In citrus calli, CsACL1 transcript levels were significantly upregulated with CsCit1 overexpression and downregulated with CsCit1 RNA interference."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896942/",
+            "label": "Results / The tonoplast-localized CsCit1 reduces citric acid content in citrus fruits",
+            "kind": "open_text"
+          }
+        },
+        {
+          "gene": "CsCit1",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "柑橘和番茄果实柠檬酸水平下降；摘要未报告辣椒表型。",
+            "en": "Citrate levels decreased in citrus and tomato fruits; the abstract reports no pepper phenotype."
+          },
+          "function": {
+            "zh": "摘要称其为液泡膜柠檬酸转运蛋白；过表达降低柑橘和番茄果实柠檬酸。",
+            "en": "The abstract identifies it as a tonoplast citrate transporter; overexpression lowered citrate in citrus and tomato fruits."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag376",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CsAGL9",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "reported_elsewhere",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未单独报告CsAGL9表型。",
+            "en": "The abstract does not report a phenotype for CsAGL9 itself."
+          },
+          "function": {
+            "zh": "摘要报告CsAGL9激活CsCit1转录。",
+            "en": "The abstract reports that CsAGL9 activates CsCit1 transcription."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag376",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CsCIPK6",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要报告CsCIPK6介导或钙诱导的柠檬酸下降依赖CsCit1及其磷酸化。",
+            "en": "The abstract reports that CsCIPK6-mediated or calcium-induced citrate reduction requires CsCit1 and its phosphorylation."
+          },
+          "function": {
+            "zh": "摘要报告CsCIPK6增强CsAGL9转录活性，并参与CsCit1磷酸化调控。",
+            "en": "The abstract reports that CsCIPK6 enhances CsAGL9 transcriptional activity and participates in regulation of CsCit1 phosphorylation."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag376",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CsCBL1",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未单独报告CsCBL1表型。",
+            "en": "The abstract does not report a phenotype for CsCBL1 itself."
+          },
+          "function": {
+            "zh": "摘要报告CsCBL1为钙传感器，并与CsCIPK6相互作用；其定位于细胞核。",
+            "en": "The abstract reports that CsCBL1 is a calcium sensor that interacts with CsCIPK6 and is localized to the nucleus."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag376",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CsCBL7",
+          "gene_id": "",
+          "species": "Citrus sinensis",
+          "allele": "",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "摘要未单独报告CsCBL7表型。",
+            "en": "The abstract does not report a phenotype for CsCBL7 itself."
+          },
+          "function": {
+            "zh": "摘要报告CsCBL7为定位于液泡膜的钙传感器，与CsCIPK6形成复合体参与CsCit1磷酸化。",
+            "en": "The abstract reports that CsCBL7 is a tonoplast-localized calcium sensor that forms a complex with CsCIPK6 to participate in CsCit1 phosphorylation."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag376",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        }
+      ],
+      "reviewed_parts": 1,
+      "total_parts": 2,
+      "checked_on": "2026-12-25"
+    },
+    "entry_type": "backfill",
+    "revision": 1,
+    "openalex": {
+      "status": "matched",
+      "match_method": "doi_title",
+      "checked_at": "2026-12-25T11:09:59.967237+00:00",
+      "source_updated_at": "2026-12-25T07:10:31.123549",
+      "id": "https://openalex.org/W7254143082",
+      "doi": "10.1093/plcell/koag376",
+      "cited_by_count": 0,
+      "referenced_works_count": 60,
+      "counts_by_year": [],
+      "authors": [
+        {
+          "name": "Siyang Gao",
+          "url": "https://openalex.org/A5088927602",
+          "orcid": "https://orcid.org/0000-0001-9601-5060"
+        },
+        {
+          "name": "Manqiao Li",
+          "url": "https://openalex.org/A5055562054",
+          "orcid": "https://orcid.org/0009-0005-3266-2521"
+        },
+        {
+          "name": "Zeqi Zhao",
+          "url": "https://openalex.org/A5023024192",
+          "orcid": "https://orcid.org/0009-0006-4730-1232"
+        },
+        {
+          "name": "Zuolin Mao",
+          "url": "https://openalex.org/A5066673306",
+          "orcid": "https://orcid.org/0009-0002-2686-9671"
+        },
+        {
+          "name": "Ziyan Liu",
+          "url": "https://openalex.org/A5170692932",
+          "orcid": null
+        },
+        {
+          "name": "Xiaoke Shang",
+          "url": "https://openalex.org/A5018626879",
+          "orcid": "https://orcid.org/0009-0004-3915-598X"
+        },
+        {
+          "name": "Chao He",
+          "url": "https://openalex.org/A5139963414",
+          "orcid": "https://orcid.org/0009-0007-1558-129X"
+        },
+        {
+          "name": "Shuhang Zhang",
+          "url": "https://openalex.org/A5170592249",
+          "orcid": null
+        },
+        {
+          "name": "Ji‐Hong Liu",
+          "url": "https://openalex.org/A5100422744",
+          "orcid": "https://orcid.org/0000-0001-6686-1629"
+        },
+        {
+          "name": "Ren‐Jie Tang",
+          "url": "https://openalex.org/A5030220821",
+          "orcid": "https://orcid.org/0000-0003-0323-7348"
+        },
+        {
+          "name": "Sheng Luan",
+          "url": "https://openalex.org/A5050079096",
+          "orcid": "https://orcid.org/0000-0002-8375-8276"
+        },
+        {
+          "name": "Chunlong Li",
+          "url": "https://openalex.org/A5101597500",
+          "orcid": "https://orcid.org/0000-0002-4693-2925"
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Huazhong Agricultural University",
+          "url": "https://openalex.org/I204823248",
+          "country": "CN"
+        },
+        {
+          "name": "University of California, Berkeley",
+          "url": "https://openalex.org/I95457486",
+          "country": "US"
+        }
+      ],
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://academic.oup.com/plcell/article-pdf/38/12/koag376/75422307/koag376.pdf",
+      "pdf_url": "https://academic.oup.com/plcell/article-pdf/38/12/koag376/75422307/koag376.pdf",
+      "is_retracted": false
+    },
+    "metadata": {
+      "status": "matched",
+      "bibliography": {
+        "title": "Calcium sensor-kinase modules activate a tonoplast citrate transporter to reduce citrus fruit citrate content",
+        "doi": "10.1093/plcell/koag376",
+        "journal": "The Plant Cell",
+        "date": "2026-12-22",
+        "authors": [
+          {
+            "family": "Gao",
+            "given": "Siyang"
+          },
+          {
+            "family": "Li",
+            "given": "Mengdi"
+          },
+          {
+            "family": "Zhao",
+            "given": "Zeqi"
+          },
+          {
+            "family": "Mao",
+            "given": "Zuolin"
+          },
+          {
+            "family": "Liu",
+            "given": "Ziyan"
+          },
+          {
+            "family": "Shang",
+            "given": "Xiangming"
+          },
+          {
+            "family": "He",
+            "given": "Chao"
+          },
+          {
+            "family": "Zhang",
+            "given": "Shuhang"
+          },
+          {
+            "family": "Liu",
+            "given": "Ji-Hong"
+          },
+          {
+            "family": "Tang",
+            "given": "Ren-Jie"
+          },
+          {
+            "family": "Luan",
+            "given": "Sheng"
+          },
+          {
+            "family": "Li",
+            "given": "Chunlong"
+          }
+        ],
+        "type": "journal-article"
+      },
+      "differences": [
+        {
+          "zh": "出版方日期 2026-12-22 与原周报日期 2026-12-01 不同；保留历史记录。",
+          "en": "Publisher date 2026-12-22 differs from archived date 2026-12-01; the historical record is preserved."
+        }
+      ],
+      "relations": [],
+      "updates": [],
+      "checked_at": "2026-12-25T11:13:59.383447+00:00",
+      "source_url": "https://api.crossref.org/works/10.1093%2Fplcell%2Fkoag376",
+      "update_check": "completed"
+    },
+    "issues": [
+      "2026-12-25"
+    ],
+    "related_papers": []
+  },
+  {
+    "title": "LED ARRANGEMENT PRESERVING PLANT ARCHITECTURE AND PRODUCTIVITY OF HYDROPONIC CAPSICUM ANNUUM L.",
+    "date": "2026-12-23",
+    "journal": "Vegetable and Melon Growing",
+    "kind": "期刊记录（审稿状态请核对原文）",
+    "url": "https://doi.org/10.32717/0131-0062-2026-80-83-94",
+    "priority": "快速浏览",
+    "tags": [
+      "辣椒",
+      "栽培管理",
+      "光照",
+      "早期产量",
+      "直接物种研究"
+    ],
+    "heading": "辣椒水培试验显示顶光与侧光组合可兼顾植株形态和早期结实，是直接的栽培性状证据",
+    "sections": [
+      {
+        "label": "真正的新发现",
+        "text": "该辣椒栽培试验比较三种光通量方向，并在上层叶片光子通量密度相同的条件下发现，70%顶光加30%侧向光的组合与更高干物质、花芽/花数及坐果数相关，同时植株偏斜和冠层不对称较小。全侧向倾斜光虽增加生物量，但形态偏斜较明显。",
+        "kind": "reported"
+      },
+      {
+        "label": "机制或方法上的关键点",
+        "text": "研究通过调节并实测上层叶片光子通量密度，试图把光照几何与入射光强的影响分开；处理仅在光通量方向上不同，并记录连续形态指标及试验末端生物量和坐果。摘要称为单因素盆栽试验，且后续仍需扩大侧向光比例范围并延长至商品果采收。",
+        "kind": "reported"
+      },
+      {
+        "label": "与你的辣椒研究关系",
+        "text": "这是直接的辣椒种植性状结果，可为温室/水培条件下保持株型并提升早期生殖生长提供管理线索。它不是基因、TF网络或表观遗传研究，也不能用于推断DNA甲基化或组蛋白标记变化。",
+        "kind": "application"
+      },
+      {
+        "label": "对22组织图谱的具体启示",
+        "text": "该研究不提供RNA-seq、ATAC-seq、CUT&Tag或WGBS数据，也未分析果实成熟TF网络，因此对22组织分子图谱的直接启示有限。若后续把光照处理纳入图谱，可将组织、发育阶段和光处理严格区分；这只是研究设计启示，摘要未提供分子层面结果。",
+        "kind": "application"
+      },
+      {
+        "label": "需要注意",
+        "text": "摘要描述的是早期生产表现而非完整商品果产量，且试验对象为特定辣椒品种；结果推广到其他品种、环境和商业规模前需再验证。光照设备成本节省也不能仅由本试验的生物学结果推定。",
+        "kind": "limitation"
+      },
+      {
+        "label": "建议优先看",
+        "text": "优先核对光强等化的试验条件、组合照明下株型与坐果指标，以及全倾斜照明的形态代价；再关注作者提出的延长至商品果采收的验证需求。",
+        "kind": "reading"
+      }
+    ],
+    "classification": {
+      "species": [],
+      "process": [],
+      "regulation": [],
+      "methods": [],
+      "evidence_type": [],
+      "article_type": []
+    },
+    "translations": {
+      "en": {
+        "heading": "A hydroponic pepper trial finds that combined overhead and side lighting can preserve plant form while supporting early fruit set, providing direct cultivation-trait evidence",
+        "sections": [
+          {
+            "label": "What is new",
+            "text": "This pepper cultivation trial compared three photon-flux directions and, at equal photon flux density at the upper leaf layer, found that a combination of 70% overhead and 30% lateral light was associated with greater dry mass, bud/flower number, and fruit set, alongside less plant-axis deviation and canopy asymmetry. Fully inclined lateral lighting also increased biomass but produced more pronounced morphological deviation."
+          },
+          {
+            "label": "Mechanistic or methodological key point",
+            "text": "The study adjusted and measured photon flux density at the upper leaf layer to try to separate lighting geometry from incident light intensity; treatments differed only in photon-flux direction, and serial morphology indicators plus endpoint biomass and fruit set were recorded. The abstract describes a single-factor pot experiment, with a need for a broader range of lateral-light fractions and extension through marketable-fruit harvest."
+          },
+          {
+            "label": "Relevance to pepper research",
+            "text": "This is a direct pepper cultivation-trait result and provides a management lead for maintaining plant form while supporting early reproductive growth in greenhouse/hydroponic conditions. It is not a gene, TF-network, or epigenetics study and cannot be used to infer changes in DNA methylation or histone marks."
+          },
+          {
+            "label": "Implications for the 22-tissue atlas",
+            "text": "The study provides no RNA-seq, ATAC-seq, CUT&Tag, or WGBS data and does not analyze fruit-ripening TF networks, so its direct implications for the 22-tissue molecular atlas are limited. If lighting treatments are later included in an atlas, tissue, developmental stage, and light treatment could be kept distinct; this is only a study-design implication, and the abstract reports no molecular results."
+          },
+          {
+            "label": "Limitations",
+            "text": "The abstract describes early production performance rather than full marketable-fruit yield, and the trial used a specific pepper cultivar; results need further validation before being generalized to other cultivars, environments, or commercial scales. Equipment-cost savings cannot be inferred from the biological results of this trial alone."
+          },
+          {
+            "label": "What to read first",
+            "text": "First check the equalized-light experimental conditions, plant-form and fruit-set indicators under combined lighting, and the morphological cost of fully inclined lighting; then consider the authors' proposed validation through marketable-fruit harvest."
+          }
+        ]
+      }
+    },
+    "doi": "10.32717/0131-0062-2026-80-83-94",
+    "evidence": {
+      "source_type": "abstract",
+      "reading_depth": "仅摘要",
+      "verification": "待核验",
+      "classification_status": "由摘要自动归类，待核验",
+      "source_url": "https://doi.org/10.32717/0131-0062-2026-80-83-94",
+      "retrieved_at": "2026-12-25T11:07:25.039422+00:00",
+      "abstract": "Purpose. To quantify the effect of the geometry of the light field produced by light-emitting diode sources on the morphometric structure, biomass accumulation and partitioning, and early productivity of hot pepper cv. Uhorskyi Zhovtyi grown in an ebb-and-flow module, and to substantiate a mutual arrangement of luminaires that combines the greatest biomass gain with retention of a technologically acceptable plant shape. Methods. A single-factor pot experiment comprised three lighting layouts differing solely in the direction of the photon flux: vertical from above (90°, control), inclined from above and aside (45°), and combined (70 % of the flux from above plus 30 % laterally at 45°). An individual plant served as the recording unit, with five replicates per treatment. The key methodological condition was equalisation of photon flux density at the upper leaf layer using a quantum sensor: without such correction, inclined incidence would have lowered irradiance of a horizontal surface by roughly 29 % under the cosine law, and the effects of geometry and intensity could not have been separated. All remaining factors were kept identical. Plant height, stem diameter, deviation of the axis, crown projection radii on the lit and shaded sides, and the number of buds and flowers were measured on days 0, 7, 14, 21 and 28; fresh and dry mass of shoots and roots and the number of set fruits were determined at the end of the recording period. Data were processed by analysis of variance with the least significant difference at the 5 % level, together with correlation and regression analysis. Results. The combined layout raised total dry mass by 31.6 %, stem diameter by 28.9 %, the number of buds and flowers by 58.1 % and the number of set fruits by 65.2 % relative to the control, while stem deviation reached only 5.0° and the crown asymmetry index only 1.060. Fully inclined lighting produced a smaller mass gain (18.9 %) yet caused axis deviation of 20.1° and asymmetry of 1.824, exceeding the limits acceptable for unsupported cultivation. Height and stem thickness responded in opposite directions, so the compactness index proved the most sensitive integral indicator, with over 99 % of its variation attributable to the lighting layout. Discussion. The findings agree with earlier work on intra-canopy supplementary lighting of tomato and sweet pepper, in which combining overhead and lateral fluxes rather than substituting one for the other delivered the greatest agronomic benefit. Root dry mass increased more strongly than shoot dry mass, indicating an improvement in the whole-plant carbon balance rather than redistribution of a limited resource between organs. Conclusions. For modular hydroponic units, a flux split of 70 % vertically from above and 30 % laterally at 45° is advisable, subject to instrumental control of total photon flux density. The layout is achieved by rearranging existing equipment, requires no additional installed power, and increases productivity at a technologically acceptable degree of plant deformation. Refining the optimum share of the lateral component in smaller increments and extending the trial to marketable fruit harvest are promising next steps.",
+      "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+    },
+    "id": "paper-da06c1e0b6f6cc82",
+    "gene_evidence": {
+      "status": "not_reported",
+      "scope": "abstract",
+      "rows": [],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-25"
+    },
+    "entry_type": "weekly",
+    "revision": 1,
+    "openalex": {
+      "status": "not_found",
+      "last_attempt_at": "2026-12-25T11:10:00.372372+00:00"
+    },
+    "metadata": {
+      "status": "matched",
+      "bibliography": {
+        "title": "LED ARRANGEMENT PRESERVING PLANT ARCHITECTURE AND PRODUCTIVITY OF HYDROPONIC CAPSICUM ANNUUM L.",
+        "doi": "10.32717/0131-0062-2026-80-83-94",
+        "journal": "Vegetable and Melon Growing",
+        "date": "2026-12-23",
+        "authors": [
+          {
+            "family": "Kovalov",
+            "given": "M.М."
+          }
+        ],
+        "type": "journal-article"
+      },
+      "differences": [],
+      "relations": [],
+      "updates": [],
+      "checked_at": "2026-12-25T11:14:03.297381+00:00",
+      "source_url": "https://api.crossref.org/works/10.32717%2F0131-0062-2026-80-83-94",
+      "update_check": "completed"
+    },
+    "issues": [
+      "2026-12-25"
     ],
     "related_papers": []
   }
