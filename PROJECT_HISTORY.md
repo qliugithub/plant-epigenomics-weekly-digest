@@ -19,3 +19,8 @@ This log tracks maintenance, verification and release status. It contains no cre
 - Daily maintenance: prioritize source-backed gaps and new evidence; no synthetic data or paid API calls. The repository's existing publish workflow will build and regression-test before deployment. Deployment verification pending.
 
 - Deployment verified: [run 52892797459](https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52892797459) completed successfully, including build (74 bilingual papers, 20 pinned issues), all regression checks (private gene directory, ID and expression search), and Pages deploy. Source commit `605fea2beb2cbd5b4030e9e1723e3260a527e19c`.
+
+## 2026-12-31 — Cross-species literature integration
+
+- Extended daily curation to verify the source species and gene ID, then use public pepper reference-mapping records to identify Zunla-1 v3.0 candidates. Keep current full-isoform and historical comparison cohorts distinct, preserve tied/ranked candidate alternatives, and label reciprocal and syntenic evidence separately. Link to original atlas gene pages rather than treating sequence similarity as proof of functional conservation.
+- Initial verification: queried six exact tomato gene IDs in the public [Pepper Gene ID Converter](https://qliugithub.github.io/pepper-id-conversion/) and checked the separate current and historical comparison evidence. Atlas expression was assessed read-only; unpublished values are not included in this repository. No website source, authentication, or scientific data changes were made. Future directory additions use public mapping and published evidence only unless private-data storage is explicitly authorized.
