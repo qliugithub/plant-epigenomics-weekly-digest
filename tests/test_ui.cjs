@@ -84,3 +84,26 @@ assert(text(geneBox).includes('CaBBM'));
 searchBox.value='CaT2T12g02487 雄蕊';searchBox.oninput();
 assert(text(geneBox).includes('CaBBM')&&!text(geneBox).includes('CaCRK10'));
 console.log('PASS: private gene directory, ID and expression search.');
+
+/* Owner-only integration overlay: mapping IDs are independent of original paper IDs. */
+const atlasFixture={schema_version:1,mapping_source:'https://example.org/mapping',entries:[
+ {species:'Capsicum annuum',gene:'CaBBM',source_id:'CaT2T12g02487',source_assembly:'CaT2T G1-36576',
+  candidates:[{zlc:'ZLC12G0024950',cohort:'current',evidence:'reciprocal',identity:100,qcov:100,tcov:100,bits:1219,synteny:689},
+              {zlc:'ZLC12G0024960',cohort:'historical',evidence:'directional',rank:2,identity:90,qcov:90,tcov:90}]},
+ {species:'Solanum lycopersicum',gene:'CaBBM',source_id:'Solyc99g999999',source_assembly:'Fixture',
+  candidates:[{zlc:'ZLC99G9999999',cohort:'current',identity:99}]}
+]};
+run("privateCards.set('gene-atlas-links-v1',"+JSON.stringify(atlasFixture)+");view='genes';topicId='';lang='zh';unlocked=true;render()");
+const atlasHost=document.getElementById('papers');
+assert(text(atlasHost).includes('PepperENCODE 同源基因')&&text(atlasHost).includes('辣椒多组学证据'));
+assert(text(atlasHost).includes('ZLC12G0024950')&&text(atlasHost).includes('ZLC12G0024960'));
+assert(!text(atlasHost).includes('ZLC99G9999999'));
+const mappedSearch=walk(document.getElementById('tools')).find(n=>n.type==='search');
+mappedSearch.value='ZLC12G0024950';mappedSearch.oninput();
+assert(text(atlasHost).includes('CaBBM')&&!text(atlasHost).includes('CaCRK10'));
+assert(walk(atlasHost).some(n=>typeof n.href==='string'&&n.href.startsWith('https://pepperatlas.org/gene.html?gene=ZLC12G0024950')));
+run("lang='en';render()");
+assert(text(atlasHost).includes('PepperENCODE homologs')&&text(atlasHost).includes('Pepper multi-omics evidence'));
+run("unlocked=false;view='genes';render()");
+assert.equal(document.getElementById('papers').children.length,0);
+console.log('PASS: owner-only atlas overlay, exact species and source ID, candidate search, original atlas link, bilingual columns and signed-out isolation.');

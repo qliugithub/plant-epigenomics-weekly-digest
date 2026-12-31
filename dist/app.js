@@ -240,7 +240,31 @@ function geneDirectory(){
  const value=(r,k)=>r[k]?.[lang]||r[k]?.en||r[k]?.zh||'';
  const id=({r})=>[r.species||'?',r.gene_id||r.gene].join('|').toLowerCase();
  const source=({r})=>r.source?.kind==='abstract'?'abstract':'full';
- const search=el('input');search.type='search';search.placeholder=zh('基因名、ID、表型、表达、文章标题或 DOI','Gene, ID, phenotype, expression, title or DOI');
+ // The atlas overlay is fetched by the existing owner-only Supabase query, never bundled into Pages.
+ const atlas=unlocked?privateCards.get('gene-atlas-links-v1'):null;
+ const mappingEntries=atlas?.schema_version===1&&Array.isArray(atlas.entries)?atlas.entries:[];
+ const validZLC=x=>typeof x==='string'&&/^ZLC\d{2}G\d{7}$/.test(x);
+ const atlasURL=z=>'https://pepperatlas.org/gene.html?gene='+encodeURIComponent(z)+'&lang='+lang+'&reg_scope=core&reg_upstream=0&reg_downstream=0';
+ function matchesAtlas(r){
+  const native=typeof r.gene_id==='string'?r.gene_id.replace(/\.\d+$/,''):'';
+  if(/^Capsicum\s/i.test(r.species||'')&&validZLC(native))return {source_id:r.gene_id,source_assembly:'Zunla-1 v3.0',candidates:[{zlc:native,cohort:'native'}]};
+  const species=(r.species||'').trim().toLowerCase();
+  const gene=(r.gene||'').trim().toLowerCase();
+  const same=mappingEntries.filter(x=>x&&typeof x.species==='string'&&x.species.toLowerCase()===species&&typeof x.source_id==='string'&&
+    (r.gene_id? x.source_id===r.gene_id : typeof x.gene==='string'&&x.gene.toLowerCase()===gene));
+  if(same.length!==1)return null;
+  const entry=same[0];return {...entry,candidates:Array.isArray(entry.candidates)?entry.candidates.filter(x=>x&&validZLC(x.zlc)):[]};
+ }
+ const targetIDs=e=>[...new Set((e?.candidates||[]).map(x=>x.zlc))];
+ const percent=x=>typeof x==='number'&&Number.isFinite(x)?x.toFixed(2)+'%':'—';
+ function mappingEvidence(x){
+  if(x.cohort==='native')return zh('原生 ZLC ID','Native ZLC ID');
+  const cohort=x.cohort==='current'?zh('全异构体','Full-isoform'):x.cohort==='historical'?'v126':zh('版本待核对','Cohort unverified');
+  const ev=x.evidence==='reciprocal'?'RBH':x.evidence==='tied'?zh('并列','Tied'):zh('单向','Directional');
+  const rank=Number.isInteger(x.rank)?' · '+zh('排名','Rank')+' '+x.rank:'';
+  return cohort+' · '+ev+rank+' · '+zh('一致性','Identity')+' '+percent(x.identity)+' · Q/T '+percent(x.qcov)+' / '+percent(x.tcov)+' · '+(x.synteny!=null?zh('共线性块','Synteny block')+' '+x.synteny:zh('共线性未评估/未保留','Synteny not assessed/retained'));
+ }
+ const search=el('input');search.type='search';search.placeholder=zh('基因名、ID、辣椒同源 ID、表型、表达或 DOI','Gene, ID, pepper homolog ID, phenotype, expression or DOI');
  search.setAttribute('aria-label',search.placeholder);
  search.setAttribute('style','flex:1 1 300px;min-width:0;padding:9px');
  const select=(title,items)=>{
@@ -252,18 +276,18 @@ function geneDirectory(){
  const scope=select(zh('全部出处','All sources'),[['full',zh('全文证据','Full text')],['abstract',zh('仅摘要','Abstract only')]]);
  const expression=el('input');expression.type='checkbox';const only=el('label','',zh('有表达记录','With expression'));only.prepend(expression);
  const host=$('papers'),tools=$('tools');
- const count=el('p','gene-scope');$('topic-content').append(count);
+ const count=el('p','gene-scope');$('topic-content').append(count);$('topic-content').append(el('p','gene-scope',zh('同源关系为计算候选，当前与历史比较分别列出；原站保留所有科研数据及登录保护。多组学栏链接到原站，并不证明已经检测到该信号。','Homology is computational candidate evidence; current and historical comparisons remain separate. Multi-omics links open the protected original atlas and do not prove a signal was detected.')));
  $('summary').textContent=zh('仅收录有出处的记录。物种指基因来源，异源实验另见表型。关联候选不等于已验证基因，空白表示缺少可核验证据。','Source-backed records only. Species denotes gene origin. Association does not establish causality. Missing data are shown as dashes.');
  const rows=()=>records.filter(x=>{
   const {p,r}=x;
   if(species.value&&r.species!==species.value||evidence.value&&r.type!==evidence.value||scope.value&&source(x)!==scope.value||expression.checked&&!value(r,'expression'))return false;
-  const str=[r.gene,r.gene_id,r.species,r.allele,p.title,p.heading,p.doi,p.url,r.source?.label,...['function','phenotype','expression'].flatMap(k=>[r[k]?.zh,r[k]?.en])].join(' ').toLowerCase();
+  const mapped=matchesAtlas(r);const str=[r.gene,r.gene_id,r.species,r.allele,p.title,p.heading,p.doi,p.url,r.source?.label,mapped?.source_id,...targetIDs(mapped),...['function','phenotype','expression'].flatMap(k=>[r[k]?.zh,r[k]?.en])].join(' ').toLowerCase();
   return (search.value||'').trim().toLowerCase().split(/\s+/).every(q=>str.includes(q));
  }).sort((a,b)=>a.r.gene.localeCompare(b.r.gene,'en',{numeric:true})||id(a).localeCompare(id(b))||b.p.date.localeCompare(a.p.date));
- const columns=zh(['基因名 / 注释','基因 ID','物种','材料 / 位点','证据类型','表达','表型 / 关联性状','功能','文章','DOI','出处','原文','ID 来源'],['Gene / product','Gene ID','Species','Material / locus','Evidence','Expression','Phenotype / trait','Function','Article','DOI','Source','URL','ID source']);
+ const columns=zh(['基因名 / 注释','基因 ID','物种','材料 / 位点','证据类型','表达','表型 / 关联性状','功能','文章','DOI','出处','原文','ID 来源','PepperENCODE 同源基因','辣椒多组学证据','映射查询 ID','映射源基因组','映射证据','映射出处'],['Gene / product','Gene ID','Species','Material / locus','Evidence','Expression','Phenotype / trait','Function','Article','DOI','Source','URL','ID source','PepperENCODE homologs','Pepper multi-omics evidence','Mapping query ID','Mapping source assembly','Mapping evidence','Mapping source']);
  function exportRows(){
   const clean=s=>String(s||'').replace(/[\t\r\n]/g,' ').replace(/^([=+@-])/,"'$1");
-  const data=rows().map(({p,r})=>[r.gene,r.gene_id,r.species,r.allele,t('geneType_'+r.type),value(r,'expression'),value(r,'phenotype'),value(r,'function'),p.title,p.doi||p.metadata?.bibliography?.doi,r.source?.label,r.source?.url,r.id_source?.url]);
+  const data=rows().map(({p,r})=>{const mapped=matchesAtlas(r);return [r.gene,r.gene_id,r.species,r.allele,t('geneType_'+r.type),value(r,'expression'),value(r,'phenotype'),value(r,'function'),p.title,p.doi||p.metadata?.bibliography?.doi,r.source?.label,r.source?.url,r.id_source?.url,targetIDs(mapped).join('; '),targetIDs(mapped).map(atlasURL).join('; '),mapped?.source_id,mapped?.source_assembly,(mapped?.candidates||[]).map(x=>x.zlc+': '+mappingEvidence(x)).join('; '),mapped?safeURL(atlas?.mapping_source)?atlas.mapping_source:'':''];});
   download('gene-evidence.tsv','\uFEFF'+[columns,...data].map(row=>row.map(clean).join('\t')).join('\n'),'text/tab-separated-values;charset=utf-8');
  }
  function draw(){
@@ -276,8 +300,8 @@ function geneDirectory(){
   if(!items.length){host.append(el('p','empty',t('noResults')));return;}
   const scroll=el('div'),table=el('table'),head=el('thead'),tr=el('tr'),body=el('tbody');
   scroll.setAttribute('style','overflow:auto;max-height:72vh;background:white;border:1px solid #dce4dc;border-radius:12px');
-  table.setAttribute('style','width:100%;min-width:1080px;border-collapse:collapse;font-size:14px;line-height:1.55;text-align:left');
-  for(const title of [columns[0]+' / ID',columns[2],columns[4],columns[5],columns[6],columns[8]]){
+  table.setAttribute('style','width:100%;min-width:1580px;border-collapse:collapse;font-size:14px;line-height:1.55;text-align:left');
+  for(const title of [columns[0]+' / ID',columns[2],columns[4],columns[5],columns[6],columns[8],columns[13],columns[14]]){
    const th=el('th','',title);th.setAttribute('style','position:sticky;top:0;padding:12px;background:#21543d;color:white');tr.append(th);
   }
   head.append(tr);table.append(head,body);scroll.append(table);host.append(scroll);
@@ -286,18 +310,34 @@ function geneDirectory(){
    function cell(width,...nodes){const c=el('td');c.setAttribute('style','vertical-align:top;border-bottom:1px solid #dce4dc;padding:12px;overflow-wrap:anywhere;width:'+width+'%');c.append(...nodes);row.append(c);}
    const gap=()=>el('br');
    const gene=button(r.gene,()=>{search.value=r.gene_id||r.gene;draw();},'tag');
-   cell(16,gene,gap(),el('code','',r.gene_id||'—'));
-   cell(12,el('em','',r.species||'—'));
-   cell(13,el('strong','',t('geneType_'+r.type)),gap(),el('small','',r.allele||''));
-   cell(16,el('span','',value(r,'expression')||'—'));
+   cell(12,gene,gap(),el('code','',r.gene_id||'—'));
+   cell(8,el('em','',r.species||'—'));
+   cell(10,el('strong','',t('geneType_'+r.type)),gap(),el('small','',r.allele||''));
+   cell(12,el('span','',value(r,'expression')||'—'));
    const outcome=el('div','',value(r,'phenotype')||'—');
    if(value(r,'function')){const details=el('details');details.append(el('summary','',columns[7]),el('small','',value(r,'function')));outcome.append(details);}
-   cell(20,outcome);
+   cell(16,outcome);
    const refs=el('div');refs.append(link(p.title,paperHref(p.id)),gap(),el('small','',p.journal+' · '+p.date),gap());
    if(safeURL(r.source?.url))refs.append(external((source(x)==='full'?zh('全文','Full text'):zh('摘要','Abstract'))+' · '+r.source.label,r.source.url));
    if(safeURL(r.id_source?.url))refs.append(gap(),external('ID · '+r.id_source.label,r.id_source.url));
    if(safeURL(r.figure?.url))refs.append(gap(),external(r.figure.label,r.figure.url));
-   cell(23,refs);body.append(row);
+   cell(18,refs);
+   const mapped=matchesAtlas(r),ids=targetIDs(mapped),mappingBox=el('div'),atlasBox=el('div');
+   if(mapped){
+    mappingBox.append(el('small','',mapped.source_id+' · '+(mapped.source_assembly||'—')));
+    if(safeURL(mapped.id_source))mappingBox.append(gap(),external(zh('查询 ID 来源 ↗','Query ID source ↗'),mapped.id_source));
+    if(mapped.notice==='ambiguous_source')mappingBox.append(gap(),el('small','',zh('来源基因组待确定','Ambiguous source genome')));
+    if(mapped.notice==='historical_only')mappingBox.append(gap(),el('small','',zh('仅历史索引有保留候选','Historical index only')));
+    for(const z of ids){
+     const item=el('div');item.append(el('strong','',z));
+     for(const hit of mapped.candidates.filter(x=>x.zlc===z))item.append(gap(),el('small','',mappingEvidence(hit)));
+     mappingBox.append(gap(),item);
+     atlasBox.append(external(z+' ↗',atlasURL(z)),gap(),el('small','',zh('22组织表达 / 表观组学原站','22-tissue expression / epigenomics')),gap());
+    }
+    if(safeURL(atlas?.mapping_source)&&mapped.candidates.some(x=>x.cohort!=='native'))mappingBox.append(gap(),external(zh('比对来源 ↗','Mapping source ↗'),atlas.mapping_source));
+   }else mappingBox.append(el('small','',zh('待核验','Pending verification')));
+   if(!ids.length)atlasBox.append(el('small','','—'));
+   cell(15,mappingBox);cell(9,atlasBox);body.append(row);
   }
  }
  search.oninput=draw;species.onchange=evidence.onchange=scope.onchange=expression.onchange=draw;
