@@ -101,7 +101,7 @@ assert(!text(atlasHost).includes('ZLC99G9999999'));
 const mappedSearch=walk(document.getElementById('tools')).find(n=>n.type==='search');
 mappedSearch.value='ZLC12G0024950';mappedSearch.oninput();
 assert(text(atlasHost).includes('CaBBM')&&!text(atlasHost).includes('CaCRK10'));
-assert(walk(atlasHost).some(n=>typeof n.href==='string'&&n.href.startsWith('https://pepperatlas.org/gene.html?gene=ZLC12G0024950')));
+assert(walk(atlasHost).some(n=>typeof n.href==='string'&&n.href.startsWith('https://pepperatlas.org/gene.html?gene=ZLC12G0024950&lang=en')));
 run("lang='en';render()");
 assert(text(atlasHost).includes('PepperENCODE homologs')&&text(atlasHost).includes('Pepper multi-omics evidence'));
 run("unlocked=false;view='genes';render()");

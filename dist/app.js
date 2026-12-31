@@ -244,7 +244,7 @@ function geneDirectory(){
  const atlas=unlocked?privateCards.get('gene-atlas-links-v1'):null;
  const mappingEntries=atlas?.schema_version===1&&Array.isArray(atlas.entries)?atlas.entries:[];
  const validZLC=x=>typeof x==='string'&&/^ZLC\d{2}G\d{7}$/.test(x);
- const atlasURL=z=>'https://pepperatlas.org/gene.html?gene='+encodeURIComponent(z)+'&lang='+lang+'&reg_scope=core&reg_upstream=0&reg_downstream=0';
+ const atlasURL=z=>'https://pepperatlas.org/gene.html?gene='+encodeURIComponent(z)+'&lang=en&reg_scope=core&reg_upstream=0&reg_downstream=0';
  function matchesAtlas(r){
   const native=typeof r.gene_id==='string'?r.gene_id.replace(/\.\d+$/,''):'';
   if(/^Capsicum\s/i.test(r.species||'')&&validZLC(native))return {source_id:r.gene_id,source_assembly:'Zunla-1 v3.0',candidates:[{zlc:native,cohort:'native'}]};
