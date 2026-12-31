@@ -32,3 +32,5 @@ This log tracks maintenance, verification and release status. It contains no cre
 - Files: `dist/app.js`, `tests/test_ui.cjs`, this history. Added regression assertions for both languages, exact species and ID, linked candidate search, signed-out isolation and direct atlas links. CI build and deployment pending.
 
 - First deployment [52895727548](https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52895727548) passed all checks and deployed. Live Windows Chrome verified logged-in RIN candidate search (five historical candidates, linked source and distinct target links). Follow-up: use the atlas's existing English-only link format regardless of digest language, without changing any atlas setting.
+
+- Final English-link adjustment `23a6c9652266ec4623736a793b86e5eea6246de3` deployed in [run 52895931936](https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52895931936); regression and deploy success. Daily maintenance now appends real verified public mappings to the owner-only overlay, with no extra paid resources or unpublished measurements copied.
