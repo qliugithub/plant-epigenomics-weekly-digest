@@ -7555,6 +7555,248 @@
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-31T03:17:00+00:00",
+      "reason": "Source-verified bilingual gene evidence backfill",
+      "hash": "c187ada2fa891741b9d06b099fe8b22a18bce3a7a4687a4378b500b56dd59eb7",
+      "content": {
+        "title": "The DNA Demethylase CaDML2 Functions as a Transcriptional Activator in the Control of Pepper Fruit Ripening.",
+        "heading": "辣椒CaDML2连接启动子去甲基化、成熟转录与类胡萝卜素积累",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "摘要报告辣椒果实成熟伴随全局CHH甲基化升高及CG/CHG非CHH甲基化降低；CaDML2强烈激活，并与RIN、DIVARICATA1、CCS和NCED1等基因的表达相联系。CaDML2沉默会延迟成熟，其异源表达可恢复番茄sldml2突变体的成熟表型。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "作者提出CaDML2具有双重作用：既是DNA去甲基化酶，也能直接激活下游基因转录；其靶基因启动子胞嘧啶去甲基化与转录升高相伴，并联系ABA积累和类胡萝卜素合成。摘要还将CHH升高与RDR6/DCL2依赖的非经典RdDM途径联系起来；具体实验平台和位点级验证细节未在摘要中说明。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是辣椒成熟和色素代谢的直接研究，可为果实成熟TF网络提供CaDML2—RIN及CCS、NCED1等候选连接，并提示应同时考察甲基化变化和转录响应。研究启示：将成熟阶段、组织/细胞组成和果实色素表型纳入验证；摘要没有证明各靶基因之间的完整网络层级或所有作用均由启动子去甲基化因果介导。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在RNA-seq中追踪CaDML2及其候选靶基因的组织和发育表达，在WGBS中区分CG、CHG、CHH并检查候选启动子；用ATAC-seq及CUT&Tag的H3K4me1、H3K4me3、H3K27ac、H3K27me3补充调控状态证据。成熟果实若不属于22组织采样范围，应明确标为待补采或外部参照，不能把图谱中的相关性当成该研究的复现。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要未给出样本数量、成熟阶段设置、甲基化测定方法及各靶启动子的具体位点，因此不能据此补写测序平台或量化效应。番茄异源互补支持功能关联，但不等同于辣椒中对每个靶基因直接结合或逐个位点因果的证明；非经典RdDM路径也应保留摘要所述的依赖性边界。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先核对CaDML2沉默与异源互补的实验设计和表型判定，再看启动子甲基化与靶基因表达如何对应，以及RDR6/DCL2依赖性如何建立。重点关注RIN、CCS、NCED1等候选靶点是否分别有独立证据，避免仅凭共同变化推定完整的果实成熟TF调控网络。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Pepper CaDML2 links promoter demethylation, ripening transcription, and carotenoid accumulation",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The abstract reports that pepper fruit ripening accompanies a global increase in CHH methylation and a decrease in non-CHH CG/CHG methylation; CaDML2 is strongly activated and is associated with expression of genes including RIN, DIVARICATA1, CCS, and NCED1. CaDML2 silencing delays ripening, while its heterologous expression restores the ripening phenotype of tomato sldml2 mutants."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The authors propose that CaDML2 has a dual role: it is a DNA demethylase and can directly activate transcription of downstream genes; cytosine demethylation in target-gene promoters accompanies increased transcription and is linked to ABA accumulation and carotenoid synthesis. The abstract also connects increased CHH methylation with a non-canonical, RDR6/DCL2-dependent RdDM pathway; specific experimental platforms and locus-level validation details are not provided in the abstract."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This is a direct study of pepper ripening and pigment metabolism. It can inform fruit-ripening TF networks by providing candidate links from CaDML2 to RIN and to genes such as CCS and NCED1, and suggests that methylation changes and transcriptional responses should be examined together. Research implication: include ripening stage, tissue/cell composition, and fruit-pigment phenotypes in validation; the study does not establish the complete network hierarchy among target genes or that all effects are causally mediated by promoter demethylation."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: track CaDML2 and candidate target-gene expression across tissues and developmental stages with RNA-seq, distinguish CG, CHG, and CHH contexts in WGBS, and examine candidate promoters; complement these data with regulatory-state evidence from ATAC-seq and CUT&Tag for H3K4me1, H3K4me3, H3K27ac, and H3K27me3. If ripening fruit is outside the 22-tissue sampling design, label it explicitly as a needed additional sample or external reference; do not treat atlas correlations as a replication of this study."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract does not provide sample numbers, ripening-stage design, methylation assay, or specific sites in each target promoter, so sequencing platforms or quantitative effects should not be filled in. Tomato heterologous complementation supports a functional association but is not equivalent to demonstrating direct binding or site-by-site causality for every target in pepper; the non-canonical RdDM pathway should also be described within the dependency stated in the abstract."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the experimental design and phenotype assessment for CaDML2 silencing and heterologous complementation, then examine how promoter methylation corresponds to target-gene expression and how RDR6/DCL2 dependence was established. Pay particular attention to whether RIN, CCS, NCED1, and other candidate targets each have independent evidence, rather than inferring a complete fruit-ripening TF network from co-variation alone."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-11-10",
+        "journal": "Plant, cell & environment",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1111/pce.71044",
+        "doi": "10.1111/pce.71044",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "辣椒",
+          "果实成熟",
+          "DNA甲基化",
+          "类胡萝卜素",
+          "转录因子网络"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1111/pce.71044",
+          "retrieved_at": "2026-11-13T06:35:10.943770+00:00",
+          "abstract": "Fruit ripening is controlled by intertwined hormonal, transcriptional, and epigenetic networks. Although DNA methylation dynamics modulate ripening in several species, their regulatory effects on non-climacteric pepper (Capsicum annuum) fruit ripening and carotenoid-based secondary metabolism remain poorly understood. Here, pepper fruit ripening was accompanied by global CHH hypermethylation and non‑CHH (CG/CHG) hypomethylation. CHH methylation was associated with the activation of a non‑canonical, RDR6/DCL2‑dependent RNA-directed DNA methylation (RdDM) pathway, whereas non‑CHH demethylation was correlated with the strong activation of the DNA demethylase DEMETER-like 2 (CaDML2). CaDML2 not only functions as a DNA demethylase but also directly activates the transcription of downstream target genes, including RIN, DIVARICATA1, capsanthin/capsorubin synthase (CCS), and the abscisic acid (ABA) biosynthesis-related gene NCED1. Moreover, CaDML2-induced demethylation of cytosines within the promoter regions of these target genes leads to increased transcription, thereby promoting ABA accumulation and enhancing carotenoid synthesis. Silencing of CaDML2 delayed pepper fruit ripening, whereas its heterologous expression restored ripening in tomato sldml2 mutants. These results reveal a dual epigenetic module in which CaDML2‑mediated DNA demethylation and transcriptional activation refine programmes for ABA production and carotenoid metabolism, clarifying the epigenetic basis of non‑climacteric fruit ripening and identifying CaDML2‑centred pathways as targets for manipulating pepper fruit ripening and quality traits.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "CaDML2",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "CaDML2 silencing",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": {
+                "zh": "辣椒果实成熟推迟。",
+                "en": "Pepper fruits ripened later."
+              },
+              "function": {
+                "zh": "作者报告该去甲基化酶还具有转录激活作用。",
+                "en": "The methylation-removing enzyme also has transcription-activating activity, as reported."
+              },
+              "source": {
+                "url": "https://doi.org/10.1111/pce.71044",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "CaDML2",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "Heterologous expression in tomato sldml2",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": {
+                "zh": "番茄 sldml2 的成熟缺陷获得恢复；为异源互补证据。",
+                "en": "Heterologous complementation restored ripening in tomato sldml2."
+              },
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/pce.71044",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "CaDML2",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "Fruit ripening",
+              "type": "expression",
+              "expression": {
+                "zh": "随着辣椒成熟，CaDML2活化与CG/CHG甲基化下降相伴。",
+                "en": "Activation of CaDML2 accompanied declining CG/CHG methylation during ripening."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/pce.71044",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "RIN",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "CaDML2-mediated regulation",
+              "type": "expression",
+              "expression": {
+                "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+                "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/pce.71044",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "DIVARICATA1",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "CaDML2-mediated regulation",
+              "type": "expression",
+              "expression": {
+                "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+                "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/pce.71044",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "CCS",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "CaDML2-mediated regulation",
+              "type": "expression",
+              "expression": {
+                "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+                "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/pce.71044",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "NCED1",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "CaDML2-mediated regulation",
+              "type": "expression",
+              "expression": {
+                "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+                "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/pce.71044",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            }
+          ],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-31"
+        }
+      }
     }
   ],
   "paper-bc632ce3df6c6453": [
@@ -8248,6 +8490,392 @@
           "retrieved_at": "2026-11-20T08:42:33.614457+00:00",
           "abstract": "Fruit development and ripening is a complex biological process regulated by plant hormones, transcription factors, and epigenetic modifications. Histone deacetylation represents a key epigenetic mechanism, yet its role in fruit ripening remains poorly understood. In this study, we constructed a knockout vector targeting SlHDA6 and successfully transformed it into wild-type tomato to investigate its function. Knockout of SlHDA6 upregulated PSY1 expression, downregulated LCY-B, LCY-E, and CYC-B transcription, and increased carotenoid accumulation. Moreover, the expression of ethylene biosynthetic genes (ACS2, ACS4, ACO1, ACO3) and ripening-associated genes (RIN, E4, E8, PG, Pti4, LOXB) were significantly upregulated, correlating with increased ethylene production, accelerated ripening, and shortened shelf life under greenhouse storage conditions. Additionally, elevated total histone H4 acetylation was observed, supporting a link between epigenetic regulation and fruit ripening. Collectively, these results indicate that SlHDA6 acts as an inhibitor of ethylene biosynthesis and influences carotenoid accumulation during tomato fruit ripening, and that it functions as a negative regulator of fruit ripening. These effects were accompanied by elevated global H4 acetylation, suggesting that histone deacetylation may contribute to the epigenetic regulation of ripening-associated gene expression. However, direct promoter-level regulation by SlHDA6 remains to be determined. Our findings provide new insights into the epigenetic regulatory network underlying tomato fruit ripening, highlighting the crucial role of histone deacetylation in controlling ripening-associated gene expression. Our work expands the current understanding of HDAC functions in fleshy fruit species and may offer potential targets for improving fruit quality and postharvest shelf life through epigenetic manipulation.",
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2026-12-31T03:17:00+00:00",
+      "reason": "Source-verified bilingual gene evidence backfill",
+      "hash": "bcb1720bc1b160a59c4907198e404167dbbf0ad2ad9448cdfa6c9a6048692346",
+      "content": {
+        "title": "Histone deacetylase SlHDA6 influences fruit ripening and shelf life in tomato (Solanum lycopersicum).",
+        "heading": "番茄SlHDA6敲除伴随类胡萝卜素增加、成熟加速与货架期缩短",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "摘要报告，敲除番茄SlHDA6后，PSY1表达上调而LCY-B、LCY-E和CYC-B表达下调，类胡萝卜素积累增加；乙烯合成及多种成熟相关基因表达上调，并伴随乙烯增加、成熟加快和温室储藏条件下货架期缩短。总组蛋白H4乙酰化升高与这些表型同时出现。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究通过SlHDA6敲除考察其功能，结果支持SlHDA6对成熟进程具有负向调节作用，但摘要未证明它直接调控相关基因启动子。H4总乙酰化升高是整体层面的观察，不能等同于特定位点的组蛋白标记或直接的染色质机制。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "番茄成熟与类胡萝卜素、乙烯和成熟转录网络的联系，可为辣椒果实成熟及色素性状研究提供茄科参照。SlHDA6在辣椒中的同源关系、功能保守性及其对辣椒果实的效应均未由该摘要建立，属于待验证问题。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在辣椒图谱中为果实成熟阶段设置清晰的发育分期，并联合RNA-seq、ATAC-seq、WGBS与H3K4me1、H3K4me3、H3K27ac和H3K27me3 CUT&Tag，检验成熟网络与染色质状态是否协同变化。H3K27ac等既定标记不能替代摘要所述的总H4乙酰化测量；若要比较该现象，需另行设计相应检测，且关联变化不能单独证明因果。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要称成熟相关表达变化与乙烯增加和成熟加速相关，不能据此认定SlHDA6对每个下游基因均有直接作用；作者也明确指出启动子层面的直接调控尚待确定。货架期结果是在温室储藏条件下报告，摘要未给出可用于跨品种或跨环境外推的细节。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先核对摘要涉及的SlHDA6敲除表型、类胡萝卜素相关基因与成熟基因表达、乙烯和货架期观察之间的对应关系。进一步关注作者如何区分总H4乙酰化变化与具体位点调控，以及直接启动子作用尚缺少哪些证据。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Tomato SlHDA6 knockout is accompanied by increased carotenoids, accelerated ripening, and a shorter shelf life",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The abstract reports that knockout of tomato SlHDA6 upregulated PSY1 while downregulating LCY-B, LCY-E, and CYC-B, and increased carotenoid accumulation; expression of ethylene-biosynthesis and several ripening-associated genes also increased, accompanied by higher ethylene, faster ripening, and a shorter shelf life under greenhouse storage conditions. Increased total histone H4 acetylation was observed alongside these phenotypes."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study examined SlHDA6 function through knockout, and the results support a negative regulatory role for SlHDA6 in the ripening process, but the abstract does not show that it directly regulates the promoters of the genes concerned. Increased total H4 acetylation is a global-level observation and is not equivalent to a specific histone mark at a particular locus or a direct chromatin mechanism."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "The links in tomato between ripening, carotenoids, ethylene, and ripening transcriptional networks provide a Solanaceae reference for research on pepper fruit ripening and pigmentation traits. The abstract does not establish SlHDA6 orthology in pepper, conservation of its function, or its effects on pepper fruit; these remain to be tested."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: define clear developmental stages for pepper fruit in the atlas and combine RNA-seq, ATAC-seq, WGBS, and CUT&Tag for H3K4me1, H3K4me3, H3K27ac, and H3K27me3 to test whether ripening networks and chromatin states change together. The planned marks such as H3K27ac cannot substitute for the total H4 acetylation measurement reported in the abstract; assessing that observation would require a separately designed assay, and correlated changes alone would not prove causality."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract describes ripening-associated expression changes as correlated with increased ethylene and accelerated ripening; this does not establish that SlHDA6 directly acts on every downstream gene. The authors also state that direct promoter-level regulation remains to be determined. The shelf-life result was reported under greenhouse storage conditions, and the abstract does not provide details that would support extrapolation across cultivars or environments."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine how the SlHDA6 knockout phenotype, expression of carotenoid-related and ripening-associated genes, ethylene, and shelf-life observations correspond to one another in the abstract. Then focus on how the study distinguishes a change in total H4 acetylation from locus-specific regulation, and what evidence for direct promoter action is still missing."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-11-16",
+        "journal": "Plant physiology and biochemistry : PPB",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+        "doi": "10.1016/j.plaphy.2026.111974",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "果实成熟",
+          "组蛋白乙酰化",
+          "类胡萝卜素",
+          "采后"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+          "retrieved_at": "2026-11-20T08:42:33.614457+00:00",
+          "abstract": "Fruit development and ripening is a complex biological process regulated by plant hormones, transcription factors, and epigenetic modifications. Histone deacetylation represents a key epigenetic mechanism, yet its role in fruit ripening remains poorly understood. In this study, we constructed a knockout vector targeting SlHDA6 and successfully transformed it into wild-type tomato to investigate its function. Knockout of SlHDA6 upregulated PSY1 expression, downregulated LCY-B, LCY-E, and CYC-B transcription, and increased carotenoid accumulation. Moreover, the expression of ethylene biosynthetic genes (ACS2, ACS4, ACO1, ACO3) and ripening-associated genes (RIN, E4, E8, PG, Pti4, LOXB) were significantly upregulated, correlating with increased ethylene production, accelerated ripening, and shortened shelf life under greenhouse storage conditions. Additionally, elevated total histone H4 acetylation was observed, supporting a link between epigenetic regulation and fruit ripening. Collectively, these results indicate that SlHDA6 acts as an inhibitor of ethylene biosynthesis and influences carotenoid accumulation during tomato fruit ripening, and that it functions as a negative regulator of fruit ripening. These effects were accompanied by elevated global H4 acetylation, suggesting that histone deacetylation may contribute to the epigenetic regulation of ripening-associated gene expression. However, direct promoter-level regulation by SlHDA6 remains to be determined. Our findings provide new insights into the epigenetic regulatory network underlying tomato fruit ripening, highlighting the crucial role of histone deacetylation in controlling ripening-associated gene expression. Our work expands the current understanding of HDAC functions in fleshy fruit species and may offer potential targets for improving fruit quality and postharvest shelf life through epigenetic manipulation.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "SlHDA6",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": {
+                "zh": "番茄成熟加快、乙烯和类胡萝卜素增加，温室储藏条件下货架期缩短。",
+                "en": "Tomato fruit matured sooner, produced more ethylene and carotenoids, and had reduced shelf life under greenhouse storage."
+              },
+              "function": {
+                "zh": "敲除后总H4乙酰化升高；是否直接调控靶启动子尚未明确。",
+                "en": "Loss of SlHDA6 increased global H4 acetylation; direct promoter regulation remains unresolved."
+              },
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "PSY1",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "ACS2",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "ACS4",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "ACO1",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "ACO3",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "RIN",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "E4",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "E8",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "PG",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "Pti4",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "LOXB",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平升高。",
+                "en": "Transcript abundance rose in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "LCY-B",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平下降。",
+                "en": "Transcript abundance fell in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "LCY-E",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平下降。",
+                "en": "Transcript abundance fell in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "CYC-B",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "SlHDA6 knockout",
+              "type": "expression",
+              "expression": {
+                "zh": "SlHDA6敲除番茄中转录水平下降。",
+                "en": "Transcript abundance fell in SlHDA6-null tomato."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            }
+          ],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2026-12-31"
         }
       }
     }

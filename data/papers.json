@@ -11775,7 +11775,7 @@
     },
     "id": "paper-c902c6b04839a2a8",
     "entry_type": "weekly",
-    "revision": 1,
+    "revision": 2,
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
@@ -11932,7 +11932,145 @@
     "issues": [
       "2026-11-13"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "status": "found",
+      "scope": "abstract",
+      "rows": [
+        {
+          "gene": "CaDML2",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "CaDML2 silencing",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "辣椒果实成熟推迟。",
+            "en": "Pepper fruits ripened later."
+          },
+          "function": {
+            "zh": "作者报告该去甲基化酶还具有转录激活作用。",
+            "en": "The methylation-removing enzyme also has transcription-activating activity, as reported."
+          },
+          "source": {
+            "url": "https://doi.org/10.1111/pce.71044",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CaDML2",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "Heterologous expression in tomato sldml2",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "番茄 sldml2 的成熟缺陷获得恢复；为异源互补证据。",
+            "en": "Heterologous complementation restored ripening in tomato sldml2."
+          },
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/pce.71044",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CaDML2",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "Fruit ripening",
+          "type": "expression",
+          "expression": {
+            "zh": "随着辣椒成熟，CaDML2活化与CG/CHG甲基化下降相伴。",
+            "en": "Activation of CaDML2 accompanied declining CG/CHG methylation during ripening."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/pce.71044",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "RIN",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "CaDML2-mediated regulation",
+          "type": "expression",
+          "expression": {
+            "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+            "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/pce.71044",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "DIVARICATA1",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "CaDML2-mediated regulation",
+          "type": "expression",
+          "expression": {
+            "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+            "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/pce.71044",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CCS",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "CaDML2-mediated regulation",
+          "type": "expression",
+          "expression": {
+            "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+            "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/pce.71044",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "NCED1",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "CaDML2-mediated regulation",
+          "type": "expression",
+          "expression": {
+            "zh": "摘要报告CaDML2促进该基因转录，伴随启动子去甲基化。",
+            "en": "Reported transcriptional activation accompanied by promoter demethylation by CaDML2."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/pce.71044",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        }
+      ],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-31"
+    }
   },
   {
     "title": "Genome-wide association study of yield and yield-related traits in pepper (<i>Capsicum annuum</i> L.).",
@@ -12971,7 +13109,7 @@
     },
     "id": "paper-6c41c34f6cc83150",
     "entry_type": "weekly",
-    "revision": 1,
+    "revision": 2,
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
@@ -13041,7 +13179,289 @@
     "issues": [
       "2026-11-20"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "status": "found",
+      "scope": "abstract",
+      "rows": [
+        {
+          "gene": "SlHDA6",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": {
+            "zh": "番茄成熟加快、乙烯和类胡萝卜素增加，温室储藏条件下货架期缩短。",
+            "en": "Tomato fruit matured sooner, produced more ethylene and carotenoids, and had reduced shelf life under greenhouse storage."
+          },
+          "function": {
+            "zh": "敲除后总H4乙酰化升高；是否直接调控靶启动子尚未明确。",
+            "en": "Loss of SlHDA6 increased global H4 acetylation; direct promoter regulation remains unresolved."
+          },
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "PSY1",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "ACS2",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "ACS4",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "ACO1",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "ACO3",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "RIN",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "E4",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "E8",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "PG",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "Pti4",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "LOXB",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平升高。",
+            "en": "Transcript abundance rose in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "LCY-B",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平下降。",
+            "en": "Transcript abundance fell in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "LCY-E",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平下降。",
+            "en": "Transcript abundance fell in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CYC-B",
+          "gene_id": "",
+          "species": "Solanum lycopersicum",
+          "allele": "SlHDA6 knockout",
+          "type": "expression",
+          "expression": {
+            "zh": "SlHDA6敲除番茄中转录水平下降。",
+            "en": "Transcript abundance fell in SlHDA6-null tomato."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1016/j.plaphy.2026.111974",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        }
+      ],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2026-12-31"
+    }
   },
   {
     "title": "Multi-omics analyses reveal dynamic interactions between DNA methylation and transcriptional regulation during black raspberry ripening.",

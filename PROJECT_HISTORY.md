@@ -11,3 +11,9 @@ This log tracks maintenance, verification and release status. It contains no cre
 - Verification: read-only database health checks passed; the existing access-control policies remained enabled. Real Windows Chrome OAuth sign-in returned to the application, showed the sign-out control, and restored the authorized reading navigation. No user data was modified as part of the repair.
 - Release: service restored in place, no application code change or new deployment required.
 - Follow-up: monitor service availability and report any repeat pause. The free service may pause again if inactive; see https://supabase.com/docs/guides/platform/free-project-pausing.
+
+## 2026-12-31 — Daily gene evidence maintenance, initial backfill
+
+- Added 22 source-backed bilingual evidence rows to two existing papers: [CaDML2](https://doi.org/10.1111/pce.71044) (+7) and [SlHDA6](https://doi.org/10.1016/j.plaphy.2026.111974) (+15), verified against publisher and PubMed abstracts. Locus IDs are intentionally blank where the sources did not establish exact identifiers. Measured transcript changes are distinct from intervention phenotypes.
+- Inputs/outputs: `data/papers.json`, `data/revisions.json`; immutable prior snapshots and issue references retained. Both papers receive revision 2, total 97 findings across 15 of 74 papers (73 directory keys). All 94 revision hashes independently checked against the existing sorted JSON SHA-256 method.
+- Daily maintenance: prioritize source-backed gaps and new evidence; no synthetic data or paid API calls. The repository's existing publish workflow will build and regression-test before deployment. Deployment verification pending.
