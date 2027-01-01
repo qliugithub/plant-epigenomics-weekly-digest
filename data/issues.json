@@ -544,5 +544,34 @@
       }
     ],
     "provenance": "Europe PMC and Crossref; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
+  },
+  {
+    "date": "2027-01-01",
+    "entry_type": "weekly",
+    "summary": "本期从近28天记录中选出5篇：聚焦番茄果实防御与成熟权衡、果实淀粉调控、枸杞类胡萝卜素酯化及其在番茄中的验证，并补录辣椒果形QTL。直接辣椒记录中，qFS1研究最适合作为性状遗传线索；其候选基因仍未获功能验证。所选研究均未提供辣椒22组织RNA-seq、ATAC-seq、CUT&Tag（H3K4me1/H3K4me3/H3K27ac/H3K27me3）与WGBS的配套图谱；以下仅将其结果转化为研究启示，不视为已验证机制。",
+    "summary_en": "Five papers from the 28-day retrieval window are selected: tomato fruit defense and its ripening trade-offs, fruit starch regulation, carotenoid esterification in goji and its evaluation in tomato, plus a backfill on a pepper fruit-shape QTL. Among the direct pepper records, qFS1 provides the clearest genetic lead for a trait, but its candidate gene remains functionally unvalidated. None of the selected studies provides a matched pepper 22-tissue atlas of RNA-seq, ATAC-seq, CUT&Tag (H3K4me1/H3K4me3/H3K27ac/H3K27me3), and WGBS; applications below are research implications, not established mechanisms.",
+    "entries": [
+      {
+        "paper_id": "paper-62757572b04a9cfc",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-c32a9adabfd60f40",
+        "revision": 1,
+        "priority": "快速浏览"
+      },
+      {
+        "paper_id": "paper-af4ae3a5eadaf5a7",
+        "revision": 1,
+        "priority": "全文精读"
+      },
+      {
+        "paper_id": "paper-69ed268f87ee4a55",
+        "revision": 1,
+        "priority": "快速浏览"
+      }
+    ],
+    "provenance": "Europe PMC and Crossref; abstract-based commentary; gene evidence uses available open text or the abstract; 28-day publication/indexing lookback."
   }
 ]

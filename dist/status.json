@@ -1,13 +1,21 @@
 {
-  "snapshot_at": "2026-12-25T11:14:08.903806+00:00",
+  "snapshot_at": "2027-01-01T08:34:09.307375+00:00",
   "runs": {
     "weekly": [
       {
-        "id": 51773519363,
+        "id": 53113282875,
         "status": "in_progress",
         "conclusion": null,
+        "created_at": "2027-01-01T08:29:36Z",
+        "updated_at": "2027-01-01T08:29:39Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/53113282875"
+      },
+      {
+        "id": 51773519363,
+        "status": "completed",
+        "conclusion": "success",
         "created_at": "2026-12-25T10:52:55Z",
-        "updated_at": "2026-12-25T10:53:02Z",
+        "updated_at": "2026-12-25T11:14:35Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/51773519363"
       },
       {
@@ -73,17 +81,41 @@
         "created_at": "2026-12-12T05:41:34Z",
         "updated_at": "2026-12-12T05:57:43Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/48937566204"
-      },
-      {
-        "id": 48863110678,
-        "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2026-12-11T19:54:17Z",
-        "updated_at": "2026-12-11T19:54:30Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/48863110678"
       }
     ],
     "publish": [
+      {
+        "id": 53112811728,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2027-01-01T08:25:05Z",
+        "updated_at": "2027-01-01T08:25:31Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/53112811728"
+      },
+      {
+        "id": 52895931936,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-31T03:43:32Z",
+        "updated_at": "2026-12-31T03:44:12Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52895931936"
+      },
+      {
+        "id": 52895727548,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-31T03:41:49Z",
+        "updated_at": "2026-12-31T03:42:23Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52895727548"
+      },
+      {
+        "id": 52892797459,
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-31T03:18:15Z",
+        "updated_at": "2026-12-31T03:18:51Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52892797459"
+      },
       {
         "id": 50010498219,
         "status": "completed",
@@ -131,54 +163,22 @@
         "created_at": "2026-12-17T05:00:55Z",
         "updated_at": "2026-12-17T05:01:29Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/49980179975"
-      },
-      {
-        "id": 49976779285,
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-17T04:34:45Z",
-        "updated_at": "2026-12-17T04:35:35Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/49976779285"
-      },
-      {
-        "id": 49974712484,
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-17T04:19:08Z",
-        "updated_at": "2026-12-17T04:19:40Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/49974712484"
-      },
-      {
-        "id": 49974608499,
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-17T04:18:19Z",
-        "updated_at": "2026-12-17T04:18:47Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/49974608499"
-      },
-      {
-        "id": 48937566146,
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-12T05:41:34Z",
-        "updated_at": "2026-12-12T05:42:04Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/48937566146"
       }
     ]
   },
   "last_attempt": {
-    "at": "2026-12-25T11:09:49.278346+00:00",
+    "at": "2027-01-01T08:32:53.425767+00:00",
     "outcome": "generated",
-    "candidates": 1051,
+    "candidates": 827,
     "analyzed": 24,
-    "recommended": 5,
-    "retrieved": 1528,
+    "recommended": 4,
+    "retrieved": 1285,
     "partial": true,
     "lanes": [
       {
         "lane": "pepper",
         "ok": true,
-        "count": 57,
+        "count": 38,
         "error": null
       },
       {
@@ -190,42 +190,42 @@
       {
         "lane": "solanaceae",
         "ok": true,
-        "count": 405,
+        "count": 301,
         "error": null
       },
       {
         "lane": "general",
         "ok": true,
-        "count": 390,
+        "count": 305,
         "error": null
       },
       {
         "lane": "method",
         "ok": true,
-        "count": 92,
+        "count": 68,
         "error": null
       },
       {
         "lane": "crossref",
         "ok": true,
-        "count": 84,
+        "count": 73,
         "error": null
       }
     ]
   },
   "last_search": {
-    "at": "2026-12-25T11:09:49.278346+00:00",
+    "at": "2027-01-01T08:32:53.425767+00:00",
     "outcome": "generated",
-    "candidates": 1051,
+    "candidates": 827,
     "analyzed": 24,
-    "recommended": 5,
-    "retrieved": 1528,
+    "recommended": 4,
+    "retrieved": 1285,
     "partial": true,
     "lanes": [
       {
         "lane": "pepper",
         "ok": true,
-        "count": 57,
+        "count": 38,
         "error": null
       },
       {
@@ -237,25 +237,25 @@
       {
         "lane": "solanaceae",
         "ok": true,
-        "count": 405,
+        "count": 301,
         "error": null
       },
       {
         "lane": "general",
         "ok": true,
-        "count": 390,
+        "count": 305,
         "error": null
       },
       {
         "lane": "method",
         "ok": true,
-        "count": 92,
+        "count": 68,
         "error": null
       },
       {
         "lane": "crossref",
         "ok": true,
-        "count": 84,
+        "count": 73,
         "error": null
       }
     ]
