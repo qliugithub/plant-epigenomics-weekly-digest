@@ -10620,7 +10620,7 @@
     },
     "id": "paper-a580b52e0f449c46",
     "entry_type": "weekly",
-    "revision": 1,
+    "revision": 2,
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
@@ -10795,7 +10795,126 @@
     "issues": [
       "2026-10-30"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "status": "found",
+      "scope": "abstract",
+      "rows": [
+        {
+          "gene": "SlJMJ6",
+          "gene_id": "Solyc06g008490",
+          "species": "Solanum lycopersicum",
+          "allele": "Loss of SlJMJ6",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "与RIN相互作用，协同促进类胡萝卜素合成；缺失后共同靶位点H3K27me3升高，成熟相关基因表达减少。",
+            "en": "Associates with RIN to promote carotenoid biosynthesis; loss increases H3K27me3 at co-targeted loci and reduces transcription of ripening genes."
+          },
+          "source": {
+            "url": "https://doi.org/10.1111/nph.71672",
+            "label": "Abstract",
+            "kind": "abstract"
+          },
+          "id_source": {
+            "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+            "label": "Data availability (gene accessions)"
+          }
+        },
+        {
+          "gene": "RIN",
+          "gene_id": "Solyc05g012020",
+          "species": "Solanum lycopersicum",
+          "allele": "rin mutant",
+          "type": "direct_genetics",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "RIN有助于SlJMJ6在靶位点的染色质占据；rin突变体中代表性位点的SlJMJ6占据减少。",
+            "en": "RIN facilitates SlJMJ6 chromatin association; representative loci show reduced SlJMJ6 occupancy in rin."
+          },
+          "source": {
+            "url": "https://doi.org/10.1111/nph.71672",
+            "label": "Abstract",
+            "kind": "abstract"
+          },
+          "id_source": {
+            "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+            "label": "Data availability (gene accessions)"
+          }
+        },
+        {
+          "gene": "PSY1",
+          "gene_id": "Solyc03g031860",
+          "species": "Solanum lycopersicum",
+          "allele": "RIN–SlJMJ6-mediated regulation",
+          "type": "expression",
+          "expression": {
+            "zh": "摘要报告RIN与SlJMJ6共同促进该类胡萝卜素合成基因的转录。",
+            "en": "The abstract reports cooperative transcriptional activation of this carotenoid biosynthetic gene by RIN and SlJMJ6."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/nph.71672",
+            "label": "Abstract",
+            "kind": "abstract"
+          },
+          "id_source": {
+            "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+            "label": "Data availability (gene accessions)"
+          }
+        },
+        {
+          "gene": "DXS1",
+          "gene_id": "Solyc01g067890",
+          "species": "Solanum lycopersicum",
+          "allele": "RIN–SlJMJ6-mediated regulation",
+          "type": "expression",
+          "expression": {
+            "zh": "摘要报告RIN与SlJMJ6共同促进该类胡萝卜素合成基因的转录。",
+            "en": "The abstract reports cooperative transcriptional activation of this carotenoid biosynthetic gene by RIN and SlJMJ6."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/nph.71672",
+            "label": "Abstract",
+            "kind": "abstract"
+          },
+          "id_source": {
+            "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+            "label": "Data availability (gene accessions)"
+          }
+        },
+        {
+          "gene": "ZISO",
+          "gene_id": "Solyc12g098710",
+          "species": "Solanum lycopersicum",
+          "allele": "RIN–SlJMJ6-mediated regulation",
+          "type": "expression",
+          "expression": {
+            "zh": "摘要报告RIN与SlJMJ6共同促进该类胡萝卜素合成基因的转录。",
+            "en": "The abstract reports cooperative transcriptional activation of this carotenoid biosynthetic gene by RIN and SlJMJ6."
+          },
+          "phenotype": null,
+          "function": null,
+          "source": {
+            "url": "https://doi.org/10.1111/nph.71672",
+            "label": "Abstract",
+            "kind": "abstract"
+          },
+          "id_source": {
+            "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+            "label": "Data availability (gene accessions)"
+          }
+        }
+      ],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2027-01-01"
+    }
   },
   {
     "title": "3'-UTR Hypermethylation and ABA Signaling Coordinate Transcriptional Activation of SWEET14 for High Sugar Accumulation in Citrus.",
@@ -14170,7 +14289,7 @@
     },
     "id": "paper-2afb43d616da1b35",
     "entry_type": "weekly",
-    "revision": 1,
+    "revision": 2,
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
@@ -14289,7 +14408,91 @@
     "issues": [
       "2026-11-27"
     ],
-    "related_papers": []
+    "related_papers": [],
+    "gene_evidence": {
+      "status": "found",
+      "scope": "abstract",
+      "rows": [
+        {
+          "gene": "CaCCS",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "Mature fruit pericarp",
+          "type": "expression",
+          "expression": {
+            "zh": "成熟果皮中表现出成熟特异性转录激增；作者报告其为第二高表达基因。",
+            "en": "Shows a ripening-associated transcriptional surge; reported as the second highest expressed gene in mature pericarp."
+          },
+          "phenotype": null,
+          "function": {
+            "zh": "启动子重复元件内的CArG基序参与CaRIN–CaTAGL1对其拷贝数依赖的激活。",
+            "en": "Promoter repeat CArG motifs mediate copy-number-dependent activation by CaRIN–CaTAGL1."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag364",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CaDML2",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "Fruit ripening",
+          "type": "reported_elsewhere",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "摘要报告其介导的去甲基化减弱CaCCS启动子的成熟前抑制。",
+            "en": "Reported demethylation mediated by CaDML2 alleviates pre-ripening CaCCS promoter repression."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag364",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CaRIN",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "Fruit ripening",
+          "type": "reported_elsewhere",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "与CaTAGL1形成复合体并促进其稳定；正反馈促进CaRIN积累，且CaRIN凝聚体富集于CaCCS启动子。",
+            "en": "Stabilizes CaTAGL1 in a complex, promotes its own accumulation through a feedback circuit, and forms condensates enriched at the CaCCS promoter."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag364",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        },
+        {
+          "gene": "CaTAGL1",
+          "gene_id": "",
+          "species": "Capsicum annuum",
+          "allele": "Fruit ripening",
+          "type": "reported_elsewhere",
+          "expression": null,
+          "phenotype": null,
+          "function": {
+            "zh": "作为CaRIN复合体成员，参与CaCCS与CaRIN启动子的转录激活。",
+            "en": "Acts with CaRIN in a complex implicated in transcriptional activation of the CaCCS and CaRIN promoters."
+          },
+          "source": {
+            "url": "https://doi.org/10.1093/plcell/koag364",
+            "label": "Abstract",
+            "kind": "abstract"
+          }
+        }
+      ],
+      "reviewed_parts": 0,
+      "total_parts": 0,
+      "checked_on": "2027-01-01"
+    }
   },
   {
     "title": "Multi-omics analysis reveals the mechanism of systemin-induced chilling tolerance in tomato fruit",

@@ -7131,6 +7131,229 @@
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2027-01-01T08:24:33.133Z",
+      "reason": "Source-verified bilingual gene evidence backfill (abstract; exact tomato accessions from publisher data availability)",
+      "hash": "57feb86e76e79ecd6435cacadb2c09a3828cfaed0ec5ddbbb88e31abd294c8f3",
+      "content": {
+        "title": "A RIN-SlJMJ6 transcriptional-epigenetic module activates carotenoid biosynthesis through H3K27me3 demethylation in tomato.",
+        "heading": "番茄RIN促进SlJMJ6定位并协同降低靶位点H3K27me3，激活成熟期类胡萝卜素基因",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "研究提出番茄成熟转录因子RIN与H3K27me3去甲基化酶SlJMJ6协同促进类胡萝卜素积累，并激活PSY1、DXS1和ZISO等基因。SlJMJ6与RIN共同占据多种成熟相关基因区域，其结合与靶位点H3K27me3降低相关；rin突变体中代表性位点的SlJMJ6占据减少。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "摘要将RIN的转录调控与SlJMJ6的染色质调控联系起来：SlJMJ6偏好富含CArG基序的启动子区域，且RIN有助于SlJMJ6在染色质上的定位。任一因子缺失均伴随靶位点H3K27me3增加及成熟相关基因表达降低；摘要未说明所用染色质检测平台，不能据此指定CUT&Tag等具体技术。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "该研究直接连接果实成熟TF网络、染色质修饰与色素代谢，可为辣椒成熟期候选TF—染色质调控关系提供优先级线索。辣椒中的RIN相关因子、SlJMJ6功能对应关系及其在色素基因上的靶向性都仍需验证，不能将番茄机制直接视为辣椒机制。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在22组织RNA-seq中寻找成熟相关TF与色素合成基因的共表达模式，并结合ATAC-seq和CUT&Tag检查候选启动子可及性及H3K4me1、H3K4me3、H3K27ac、H3K27me3分布；WGBS可补充DNA甲基化背景。重点可放在果实发育至成熟的阶段比较和TF网络候选排序；若图谱并非时间序列，其组织差异不能替代成熟过程的动态证据。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要报告了遗传与组学分析以及RIN对SlJMJ6占据的影响，但未提供具体技术平台、靶位点清单或各实验细节。SlJMJ6占据与H3K27me3变化及转录响应的联系支持该调控模型，但摘要本身不足以判定所有靶基因上的直接分子因果链，也未说明相关改造对番茄其他农艺性状的影响。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先核对SlJMJ6与RIN共同占据、CArG基序富集和rin突变体中SlJMJ6占据下降的证据，以及H3K27me3变化与靶基因转录之间的对应关系。再比较SlJMJ6或RIN缺失对类胡萝卜素表型及成熟相关基因的影响，确认遗传扰动、染色质状态和代谢输出之间的证据是否一致。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Tomato RIN promotes SlJMJ6 occupancy and cooperatively reduces H3K27me3 at targets, activating ripening-stage carotenoid genes",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The study proposes that the tomato ripening TF RIN cooperates with the H3K27me3 demethylase SlJMJ6 to promote carotenoid accumulation and activate genes including PSY1, DXS1, and ZISO. SlJMJ6 and RIN co-occupy multiple ripening-associated gene regions, and their association is linked to reduced H3K27me3 at target loci; SlJMJ6 occupancy at representative loci is reduced in the rin mutant."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The abstract links RIN-mediated transcriptional regulation with SlJMJ6-mediated chromatin regulation: SlJMJ6 preferentially associates with promoter regions enriched in CArG motifs, and RIN facilitates SlJMJ6 chromatin occupancy. Loss of either factor is accompanied by increased H3K27me3 at target loci and reduced expression of ripening-related genes; the abstract does not specify the chromatin assay platform, so a particular technique such as CUT&Tag cannot be assigned."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This study directly connects a fruit-ripening TF network, chromatin modification, and pigment metabolism, offering leads for prioritizing candidate TF–chromatin relationships during pepper ripening. The corresponding RIN-related factors, SlJMJ6 function, and targeting of pigment genes in pepper all remain to be validated; the tomato mechanism should not be treated as an established pepper mechanism."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: identify co-expression patterns between ripening-related TFs and pigment biosynthesis genes in the 22-tissue RNA-seq data, then combine them with ATAC-seq and CUT&Tag to examine candidate promoter accessibility and H3K4me1, H3K4me3, H3K27ac, and H3K27me3 distributions; WGBS could add DNA methylation context. Prioritize comparisons across fruit development and ripening stages and candidate ranking in TF networks; if the atlas is not a time series, tissue differences cannot substitute for dynamic evidence during ripening."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract reports genetic and omics analyses and an effect of RIN on SlJMJ6 occupancy, but does not provide the specific assay platforms, a target-locus list, or experimental details. The links among SlJMJ6 occupancy, H3K27me3 changes, and transcriptional responses support the regulatory model, but the abstract alone does not establish a direct molecular causal chain for every target gene, nor does it describe effects of the relevant modifications on other tomato agronomic traits."
+              },
+              {
+                "label": "What to read first",
+                "text": "First check the evidence for SlJMJ6/RIN co-occupancy, CArG motif enrichment, and reduced SlJMJ6 occupancy in the rin mutant, as well as the correspondence between H3K27me3 changes and target-gene transcription. Then compare the effects of SlJMJ6 or RIN loss on carotenoid phenotypes and ripening-related genes to assess whether the genetic perturbation, chromatin state, and metabolic output evidence is consistent."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-10-28",
+        "journal": "The New phytologist",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1111/nph.71672",
+        "doi": "10.1111/nph.71672",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "果实成熟",
+          "H3K27me3",
+          "RIN",
+          "类胡萝卜素"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1111/nph.71672",
+          "retrieved_at": "2026-10-30T07:14:52.642812+00:00",
+          "abstract": "Fruit ripening involves extensive transcriptional and epigenetic reprogramming, yet how chromatin modifiers are targeted to specific genomic loci in coordination with transcription factors remains unclear. Here, we show that the histone H3K27me3 demethylase SlJMJ6 physically and functionally associates with the master ripening regulator RIPENING INHIBITOR (RIN) to regulate carotenoid biosynthesis in tomato (Solanum lycopersicum) fruit. Genetic and transcriptional analyses demonstrated that SlJMJ6 and RIN cooperatively promote carotenoid accumulation and activate key biosynthetic genes, including PSY1, DXS1 and ZISO. Genome-wide analyses revealed that SlJMJ6 preferentially binds promoter regions enriched in CArG motifs and extensively co-occupies ripening-associated genes with RIN. Epigenomic analyses showed that SlJMJ6 association correlates with reduced H3K27me3 enrichment at co-targeted loci, whereas loss of either SlJMJ6 or RIN increases H3K27me3 enrichment and reduces expression of ripening-related genes. Furthermore, SlJMJ6 occupancy at representative target loci is markedly reduced in the rin mutant, indicating that RIN facilitates SlJMJ6 chromatin association. Together, our findings reveal a cooperative RIN-SlJMJ6 regulatory module linking RIN-dependent transcriptional regulation with locus-specific H3K27me3 dynamics, providing a mechanistic framework for chromatin-mediated activation of metabolic genes during fruit ripening.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "SlJMJ6",
+              "gene_id": "Solyc06g008490",
+              "species": "Solanum lycopersicum",
+              "allele": "Loss of SlJMJ6",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": null,
+              "function": {
+                "zh": "与RIN相互作用，协同促进类胡萝卜素合成；缺失后共同靶位点H3K27me3升高，成熟相关基因表达减少。",
+                "en": "Associates with RIN to promote carotenoid biosynthesis; loss increases H3K27me3 at co-targeted loci and reduces transcription of ripening genes."
+              },
+              "source": {
+                "url": "https://doi.org/10.1111/nph.71672",
+                "label": "Abstract",
+                "kind": "abstract"
+              },
+              "id_source": {
+                "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+                "label": "Data availability (gene accessions)"
+              }
+            },
+            {
+              "gene": "RIN",
+              "gene_id": "Solyc05g012020",
+              "species": "Solanum lycopersicum",
+              "allele": "rin mutant",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": null,
+              "function": {
+                "zh": "RIN有助于SlJMJ6在靶位点的染色质占据；rin突变体中代表性位点的SlJMJ6占据减少。",
+                "en": "RIN facilitates SlJMJ6 chromatin association; representative loci show reduced SlJMJ6 occupancy in rin."
+              },
+              "source": {
+                "url": "https://doi.org/10.1111/nph.71672",
+                "label": "Abstract",
+                "kind": "abstract"
+              },
+              "id_source": {
+                "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+                "label": "Data availability (gene accessions)"
+              }
+            },
+            {
+              "gene": "PSY1",
+              "gene_id": "Solyc03g031860",
+              "species": "Solanum lycopersicum",
+              "allele": "RIN–SlJMJ6-mediated regulation",
+              "type": "expression",
+              "expression": {
+                "zh": "摘要报告RIN与SlJMJ6共同促进该类胡萝卜素合成基因的转录。",
+                "en": "The abstract reports cooperative transcriptional activation of this carotenoid biosynthetic gene by RIN and SlJMJ6."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/nph.71672",
+                "label": "Abstract",
+                "kind": "abstract"
+              },
+              "id_source": {
+                "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+                "label": "Data availability (gene accessions)"
+              }
+            },
+            {
+              "gene": "DXS1",
+              "gene_id": "Solyc01g067890",
+              "species": "Solanum lycopersicum",
+              "allele": "RIN–SlJMJ6-mediated regulation",
+              "type": "expression",
+              "expression": {
+                "zh": "摘要报告RIN与SlJMJ6共同促进该类胡萝卜素合成基因的转录。",
+                "en": "The abstract reports cooperative transcriptional activation of this carotenoid biosynthetic gene by RIN and SlJMJ6."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/nph.71672",
+                "label": "Abstract",
+                "kind": "abstract"
+              },
+              "id_source": {
+                "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+                "label": "Data availability (gene accessions)"
+              }
+            },
+            {
+              "gene": "ZISO",
+              "gene_id": "Solyc12g098710",
+              "species": "Solanum lycopersicum",
+              "allele": "RIN–SlJMJ6-mediated regulation",
+              "type": "expression",
+              "expression": {
+                "zh": "摘要报告RIN与SlJMJ6共同促进该类胡萝卜素合成基因的转录。",
+                "en": "The abstract reports cooperative transcriptional activation of this carotenoid biosynthetic gene by RIN and SlJMJ6."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://doi.org/10.1111/nph.71672",
+                "label": "Abstract",
+                "kind": "abstract"
+              },
+              "id_source": {
+                "url": "https://nph.onlinelibrary.wiley.com/doi/pdf/10.1111/nph.71672",
+                "label": "Data availability (gene accessions)"
+              }
+            }
+          ],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2027-01-01"
+        }
+      }
     }
   ],
   "paper-5d509b030220fbca": [
@@ -9195,6 +9418,194 @@
           "retrieved_at": "2026-11-27T09:50:04.768833+00:00",
           "abstract": "The capsanthin-capsorubin synthase (CCS) gene drives red pigment accumulation in pepper fruit through a ripening-specific transcriptional surge. In the pericarp of mature fruit, it is the second most highly expressed gene; however, the regulatory basis for this exceptional activation remains poorly understood. Here, we identified a super-enhancer-like (SE-like) element in the pepper (Capsicum annuum) CCS gene (CaCCS) promoter, composed of 22 tandem repeats partitioned into three groups by two intervening miniature inverted-repeat transposable elements (MITEs) insertions. MITE-associated siRNAs and DNA methylation suggest a potential role for these insertions in CaCCS repression before ripening, whereas CaDML2-mediated demethylation alleviates promoter repression during ripening. CArG-box motifs present in all repeats mediate CaRIN-CaTAGL1 activation of CaCCS in a copy number-dependent manner. Mechanistically, CaRIN binds and stabilizes CaTAGL1, and the resulting heteromeric complex activates the CaRIN promoter, establishing an autoregulatory positive feedback loop that amplifies CaRIN accumulation during ripening. CaRIN further undergoes liquid-liquid phase separation through its C-terminal intrinsically disordered region, forming nuclear condensates that are enriched at the CaCCS promoter and contain CaTAGL1. This study reveals how an SE-like cis-element, MITEs-directed epigenetic dynamics, and a self-reinforcing CaRIN-CaTAGL1 transcriptional circuit and biomolecular condensates work together to drive the ripening-specific increase in CaCCS expression. Our findings reveal the regulatory mechanisms through which quantitative and temporal control of gene expression underlies metabolic innovation in Capsicum species.",
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2027-01-01T08:24:33.133Z",
+      "reason": "Source-verified bilingual gene evidence backfill (abstract; exact tomato accessions from publisher data availability)",
+      "hash": "d704220d6b729c210dd595dbc821e5c437a0aeb22f6ef5bfdec615ad7023beb9",
+      "content": {
+        "title": "A Super-Enhancer-Like Element and a Positive Feedback Loop Drive Ultra-High Expression of CCS for Red Pepper Ripening.",
+        "heading": "辣椒CaCCS启动子重复元件、甲基化动态与CaRIN–CaTAGL1反馈共同关联成熟期红色素基因的超高表达",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "摘要报告CaCCS启动子含由22个串联重复构成的SE-like元件，CaRIN–CaTAGL1复合体可按重复拷贝数促进CaCCS表达。研究还提出MITE相关siRNA与DNA甲基化可能参与成熟前抑制，而CaDML2介导的去甲基化与成熟期解除抑制相关。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "摘要描述CaRIN结合并稳定CaTAGL1，二者复合体可激活CaRIN启动子，形成正反馈；CaRIN的无序区还与液-液相分离及富集于CaCCS启动子处的核内凝聚体相关。摘要没有交代具体检测技术或表观标记的全基因组测量，因此不能据此推断其已绘制全基因组甲基化或染色质图谱。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这是直接针对辣椒成熟与果实色素形成的研究，为成熟TF网络提供了CaRIN、CaTAGL1及CaCCS间的候选连接，并指出顺式重复元件和甲基化动态可能影响表达时序。研究启示：可把该调控链作为与其他成熟TF及色素通路基因交叉检验的候选模块；其在不同辣椒材料中的普遍性仍待验证。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在果皮和其他果实组织中按成熟阶段比较CaCCS及候选TF的RNA-seq表达，并将启动子区域与ATAC-seq可及性、CUT&Tag（H3K4me1/H3K4me3/H3K27ac/H3K27me3）及WGBS信号整合。摘要本身没有提供这些图谱数据，也没有说明该SE-like区域的组蛋白标记或ATAC-seq表现；这些关联需在辣椒22组织数据中检验。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要将MITE相关siRNA和甲基化描述为提示其可能参与抑制，不能把这一部分当作已确立的因果链；不同材料的重复拷贝结构和基因表达关系也未由摘要说明。液-液相分离与启动子富集是摘要所述机制，但其对辣椒果实性状的可操纵性和代价并未给出。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先阅读启动子22个重复及两个MITE插入的结构、CaRIN/CaTAGL1对CArG-box的识别与拷贝数响应，以及CaDML2相关去甲基化证据。随后重点核对正反馈回路和凝聚体与CaCCS表达的证据边界，以及摘要未说明的材料背景、实验扰动和果实表型。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Pepper CaCCS promoter repeats, methylation dynamics, and a CaRIN–CaTAGL1 feedback loop are jointly associated with exceptionally high ripening-stage expression",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "The abstract reports a SE-like element in the CaCCS promoter consisting of 22 tandem repeats, and that the CaRIN–CaTAGL1 complex promotes CaCCS expression in a repeat-copy-number-dependent manner. It also proposes that MITE-associated siRNAs and DNA methylation may contribute to repression before ripening, whereas CaDML2-mediated demethylation is associated with release of repression during ripening."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The abstract describes CaRIN binding to and stabilizing CaTAGL1; the complex can activate the CaRIN promoter, forming a positive feedback loop. The CaRIN disordered region is also associated with liquid–liquid phase separation and nuclear condensates enriched at the CaCCS promoter. The abstract does not specify the particular assays or genome-wide measurements of epigenetic marks, so it does not establish that genome-wide methylation or chromatin maps were generated."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This study directly concerns pepper ripening and fruit pigmentation, and provides candidate connections among CaRIN, CaTAGL1, and CaCCS for the ripening TF network; it also points to possible effects of cis-repeat elements and methylation dynamics on expression timing. Research implication: this regulatory chain could be tested as a candidate module in relation to other ripening TFs and pigment-pathway genes; its generality across pepper materials remains to be tested."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: compare RNA-seq expression of CaCCS and candidate TFs across fruit tissues and ripening stages, and integrate promoter-region signals with ATAC-seq accessibility, CUT&Tag (H3K4me1/H3K4me3/H3K27ac/H3K27me3), and WGBS. The abstract itself provides none of these atlas data and does not state the histone-mark or ATAC-seq profiles of this SE-like region; these associations need to be tested in the 22-tissue pepper data."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract describes MITE-associated siRNAs and methylation as suggesting a possible role in repression; this part should not be treated as an established causal chain. The abstract also does not report how repeat copy number relates to gene expression across different materials. Although the abstract describes liquid–liquid phase separation and promoter enrichment, it does not establish the tractability or costs of manipulating these features for pepper fruit traits."
+              },
+              {
+                "label": "What to read first",
+                "text": "First examine the structure of the 22 promoter repeats and two MITE insertions, CaRIN/CaTAGL1 recognition of CArG boxes and copy-number response, and the evidence concerning CaDML2-associated demethylation. Then focus on the evidence and limits for the positive feedback loop and condensates in relation to CaCCS expression, as well as material backgrounds, experimental perturbations, and fruit phenotypes not specified in the abstract."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-11-21",
+        "journal": "The Plant cell",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/plcell/koag364",
+        "doi": "10.1093/plcell/koag364",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "辣椒",
+          "果实成熟",
+          "DNA甲基化",
+          "果实色素",
+          "转录因子网络"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/plcell/koag364",
+          "retrieved_at": "2026-11-27T09:50:04.768833+00:00",
+          "abstract": "The capsanthin-capsorubin synthase (CCS) gene drives red pigment accumulation in pepper fruit through a ripening-specific transcriptional surge. In the pericarp of mature fruit, it is the second most highly expressed gene; however, the regulatory basis for this exceptional activation remains poorly understood. Here, we identified a super-enhancer-like (SE-like) element in the pepper (Capsicum annuum) CCS gene (CaCCS) promoter, composed of 22 tandem repeats partitioned into three groups by two intervening miniature inverted-repeat transposable elements (MITEs) insertions. MITE-associated siRNAs and DNA methylation suggest a potential role for these insertions in CaCCS repression before ripening, whereas CaDML2-mediated demethylation alleviates promoter repression during ripening. CArG-box motifs present in all repeats mediate CaRIN-CaTAGL1 activation of CaCCS in a copy number-dependent manner. Mechanistically, CaRIN binds and stabilizes CaTAGL1, and the resulting heteromeric complex activates the CaRIN promoter, establishing an autoregulatory positive feedback loop that amplifies CaRIN accumulation during ripening. CaRIN further undergoes liquid-liquid phase separation through its C-terminal intrinsically disordered region, forming nuclear condensates that are enriched at the CaCCS promoter and contain CaTAGL1. This study reveals how an SE-like cis-element, MITEs-directed epigenetic dynamics, and a self-reinforcing CaRIN-CaTAGL1 transcriptional circuit and biomolecular condensates work together to drive the ripening-specific increase in CaCCS expression. Our findings reveal the regulatory mechanisms through which quantitative and temporal control of gene expression underlies metabolic innovation in Capsicum species.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "abstract",
+          "rows": [
+            {
+              "gene": "CaCCS",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "Mature fruit pericarp",
+              "type": "expression",
+              "expression": {
+                "zh": "成熟果皮中表现出成熟特异性转录激增；作者报告其为第二高表达基因。",
+                "en": "Shows a ripening-associated transcriptional surge; reported as the second highest expressed gene in mature pericarp."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "启动子重复元件内的CArG基序参与CaRIN–CaTAGL1对其拷贝数依赖的激活。",
+                "en": "Promoter repeat CArG motifs mediate copy-number-dependent activation by CaRIN–CaTAGL1."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/plcell/koag364",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "CaDML2",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "Fruit ripening",
+              "type": "reported_elsewhere",
+              "expression": null,
+              "phenotype": null,
+              "function": {
+                "zh": "摘要报告其介导的去甲基化减弱CaCCS启动子的成熟前抑制。",
+                "en": "Reported demethylation mediated by CaDML2 alleviates pre-ripening CaCCS promoter repression."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/plcell/koag364",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "CaRIN",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "Fruit ripening",
+              "type": "reported_elsewhere",
+              "expression": null,
+              "phenotype": null,
+              "function": {
+                "zh": "与CaTAGL1形成复合体并促进其稳定；正反馈促进CaRIN积累，且CaRIN凝聚体富集于CaCCS启动子。",
+                "en": "Stabilizes CaTAGL1 in a complex, promotes its own accumulation through a feedback circuit, and forms condensates enriched at the CaCCS promoter."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/plcell/koag364",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            },
+            {
+              "gene": "CaTAGL1",
+              "gene_id": "",
+              "species": "Capsicum annuum",
+              "allele": "Fruit ripening",
+              "type": "reported_elsewhere",
+              "expression": null,
+              "phenotype": null,
+              "function": {
+                "zh": "作为CaRIN复合体成员，参与CaCCS与CaRIN启动子的转录激活。",
+                "en": "Acts with CaRIN in a complex implicated in transcriptional activation of the CaCCS and CaRIN promoters."
+              },
+              "source": {
+                "url": "https://doi.org/10.1093/plcell/koag364",
+                "label": "Abstract",
+                "kind": "abstract"
+              }
+            }
+          ],
+          "reviewed_parts": 0,
+          "total_parts": 0,
+          "checked_on": "2027-01-01"
         }
       }
     }

@@ -34,3 +34,8 @@ This log tracks maintenance, verification and release status. It contains no cre
 - First deployment [52895727548](https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52895727548) passed all checks and deployed. Live Windows Chrome verified logged-in RIN candidate search (five historical candidates, linked source and distinct target links). Follow-up: use the atlas's existing English-only link format regardless of digest language, without changing any atlas setting.
 
 - Final English-link adjustment `23a6c9652266ec4623736a793b86e5eea6246de3` deployed in [run 52895931936](https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/52895931936); regression and deploy success. Daily maintenance now appends real verified public mappings to the owner-only overlay, with no extra paid resources or unpublished measurements copied.
+
+## 2027-01-01 — Daily gene evidence backfill
+
+- Added 9 bilingual evidence rows to two existing papers: [RIN–SlJMJ6](https://doi.org/10.1111/nph.71672) (5 rows, all 5 exact tomato locus accessions verified against the publisher data-availability statement) and [CaCCS enhancer](https://doi.org/10.1093/plcell/koag364) (4 rows, pepper source accessions not established from accessible abstract; left blank). Abstract-based functional evidence only; no figure or full-text validation claimed. No new weekly issue or paper added.
+- Inputs/outputs: `data/papers.json`, `data/revisions.json`, this log. Kept all previous revisions and issue references unchanged; 96 revision hashes verified using canonical sorted JSON SHA-256, 106 findings across 17 of 74 papers. No unpublished atlas measurements, private notes, credentials, or workflow/config changes. Publish validation pending.
