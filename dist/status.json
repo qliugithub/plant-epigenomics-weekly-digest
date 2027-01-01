@@ -1,13 +1,21 @@
 {
-  "snapshot_at": "2027-01-01T09:57:00.592923+00:00",
+  "snapshot_at": "2027-01-01T11:33:40.109863+00:00",
   "runs": {
     "weekly": [
       {
-        "id": 53122277939,
+        "id": 53132462636,
         "status": "in_progress",
         "conclusion": null,
+        "created_at": "2027-01-01T11:32:18Z",
+        "updated_at": "2027-01-01T11:32:21Z",
+        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/53132462636"
+      },
+      {
+        "id": 53122277939,
+        "status": "completed",
+        "conclusion": "success",
         "created_at": "2027-01-01T09:56:13Z",
-        "updated_at": "2027-01-01T09:56:16Z",
+        "updated_at": "2027-01-01T09:57:25Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/53122277939"
       },
       {
@@ -73,14 +81,6 @@
         "created_at": "2026-12-17T05:00:55Z",
         "updated_at": "2026-12-17T05:02:09Z",
         "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/49980180029"
-      },
-      {
-        "id": 49976779217,
-        "status": "completed",
-        "conclusion": "success",
-        "created_at": "2026-12-17T04:34:45Z",
-        "updated_at": "2026-12-17T04:36:49Z",
-        "html_url": "https://github.com/qliugithub/plant-epigenomics-weekly-digest/actions/runs/49976779217"
       }
     ],
     "publish": [
@@ -167,7 +167,7 @@
     ]
   },
   "last_attempt": {
-    "at": "2027-01-01T09:56:59.183186+00:00",
+    "at": "2027-01-01T11:33:24.953133+00:00",
     "outcome": "existing_issue_skipped",
     "retrieved": 1285,
     "partial": true,

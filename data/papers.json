@@ -177,7 +177,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:49.676354+00:00",
+      "checked_at": "2027-01-01T11:33:25.432159+00:00",
       "source_updated_at": "2026-12-15T07:48:57.085620",
       "id": "https://openalex.org/W7204867699",
       "doi": "10.1016/j.xplc.2026.102078",
@@ -453,8 +453,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:49.977059+00:00",
-      "source_updated_at": "2026-12-08T11:01:30.141942",
+      "checked_at": "2027-01-01T11:33:25.610047+00:00",
+      "source_updated_at": "2027-01-01T07:08:09.838822",
       "id": "https://openalex.org/W7204246348",
       "doi": "10.64898/2026.08.25.747117",
       "cited_by_count": 2,
@@ -489,7 +489,7 @@
         {
           "name": "Erika Li",
           "url": "https://openalex.org/A5060922279",
-          "orcid": null
+          "orcid": "https://orcid.org/0009-0004-3441-8728"
         },
         {
           "name": "Janice Yerin Shin",
@@ -750,16 +750,16 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:50.115220+00:00",
-      "source_updated_at": "2026-12-17T07:06:39.104651",
+      "checked_at": "2027-01-01T11:33:25.799974+00:00",
+      "source_updated_at": "2026-12-28T06:48:21.621702",
       "id": "https://openalex.org/W7164754159",
       "doi": "10.1093/plcell/koag182",
-      "cited_by_count": 9,
+      "cited_by_count": 10,
       "referenced_works_count": 86,
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2025,
@@ -1048,7 +1048,7 @@
       "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/19/2026.08.14.744917.full.pdf",
       "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/19/2026.08.14.744917.full.pdf",
       "is_retracted": false,
-      "last_attempt_at": "2026-12-25T11:09:50.236710+00:00",
+      "last_attempt_at": "2027-01-01T11:33:26.001022+00:00",
       "last_error": "conflict"
     },
     "gene_evidence": {
@@ -1241,7 +1241,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:50.389747+00:00",
+      "checked_at": "2027-01-01T11:33:26.175437+00:00",
       "source_updated_at": "2026-12-16T07:09:27.436939",
       "id": "https://openalex.org/W7172383872",
       "doi": "10.1038/s41467-026-75947-0",
@@ -1518,7 +1518,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:50.563570+00:00",
+      "checked_at": "2027-01-01T11:33:26.363327+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7203826908",
       "doi": "10.64898/2026.08.19.745791",
@@ -1803,7 +1803,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:50.715467+00:00",
+      "checked_at": "2027-01-01T11:33:26.552201+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7202349180",
       "doi": "10.64898/2026.08.12.744101",
@@ -2080,7 +2080,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:50.861536+00:00",
+      "checked_at": "2027-01-01T11:33:26.729037+00:00",
       "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7202363539",
       "doi": "10.64898/2026.08.13.744595",
@@ -2339,8 +2339,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:50.989397+00:00",
-      "source_updated_at": "2026-12-15T07:48:57.085620",
+      "checked_at": "2027-01-01T11:33:26.859542+00:00",
+      "source_updated_at": "2026-12-26T06:59:12.361373",
       "id": "https://openalex.org/W7133733891",
       "doi": "10.1093/hr/uhag076",
       "cited_by_count": 0,
@@ -2650,8 +2650,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:51.143564+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2027-01-01T11:33:27.051135+00:00",
+      "source_updated_at": "2026-12-29T07:05:21.630693",
       "id": "https://openalex.org/W7164880810",
       "doi": "10.1038/s41467-026-73180-3",
       "cited_by_count": 2,
@@ -3370,7 +3370,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:51.267237+00:00",
+      "checked_at": "2027-01-01T11:33:27.186732+00:00",
       "source_updated_at": "2026-12-25T07:10:31.123549",
       "id": "https://openalex.org/W7170093169",
       "doi": "10.64898/2026.07.22.740070",
@@ -3606,7 +3606,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:51.399944+00:00",
+      "checked_at": "2027-01-01T11:33:27.307300+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7169856371",
       "doi": "10.64898/2026.07.15.738754",
@@ -3854,7 +3854,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:51.592508+00:00",
+      "checked_at": "2027-01-01T11:33:27.486960+00:00",
       "source_updated_at": "2026-12-24T06:58:32.768515",
       "id": "https://openalex.org/W7167934589",
       "doi": "10.64898/2026.07.09.737558",
@@ -4108,7 +4108,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:51.708083+00:00",
+      "checked_at": "2027-01-01T11:33:27.674202+00:00",
       "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7170598721",
       "doi": "10.3390/plants15152266",
@@ -4493,7 +4493,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:51.835057+00:00",
+      "checked_at": "2027-01-01T11:33:27.850036+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7212121768",
       "doi": "10.1007/s00299-026-03965-9",
@@ -4731,7 +4731,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:51.946309+00:00",
+      "checked_at": "2027-01-01T11:33:28.052055+00:00",
       "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7204174654",
       "doi": "10.1016/j.plaphy.2026.111692",
@@ -4961,7 +4961,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:52.091609+00:00",
+      "checked_at": "2027-01-01T11:33:28.232410+00:00",
       "source_updated_at": "2026-12-12T07:42:16.572039",
       "id": "https://openalex.org/W7203636572",
       "doi": "10.3390/plants15162475",
@@ -5165,7 +5165,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:52.203273+00:00",
+      "checked_at": "2027-01-01T11:33:28.421537+00:00",
       "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7203840859",
       "doi": "10.1111/pce.70807",
@@ -5409,7 +5409,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:52.323308+00:00",
+      "checked_at": "2027-01-01T11:33:28.618904+00:00",
       "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7204155339",
       "doi": "10.3389/fpls.2026.1916999",
@@ -5602,7 +5602,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:52.485496+00:00",
+      "checked_at": "2027-01-01T11:33:29.046001+00:00",
       "source_updated_at": "2026-12-25T07:10:31.123549",
       "id": "https://openalex.org/W7208793033",
       "doi": "10.3390/plants15172715",
@@ -5926,8 +5926,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:52.689236+00:00",
-      "source_updated_at": "2026-12-23T07:11:59.697180",
+      "checked_at": "2027-01-01T11:33:29.228357+00:00",
+      "source_updated_at": "2026-12-27T07:03:48.950111",
       "id": "https://openalex.org/W7204491876",
       "doi": "10.3390/plants15172620",
       "cited_by_count": 1,
@@ -5986,8 +5986,8 @@
         },
         {
           "name": "Francisco de Assis de Oliveira",
-          "url": "https://openalex.org/A5130326811",
-          "orcid": null
+          "url": "https://openalex.org/A5011516030",
+          "orcid": "https://orcid.org/0000-0002-6895-7736"
         },
         {
           "name": "Nildo da Silva Dias",
@@ -6250,8 +6250,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:52.905115+00:00",
-      "source_updated_at": "2026-12-09T08:50:49.936800",
+      "checked_at": "2027-01-01T11:33:29.401989+00:00",
+      "source_updated_at": "2026-12-26T06:59:12.361373",
       "id": "https://openalex.org/W7206191766",
       "doi": "10.1007/s00299-026-03960-0",
       "cited_by_count": 1,
@@ -6457,7 +6457,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:53.024104+00:00",
+      "checked_at": "2027-01-01T11:33:29.603028+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7213498349",
       "doi": "10.64898/2026.09.15.751767",
@@ -6669,7 +6669,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:53.162940+00:00",
+      "checked_at": "2027-01-01T11:33:29.756001+00:00",
       "source_updated_at": "2026-11-30T10:53:49.223530",
       "id": "https://openalex.org/W7214329449",
       "doi": "10.21203/rs.3.rs-10699801/v1",
@@ -6962,7 +6962,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:53.320150+00:00",
+      "checked_at": "2027-01-01T11:33:29.969091+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W7214014298",
       "doi": "10.3390/cimb48090965",
@@ -7304,7 +7304,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:53.465574+00:00",
+      "checked_at": "2027-01-01T11:33:30.154428+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7214210840",
       "doi": "10.1007/s00299-026-03981-9",
@@ -7543,7 +7543,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:53.695749+00:00",
+      "checked_at": "2027-01-01T11:33:30.331696+00:00",
       "source_updated_at": "2026-12-24T06:58:32.768515",
       "id": "https://openalex.org/W7214038376",
       "doi": "10.1007/s00425-026-05169-7",
@@ -7741,7 +7741,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:53.801366+00:00",
+      "checked_at": "2027-01-01T11:33:30.516249+00:00",
       "source_updated_at": "2026-11-29T10:15:13.290424",
       "id": "https://openalex.org/W7167547493",
       "doi": "10.1039/d6np00009f",
@@ -7982,7 +7982,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:53.917042+00:00",
+      "checked_at": "2027-01-01T11:33:30.707571+00:00",
       "source_updated_at": "2026-12-01T09:48:08.866793",
       "id": "https://openalex.org/W7214073317",
       "doi": "10.1093/plcell/koag298",
@@ -8171,7 +8171,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.059771+00:00",
+      "checked_at": "2027-01-01T11:33:30.884084+00:00",
       "source_updated_at": "2026-11-29T10:15:13.290424",
       "id": "https://openalex.org/W7160068250",
       "doi": "10.1093/hr/uhag181",
@@ -8456,8 +8456,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.237147+00:00",
-      "source_updated_at": "2026-12-11T08:11:17.765722",
+      "checked_at": "2027-01-01T11:33:31.074127+00:00",
+      "source_updated_at": "2026-12-26T06:59:12.361373",
       "id": "https://openalex.org/W7213536178",
       "doi": "10.1111/tpj.71129",
       "cited_by_count": 0,
@@ -8681,8 +8681,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.356603+00:00",
-      "source_updated_at": "2026-12-09T08:50:49.936800",
+      "checked_at": "2027-01-01T11:33:31.283008+00:00",
+      "source_updated_at": "2026-12-26T06:59:12.361373",
       "id": "https://openalex.org/W7218709698",
       "doi": "10.1007/s00299-026-04002-5",
       "cited_by_count": 0,
@@ -8903,7 +8903,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.488854+00:00",
+      "checked_at": "2027-01-01T11:33:31.460864+00:00",
       "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7214434271",
       "doi": "10.1016/j.plantsci.2026.113473",
@@ -9146,7 +9146,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.601628+00:00",
+      "checked_at": "2027-01-01T11:33:31.654781+00:00",
       "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7223101067",
       "doi": "10.1111/pce.70978",
@@ -9371,7 +9371,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.740624+00:00",
+      "checked_at": "2027-01-01T11:33:31.830560+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7144122856",
       "doi": "10.1007/s00299-026-04024-z",
@@ -9548,7 +9548,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.850595+00:00",
+      "checked_at": "2027-01-01T11:33:32.036056+00:00",
       "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7221824106",
       "doi": "10.1111/pce.70979",
@@ -9731,7 +9731,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:54.977823+00:00",
+      "checked_at": "2027-01-01T11:33:32.219100+00:00",
       "source_updated_at": "2026-12-08T11:01:30.141942",
       "id": "https://openalex.org/W7221616358",
       "doi": "10.1093/jxb/erag512",
@@ -9998,7 +9998,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:55.094443+00:00",
+      "checked_at": "2027-01-01T11:33:32.343458+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7221028613",
       "doi": "10.1111/pbi.70761",
@@ -10340,7 +10340,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:55.250954+00:00",
+      "checked_at": "2027-01-01T11:33:32.524857+00:00",
       "source_updated_at": "2026-12-09T08:50:49.936800",
       "id": "https://openalex.org/W7223372600",
       "doi": "10.1007/s00122-026-05413-4",
@@ -10550,7 +10550,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:55.360417+00:00",
+      "checked_at": "2027-01-01T11:33:32.702242+00:00",
       "source_updated_at": "2026-12-18T07:30:05.520858",
       "id": "https://openalex.org/W7223443370",
       "doi": "10.1016/j.plantsci.2026.113544",
@@ -10766,7 +10766,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:55.467027+00:00",
+      "checked_at": "2027-01-01T11:33:32.935950+00:00",
       "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7224251713",
       "doi": "10.1111/nph.71672",
@@ -11161,7 +11161,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:55.670540+00:00",
+      "checked_at": "2027-01-01T11:33:33.140861+00:00",
       "source_updated_at": "2026-11-20T13:11:24.684918",
       "id": "https://openalex.org/W7225040716",
       "doi": "10.1002/advs.78518",
@@ -11445,7 +11445,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:55.823293+00:00",
+      "checked_at": "2027-01-01T11:33:33.319988+00:00",
       "source_updated_at": "2026-12-24T06:58:32.768515",
       "id": "https://openalex.org/W7224134878",
       "doi": "10.1111/pbi.70782",
@@ -11670,7 +11670,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:55.946103+00:00",
+      "checked_at": "2027-01-01T11:33:33.461601+00:00",
       "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7224757714",
       "doi": "10.1016/j.xplc.2026.102165",
@@ -12040,8 +12040,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:56.068467+00:00",
-      "source_updated_at": "2026-12-21T08:40:32.006807",
+      "checked_at": "2027-01-01T11:33:33.644950+00:00",
+      "source_updated_at": "2026-12-28T06:48:21.621702",
       "id": "https://openalex.org/W7225702329",
       "doi": "10.1111/pce.71044",
       "cited_by_count": 0,
@@ -12436,13 +12436,18 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:56.183699+00:00",
-      "source_updated_at": "2026-12-12T07:42:16.572039",
+      "checked_at": "2027-01-01T11:33:33.819951+00:00",
+      "source_updated_at": "2026-12-28T06:48:21.621702",
       "id": "https://openalex.org/W7223180826",
       "doi": "10.3389/fpls.2026.1926954",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 30,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
           "name": "Xiaocui Chen",
@@ -12750,7 +12755,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:56.293463+00:00",
+      "checked_at": "2027-01-01T11:33:33.997710+00:00",
       "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7222933457",
       "doi": "10.1016/j.plaphy.2026.111851",
@@ -13016,7 +13021,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:56.465116+00:00",
+      "checked_at": "2027-01-01T11:33:34.192911+00:00",
       "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7223153727",
       "doi": "10.3389/fgeed.2026.1927877",
@@ -13167,7 +13172,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:56.576395+00:00",
+      "checked_at": "2027-01-01T11:33:34.381649+00:00",
       "source_updated_at": "2026-12-13T07:27:06.082647",
       "id": "https://openalex.org/W7223016123",
       "doi": "10.3389/fpls.2026.1945830",
@@ -13374,7 +13379,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:56.794459+00:00",
+      "checked_at": "2027-01-01T11:33:34.502022+00:00",
       "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7234570746",
       "doi": "10.1016/j.plaphy.2026.111974",
@@ -13827,7 +13832,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:56.929072+00:00",
+      "checked_at": "2027-01-01T11:33:34.748288+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W4416589464",
       "doi": "10.1038/s42003-026-11289-3",
@@ -14150,7 +14155,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:57.056685+00:00",
+      "checked_at": "2027-01-01T11:33:34.922458+00:00",
       "source_updated_at": "2026-12-25T07:10:31.123549",
       "id": "https://openalex.org/W7225328522",
       "doi": "10.1093/plphys/kiag823",
@@ -14435,7 +14440,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:57.216588+00:00",
+      "checked_at": "2027-01-01T11:33:35.055175+00:00",
       "source_updated_at": "2026-11-24T14:10:38.155754",
       "id": "https://openalex.org/W7237365182",
       "doi": "10.1093/plcell/koag364",
@@ -14739,7 +14744,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:57.333339+00:00",
+      "checked_at": "2027-01-01T11:33:35.233400+00:00",
       "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7238797936",
       "doi": "10.21203/rs.3.rs-11317447/v1",
@@ -14956,7 +14961,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:57.467649+00:00",
+      "checked_at": "2027-01-01T11:33:35.484625+00:00",
       "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7171790036",
       "doi": "10.1093/jxb/erag385",
@@ -15251,7 +15256,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:57.597187+00:00",
+      "checked_at": "2027-01-01T11:33:36.002354+00:00",
       "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7225186094",
       "doi": "10.3389/fpls.2026.2003849",
@@ -15455,7 +15460,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:57.754346+00:00",
+      "checked_at": "2027-01-01T11:33:36.199101+00:00",
       "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7237343630",
       "doi": "10.1093/plcell/koag367",
@@ -15763,7 +15768,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:57.921257+00:00",
+      "checked_at": "2027-01-01T11:33:36.400506+00:00",
       "source_updated_at": "2026-12-16T07:09:27.436939",
       "id": "https://openalex.org/W7235547879",
       "doi": "10.3389/fmicb.2026.1956208",
@@ -16016,7 +16021,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.048167+00:00",
+      "checked_at": "2027-01-01T11:33:36.518439+00:00",
       "source_updated_at": "2026-12-19T07:32:56.254426",
       "id": "https://openalex.org/W7165899379",
       "doi": "10.3390/plants15223632",
@@ -16407,7 +16412,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.198237+00:00",
+      "checked_at": "2027-01-01T11:33:36.694053+00:00",
       "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7080229062",
       "doi": "10.1111/pce.71094",
@@ -16749,7 +16754,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.317737+00:00",
+      "checked_at": "2027-01-01T11:33:36.893704+00:00",
       "source_updated_at": "2026-12-11T08:11:17.765722",
       "id": "https://openalex.org/W7201984573",
       "doi": "10.1093/pcp/pcag117",
@@ -16962,7 +16967,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.430699+00:00",
+      "checked_at": "2027-01-01T11:33:37.079055+00:00",
       "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7233620268",
       "doi": "10.1016/j.foodres.2026.121198",
@@ -17216,7 +17221,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.551091+00:00",
+      "checked_at": "2027-01-01T11:33:37.257454+00:00",
       "source_updated_at": "2026-12-22T07:20:16.147310",
       "id": "https://openalex.org/W7233579698",
       "doi": "10.1016/j.foodres.2026.121211",
@@ -17469,7 +17474,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.696264+00:00",
+      "checked_at": "2027-01-01T11:33:37.430634+00:00",
       "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7233545627",
       "doi": "10.1016/j.foodres.2026.121239",
@@ -17694,7 +17699,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.809095+00:00",
+      "checked_at": "2027-01-01T11:33:37.553766+00:00",
       "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W4408426124",
       "doi": "10.1093/gpbjnl/qzag113",
@@ -18000,13 +18005,18 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:58.951306+00:00",
-      "source_updated_at": "2026-12-18T07:30:05.520858",
+      "checked_at": "2027-01-01T11:33:37.731820+00:00",
+      "source_updated_at": "2026-12-26T06:59:12.361373",
       "id": "https://openalex.org/W7233542088",
       "doi": "10.1016/j.plantsci.2026.113596",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 179,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
           "name": "Jyoti Bala Chauhan",
@@ -18336,7 +18346,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:59.124168+00:00",
+      "checked_at": "2027-01-01T11:33:37.917250+00:00",
       "source_updated_at": "2026-12-23T07:11:59.697180",
       "id": "https://openalex.org/W7251794118",
       "doi": "10.1093/hr/uhag531",
@@ -18656,7 +18666,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:59.244716+00:00",
+      "checked_at": "2027-01-01T11:33:38.031617+00:00",
       "source_updated_at": "2026-12-21T08:40:32.006807",
       "id": "https://openalex.org/W7240101833",
       "doi": "10.1093/plphys/kiag884",
@@ -18906,7 +18916,7 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:59.373306+00:00",
+      "checked_at": "2027-01-01T11:33:38.217906+00:00",
       "source_updated_at": "2026-12-15T07:48:57.085620",
       "id": "https://openalex.org/W7242290302",
       "doi": "10.3390/plants15233802",
@@ -19210,8 +19220,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:59.511948+00:00",
-      "source_updated_at": "2026-12-25T07:10:31.123549",
+      "checked_at": "2027-01-01T11:33:38.334910+00:00",
+      "source_updated_at": "2027-01-01T07:08:09.838822",
       "id": "https://openalex.org/W7254188335",
       "doi": "10.1073/pnas.2617280123",
       "cited_by_count": 0,
@@ -19557,13 +19567,18 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:59.710470+00:00",
-      "source_updated_at": "2026-12-25T07:10:31.123549",
+      "checked_at": "2027-01-01T11:33:38.451486+00:00",
+      "source_updated_at": "2026-12-30T07:25:40.243907",
       "id": "https://openalex.org/W7254184069",
       "doi": "10.21203/rs.3.rs-12212612/v1",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 23,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
           "name": "Hyeon Ho Choi",
@@ -19801,13 +19816,18 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:59.843517+00:00",
-      "source_updated_at": "2026-12-23T07:11:59.697180",
+      "checked_at": "2027-01-01T11:33:38.685676+00:00",
+      "source_updated_at": "2026-12-30T07:25:40.243907",
       "id": "https://openalex.org/W7253761482",
       "doi": "10.21203/rs.3.rs-12112418/v1",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "referenced_works_count": 90,
-      "counts_by_year": [],
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
       "authors": [
         {
           "name": "Hyeon Ho Choi",
@@ -20374,8 +20394,8 @@
     "openalex": {
       "status": "matched",
       "match_method": "doi_title",
-      "checked_at": "2026-12-25T11:09:59.967237+00:00",
-      "source_updated_at": "2026-12-25T07:10:31.123549",
+      "checked_at": "2027-01-01T11:33:38.862693+00:00",
+      "source_updated_at": "2026-12-26T06:59:12.361373",
       "id": "https://openalex.org/W7254143082",
       "doi": "10.1093/plcell/koag376",
       "cited_by_count": 0,
@@ -20646,8 +20666,34 @@
     "entry_type": "weekly",
     "revision": 1,
     "openalex": {
-      "status": "not_found",
-      "last_attempt_at": "2026-12-25T11:10:00.372372+00:00"
+      "status": "matched",
+      "match_method": "doi_title",
+      "checked_at": "2027-01-01T11:33:39.036661+00:00",
+      "source_updated_at": "2026-12-27T07:03:48.950111",
+      "id": "https://openalex.org/W7254390470",
+      "doi": "10.32717/0131-0062-2026-80-83-94",
+      "cited_by_count": 0,
+      "referenced_works_count": 17,
+      "counts_by_year": [],
+      "authors": [
+        {
+          "name": "M.М. Kovalov",
+          "url": "https://openalex.org/A5170763985",
+          "orcid": "https://orcid.org/0000-0003-4421-8960"
+        }
+      ],
+      "institutions": [
+        {
+          "name": "Central Ukrainian National Technical University",
+          "url": "https://openalex.org/I4210119344",
+          "country": "UA"
+        }
+      ],
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.32717/0131-0062-2026-80-83-94",
+      "pdf_url": null,
+      "is_retracted": false
     },
     "metadata": {
       "status": "matched",
