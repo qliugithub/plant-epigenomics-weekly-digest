@@ -6841,6 +6841,282 @@
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
         }
       }
+    },
+    {
+      "version": 2,
+      "at": "2027-01-02T08:58:32.525+00:00",
+      "reason": "Source-verified full-text gene evidence",
+      "hash": "2b50d1208f8b887e8ea8c2a98ca95e319cd6dc9090359f837b09c3803d453296",
+      "content": {
+        "title": "The novel function of the bZIP transcription factor VSF-1 in mediating fruit firmness in tomato.",
+        "heading": "补录｜番茄VSF-1通过调控细胞壁相关网络正向影响果实硬度",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "补录：记录所列日期为2026-04-30，早于本期时间窗；该记录近期收录。番茄中敲除VSF-1降低果实硬度、过表达提高硬度，支持其作为硬度正调控因子的结论；研究还将TBG6鉴定为VSF-1直接靶基因，并关联到细胞壁重塑网络。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "研究结合转录组和DNA亲和纯化测序（DAP-seq）描绘VSF-1相关调控网络，并以敲除和过表达材料进行功能分析。摘要称LOB1曾在体外被证明可激活VSF-1，但没有在此处给出LOB1对果实硬度通路的完整因果验证。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "番茄与辣椒同属茄科，果实硬度和细胞壁重塑可作为辣椒果实品质与采后性状的候选研究方向。VSF-1在辣椒中的同源关系、旁系同源基因分工及功能均未由摘要证明，不能直接推定同向效应。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：可在辣椒果实发育与成熟相关组织中，对照RNA-seq表达、ATAC-seq可及性及CUT&Tag的H3K4me1、H3K4me3、H3K27ac和H3K27me3信号，筛选与细胞壁基因表达共变的候选调控区域，并用WGBS比较其甲基化状态。再将TF网络与硬度表型和成熟阶段相联；这些分析并未由本研究在辣椒中完成，需验证。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "摘要没有报告辣椒材料、DNA甲基化或组蛋白修饰测定，也没有提供硬度效应的具体数值。DAP-seq支持靶标结合证据，但不能单独说明该结合在所有果实组织和发育阶段均发生。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先检查VSF-1敲除与过表达的硬度表型、DAP-seq靶标鉴定及TBG6验证的实验逻辑，再看其细胞壁重塑相关转录网络如何与果实发育阶段对应。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "Backfill | Tomato VSF-1 positively affects fruit firmness through a cell-wall-associated network",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Backfill: the date listed in the record is 2026-04-30, before the current time window; the record was indexed recently. In tomato, VSF-1 knockout reduced fruit firmness, whereas overexpression increased it, supporting its role as a positive regulator of firmness. The study also identified TBG6 as a direct VSF-1 target and linked it to a cell-wall-remodeling network."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The study combined transcriptomics and DNA affinity purification sequencing (DAP-seq) to outline the VSF-1-associated regulatory network and analyzed knockout and overexpression lines for function. The abstract notes that LOB1 had previously been shown in vitro to activate VSF-1, but does not provide a complete causal validation here of LOB1 in the fruit-firmness pathway."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "Tomato and pepper are both in the Solanaceae, and fruit firmness and cell-wall remodeling offer candidate directions for pepper fruit quality and postharvest traits. The abstract does not establish the orthology, paralog specialization, or function of VSF-1 in pepper, so the same effect cannot be assumed."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: in pepper tissues relevant to fruit development and ripening, RNA-seq expression, ATAC-seq accessibility, and CUT&Tag signals for H3K4me1, H3K4me3, H3K27ac, and H3K27me3 could be compared to identify candidate regulatory regions that covary with cell-wall gene expression, alongside WGBS methylation patterns. TF networks could then be related to firmness phenotypes and ripening stages; this study did not perform these analyses in pepper, and they require validation."
+              },
+              {
+                "label": "Limitations",
+                "text": "The abstract reports no pepper material, DNA methylation profiling, or histone-mark measurements, and gives no numerical firmness effect sizes. DAP-seq supports evidence of target binding, but alone does not show that binding occurs in every fruit tissue and developmental stage."
+              },
+              {
+                "label": "What to read first",
+                "text": "First inspect the experimental logic for firmness phenotypes in VSF-1 knockout and overexpression lines, DAP-seq target identification, and TBG6 validation; then examine how the cell-wall-remodeling transcriptional network relates to fruit developmental stages."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-04-30",
+        "journal": "Horticulture research",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1093/hr/uhag181",
+        "doi": "10.1093/hr/uhag181",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "补录",
+          "番茄",
+          "果实发育",
+          "果实硬度",
+          "转录调控"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1093/hr/uhag181",
+          "retrieved_at": "2026-10-16T05:55:51.292294+00:00",
+          "abstract": "Fruit firmness is a critical quality trait primarily governed by the structure and composition of the cell wall. While extensive research has focused on firmness dynamics during fruit ripening, the regulatory mechanisms governing its establishment during early fruit development remain poorly understood. Previous studies have demonstrated that VASCULAR SPECIFICITY FACTOR 1 (VSF-1), a member of the bZIP family, is activated in vitro by the key fruit softening regulator LOB1, suggesting its potential role in the regulation of fruit firmness. In this study, we generated both CRISPR-Cas9-mediated knockout and overexpression lines in tomato; functional analysis revealed that the loss of VSF-1 function reduced fruit firmness, whereas its overexpression enhanced it, thereby establishing VSF-1 as a positive regulator of firmness. By integrating transcriptomic and DNA affinity purification sequencing profiling, we delineated the VSF-1-controlled gene regulatory network associated with cell wall remodeling and identified the β-galactosidase gene, TBG6, as a direct target. Our findings uncover a novel role for VSF-1 in the transcriptional regulation of tomato fruit texture, underscore the functional diversification within the Solanaceae bZIP subfamily I, and provide new insights into the genetic improvement of fruit quality.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "open_text",
+          "rows": [
+            {
+              "gene": "VSF-1",
+              "gene_id": "Solyc04g081190",
+              "species": "Solanum lycopersicum",
+              "allele": "Ailsa Craig; vsf-1 #1/#2",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": {
+                "zh": "MG期整果压缩硬度下降17–23%，果皮穿刺硬度下降13–35%；亚表皮细胞壁变薄。转色时间、乙烯、可溶性固形物及采后失水未见显著变化。",
+                "en": "At MG, whole-fruit compression firmness fell 17–23%, penetration firmness fell 13–35%, and subepidermal walls were thinner. Ripening timing, ethylene, soluble solids and postharvest water loss were not significantly altered."
+              },
+              "function": {
+                "zh": "发育期果实硬度正调控因子。",
+                "en": "Promotes firmness during fruit development."
+              },
+              "source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Results, Figures 1–2",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://planttfdb.gao-lab.org/tf.php?did=Solyc04g081190.2.1&sp=Sly",
+                "label": "PlantTFDB, VSF-1 (ITAG locus)"
+              }
+            },
+            {
+              "gene": "VSF-1",
+              "gene_id": "Solyc04g081190",
+              "species": "Solanum lycopersicum",
+              "allele": "Ailsa Craig; VSF-1-OE3/OE17",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": {
+                "zh": "整果压缩硬度增加，但植株矮化，采后失水加快，果实大小和重量无显著变化。",
+                "en": "Increased compression firmness, reduced plant height and greater postharvest water loss; fruit size and weight were unchanged."
+              },
+              "function": null,
+              "source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Results, Figure 3 and Supplementary Figure S2",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://planttfdb.gao-lab.org/tf.php?did=Solyc04g081190.2.1&sp=Sly",
+                "label": "PlantTFDB, VSF-1 (ITAG locus)"
+              }
+            },
+            {
+              "gene": "VSF-1",
+              "gene_id": "Solyc04g081190",
+              "species": "Solanum lycopersicum",
+              "allele": "M82 TEA; Ailsa Craig qRT-PCR",
+              "type": "expression",
+              "expression": {
+                "zh": "果皮与胶质组织发育及成熟期均表达，MG胶质组织转录水平较高；AC材料qRT-PCR支持这一模式。",
+                "en": "Expressed in pericarp and locular gel across development and ripening; relatively high in MG locular gel, supported by AC qRT-PCR."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Results, Figure 1A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://planttfdb.gao-lab.org/tf.php?did=Solyc04g081190.2.1&sp=Sly",
+                "label": "PlantTFDB, VSF-1 (ITAG locus)"
+              }
+            },
+            {
+              "gene": "TBG6",
+              "gene_id": "Solyc02g084720",
+              "species": "Solanum lycopersicum",
+              "allele": "Ailsa Craig; tbg6 #1/#2",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": {
+                "zh": "IMG、MG及BR期整果压缩硬度适度下降；果皮穿刺硬度无变化。",
+                "en": "Moderately reduced whole-fruit compression firmness at IMG, MG and BR; no change in pericarp penetration firmness."
+              },
+              "function": {
+                "zh": "β-半乳糖苷酶，VSF-1直接调控的下游基因。",
+                "en": "β-galactosidase and experimentally supported downstream target of VSF-1."
+              },
+              "source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Results, Figure 6G–J; Table 2",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Table 2, Solyc02g084720.3"
+              }
+            },
+            {
+              "gene": "TBG6",
+              "gene_id": "Solyc02g084720",
+              "species": "Solanum lycopersicum",
+              "allele": "vsf-1 mutant / VSF-1-OE",
+              "type": "expression",
+              "expression": {
+                "zh": "果皮qRT-PCR显示vsf-1中下降、过表达中上升。",
+                "en": "Pericarp qRT-PCR showed lower TBG6 transcripts in vsf-1 and higher transcripts in VSF-1-OE."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "结合与烟草叶报告实验支持VSF-1激活其启动子。",
+                "en": "Binding and a tobacco leaf reporter assay support promoter activation by VSF-1."
+              },
+              "source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Results, Figure 6C–F",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Table 2, Solyc02g084720.3"
+              }
+            },
+            {
+              "gene": "PMEU1",
+              "gene_id": "Solyc03g123630",
+              "species": "Solanum lycopersicum",
+              "allele": "vsf-1 mutant / VSF-1-OE",
+              "type": "expression",
+              "expression": {
+                "zh": "果实发育期较高、成熟期降低；vsf-1中降低而过表达中升高。",
+                "en": "Higher in developing fruit and lower during ripening; reduced in vsf-1 and elevated in VSF-1-OE."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "VSF-1体外结合启动子，但瞬时报告实验未显著激活，直接转录激活尚未证实。",
+                "en": "VSF-1 binds the promoter in vitro, but reporter activation was not significant; direct transcriptional activation remains unproven."
+              },
+              "source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Results, Supplementary Figure S6; Table 1",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Table 1, Solyc03g123630.4"
+              }
+            },
+            {
+              "gene": "LOB1",
+              "gene_id": "",
+              "species": "Solanum lycopersicum",
+              "allele": "VSF-1-OE",
+              "type": "expression",
+              "expression": {
+                "zh": "VSF-1过表达中LOB1转录水平降低；未检出VSF-1启动子结合富集。",
+                "en": "LOB1 transcript abundance fell in VSF-1-OE; DAP-seq did not detect VSF-1 enrichment at the LOB1 promoter."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "提出间接负反馈模型，未证明直接抑制。",
+                "en": "An indirect feedback model is proposed, rather than demonstrated direct repression."
+              },
+              "source": {
+                "url": "https://oup.silverchair-cdn.com/article-minimal/8665568",
+                "label": "Discussion, negative feedback between LOB1 and VSF-1",
+                "kind": "open_text"
+              }
+            }
+          ],
+          "checked_on": "2027-01-02"
+        }
+      }
     }
   ],
   "paper-853292e974e05331": [
@@ -7369,6 +7645,361 @@
           "retrieved_at": "2026-10-23T06:08:42.415368+00:00",
           "abstract": "Key messageRestoration of the crop improvement-related loss-of-function gene, Solanum lycopersicum GOLDEN2-LIKE, through an additional mutation by a conventional genome editing technique. Plant domestication and crop improvement processes have inadvertently led to the loss of gene functions that contribute to crop quality. In widely cultivated tomato (Solanum lycopersicum) varieties, the uniform ripening (u) mutation, a loss-of-function allele of the Solanum lycopersicum Golden2-like 2 (SlGLK2), has been selected to improve fruit appearance. However, this selection is associated with reduced fruit nutritional quality, lowering the levels of sugars and tocopherols due to impaired plastid development. In this study, the function of SlGLK2 was restored by introducing an additional mutation using the temperature-tolerant Lachnospiraceae bacterium ND 2006 Cas12a (LbCas12a) genome editing system. A 13-bp deletion in the linker region of SlGLK2 protein in the CR-Slglk2-4 line restored the reading frame and led to enhanced chlorophyll accumulation and plastid development, particularly in the stem end region of the fruit. The edited line also showed increased total soluble solids and tocopherol content in ripe fruit. Biochemical, transcriptomic, and transcriptional activity analyses confirmed the functional restoration of SlGLK2 in the CR-Slglk2-4 line. This study not only provides a useful Micro-Tom line for investigating plastid biogenesis in tomato fruit but also demonstrates the potential of genome editing to restore the latent functions of pseudogenized genes in modern crops, offering a new approach for recovering traits lost during plant domestication or crop improvement.",
           "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "at": "2027-01-02T08:58:32.541+00:00",
+      "reason": "Source-verified full-text gene evidence",
+      "hash": "318f0216dd7075806bd7e51cb83835614b7a6c51abd894e36cff7a146c742b45",
+      "content": {
+        "title": "Reactivation of a loss-of-function SlGLK2 allele by frame-restoring genome editing in tomato.",
+        "heading": "[补录]番茄SlGLK2移码修复恢复果实质体发育并提高可溶性固形物与生育酚",
+        "sections": [
+          {
+            "label": "真正的新发现",
+            "text": "补录：研究在番茄SlGLK2失功能背景中利用LbCas12a引入额外突变，以13 bp缺失恢复阅读框；编辑株系果实叶绿素积累和质体发育增强，成熟果实总可溶性固形物与生育酚含量上升。结果展示了修复驯化过程中丢失基因功能的编辑策略，而非单纯敲除基因。",
+            "kind": "reported"
+          },
+          {
+            "label": "机制或方法上的关键点",
+            "text": "作者结合生化、转录组和转录活性分析支持SlGLK2功能恢复，并报告果实特别是果实茎端的叶绿素及质体发育变化。摘要未提供编辑效率、不同遗传背景的比较或多季环境稳定性信息。",
+            "kind": "reported"
+          },
+          {
+            "label": "与你的辣椒研究关系",
+            "text": "这项番茄研究与辣椒果实营养品质和果实发育直接相关，且其编辑逻辑是恢复已受损的等位基因功能。辣椒是否存在相同或功能对应的GLK失功能变异、其对营养品质的作用及是否存在旁系同源基因补偿，摘要均未说明。",
+            "kind": "application"
+          },
+          {
+            "label": "对22组织图谱的具体启示",
+            "text": "研究启示：在辣椒22组织RNA-seq中追踪GLK类候选基因在果实发育阶段及果实不同区域的表达，再结合ATAC-seq、四种CUT&Tag标记和WGBS寻找与表达相关的顺式调控状态。果实成熟TF网络可检验候选GLK与质体、色素及营养代谢基因是否共表达，但原研究未提供辣椒图谱或这些表观组数据。",
+            "kind": "application"
+          },
+          {
+            "label": "需要注意",
+            "text": "番茄编辑结果不能直接视为辣椒中可复现的效果；摘要也没有证明可溶性固形物和生育酚增加在不同栽培背景中均稳定，或报告完整产量与风味权衡。分类中的位点编辑指研究实际编辑SlGLK2，不代表进行了表观基因组编辑。",
+            "kind": "limitation"
+          },
+          {
+            "label": "建议优先看",
+            "text": "优先检查13 bp缺失如何恢复阅读框、果实茎端与其他部位的表型差异，以及生化、转录组和转录活性证据是否相互支持。再关注摘要未详述的编辑株系背景与品质评价条件。",
+            "kind": "reading"
+          }
+        ],
+        "translations": {
+          "en": {
+            "heading": "[Backfill] Frame restoration of tomato SlGLK2 restores fruit plastid development and increases soluble solids and tocopherol",
+            "sections": [
+              {
+                "label": "What is new",
+                "text": "Backfill: In a tomato SlGLK2 loss-of-function background, the study used LbCas12a to introduce an additional mutation that restored the reading frame through a 13-bp deletion; the edited line showed increased fruit chlorophyll accumulation and plastid development, as well as higher total soluble solids and tocopherol in ripe fruit. The results demonstrate an editing strategy to restore gene function lost during domestication, rather than simply knocking out a gene."
+              },
+              {
+                "label": "Mechanistic or methodological key point",
+                "text": "The authors use biochemical, transcriptomic, and transcriptional-activity analyses to support restoration of SlGLK2 function, and report changes in fruit chlorophyll and plastid development, particularly at the stem end of the fruit. The abstract does not provide editing efficiency, comparisons across genetic backgrounds, or information on stability across seasons and environments."
+              },
+              {
+                "label": "Relevance to pepper research",
+                "text": "This tomato study is directly relevant to pepper fruit nutritional quality and development, and its editing logic is to restore a damaged allele's function. The abstract does not establish whether pepper has the same or a functionally corresponding GLK loss-of-function variant, what its effect on nutritional quality would be, or whether paralogous genes might compensate."
+              },
+              {
+                "label": "Implications for the 22-tissue atlas",
+                "text": "Research implication: track candidate GLK-family expression across fruit developmental stages and fruit regions in the 22-tissue pepper RNA-seq atlas, then use ATAC-seq, the four CUT&Tag marks, and WGBS to identify cis-regulatory states associated with expression. The fruit-ripening TF network could test whether candidate GLKs are co-expressed with plastid, pigment, and nutritional-metabolism genes, but the original study did not provide a pepper atlas or these epigenomic data."
+              },
+              {
+                "label": "Limitations",
+                "text": "The tomato editing result cannot be assumed to reproduce directly in pepper; the abstract also does not establish that increases in soluble solids and tocopherol are stable across cultivation backgrounds, or report full yield and flavor tradeoffs. The classification's “locus editing” refers to the actual editing of SlGLK2, not epigenome editing."
+              },
+              {
+                "label": "What to read first",
+                "text": "First inspect how the 13-bp deletion restores the reading frame, phenotype differences between the fruit stem end and other regions, and whether the biochemical, transcriptomic, and transcriptional-activity evidence supports the same conclusion. Then check the editing-line background and quality-assessment conditions, which are not detailed in the abstract."
+              }
+            ]
+          }
+        },
+        "priority": "全文精读",
+        "date": "2026-10-15",
+        "journal": "Plant cell reports",
+        "kind": "期刊记录（审稿状态请核对原文）",
+        "url": "https://doi.org/10.1007/s00299-026-04024-z",
+        "doi": "10.1007/s00299-026-04024-z",
+        "classification": {
+          "species": [],
+          "process": [],
+          "regulation": [],
+          "methods": [],
+          "evidence_type": [],
+          "article_type": []
+        },
+        "tags": [
+          "番茄",
+          "基因编辑",
+          "果实品质",
+          "营养",
+          "质体发育"
+        ],
+        "evidence": {
+          "source_type": "abstract",
+          "reading_depth": "仅摘要",
+          "verification": "待核验",
+          "classification_status": "由摘要自动归类，待核验",
+          "source_url": "https://doi.org/10.1007/s00299-026-04024-z",
+          "retrieved_at": "2026-10-23T06:08:42.415368+00:00",
+          "abstract": "Key messageRestoration of the crop improvement-related loss-of-function gene, Solanum lycopersicum GOLDEN2-LIKE, through an additional mutation by a conventional genome editing technique. Plant domestication and crop improvement processes have inadvertently led to the loss of gene functions that contribute to crop quality. In widely cultivated tomato (Solanum lycopersicum) varieties, the uniform ripening (u) mutation, a loss-of-function allele of the Solanum lycopersicum Golden2-like 2 (SlGLK2), has been selected to improve fruit appearance. However, this selection is associated with reduced fruit nutritional quality, lowering the levels of sugars and tocopherols due to impaired plastid development. In this study, the function of SlGLK2 was restored by introducing an additional mutation using the temperature-tolerant Lachnospiraceae bacterium ND 2006 Cas12a (LbCas12a) genome editing system. A 13-bp deletion in the linker region of SlGLK2 protein in the CR-Slglk2-4 line restored the reading frame and led to enhanced chlorophyll accumulation and plastid development, particularly in the stem end region of the fruit. The edited line also showed increased total soluble solids and tocopherol content in ripe fruit. Biochemical, transcriptomic, and transcriptional activity analyses confirmed the functional restoration of SlGLK2 in the CR-Slglk2-4 line. This study not only provides a useful Micro-Tom line for investigating plastid biogenesis in tomato fruit but also demonstrates the potential of genome editing to restore the latent functions of pseudogenized genes in modern crops, offering a new approach for recovering traits lost during plant domestication or crop improvement.",
+          "note": "AI 解读仅依据检索摘要，未核对全文、图表或补充材料。研究关系与图谱启示是待验证的应用建议。"
+        },
+        "gene_evidence": {
+          "status": "found",
+          "scope": "open_text",
+          "rows": [
+            {
+              "gene": "SlGLK2",
+              "gene_id": "Solyc10g008160",
+              "species": "Solanum lycopersicum",
+              "allele": "Micro-Tom; CR-Slglk2-4 vs u and CR-Slglk2-3",
+              "type": "direct_genetics",
+              "expression": null,
+              "phenotype": {
+                "zh": "恢复绿肩和幼果叶绿素积累；成熟果实TSS由6.3升至7.4 °Brix，总生育酚由37.25升至62.05 μg/g鲜重；番茄红素、β-胡萝卜素及果实尺寸重量无显著变化。",
+                "en": "Green shoulders and chlorophyll recovered; ripe-fruit soluble solids rose from 6.3 to 7.4 °Brix and tocopherols from 37.25 to 62.05 μg/g fresh weight. Lycopene, β-carotene, weight and dimensions did not change significantly."
+              },
+              "function": {
+                "zh": "支持SlGLK2恢复功能后促进果实质体发育。",
+                "en": "Functional restoration supports a role in fruit plastid development."
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 2; Discussion",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlGLK2",
+              "gene_id": "Solyc10g008160",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "15天幼果各区域转录更高，且保持茎端高于柱头端的梯度。",
+                "en": "At 15 days in immature green fruit, transcripts were higher in CR4 throughout the fruit and retained the stem-to-tip gradient."
+              },
+              "phenotype": null,
+              "function": null,
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 3A",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlPORB",
+              "gene_id": "Solyc10g006900",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "幼果qRT-PCR证实CR4中转录量升高。",
+                "en": "qRT-PCR confirmed increased transcript abundance in CR4 immature fruit."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "原叶绿素酸酯还原酶B",
+                "en": "Protochlorophyllide reductase B"
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlMPEC",
+              "gene_id": "Solyc10g077040",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "幼果qRT-PCR证实CR4中转录量升高。",
+                "en": "qRT-PCR confirmed increased transcript abundance in CR4 immature fruit."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "镁原卟啉IX单甲酯环化酶",
+                "en": "Mg-protoporphyrin IX monomethyl ester cyclase"
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlGGDR",
+              "gene_id": "Solyc03g115980",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "幼果qRT-PCR证实CR4中转录量升高。",
+                "en": "qRT-PCR confirmed increased transcript abundance in CR4 immature fruit."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "香叶基香叶基二磷酸还原酶",
+                "en": "Geranylgeranyl diphosphate reductase"
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlCAB1C",
+              "gene_id": "Solyc02g071010",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "幼果qRT-PCR证实CR4中转录量升高。",
+                "en": "qRT-PCR confirmed increased transcript abundance in CR4 immature fruit."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "叶绿素a/b结合蛋白1C",
+                "en": "Chlorophyll a/b-binding protein 1C"
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlLHCB2",
+              "gene_id": "Solyc07g047850",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "幼果qRT-PCR证实CR4中转录量升高。",
+                "en": "qRT-PCR confirmed increased transcript abundance in CR4 immature fruit."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "捕光复合体B2",
+                "en": "Light-harvesting complex B2"
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlLCYE",
+              "gene_id": "Solyc12g008980",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "幼果qRT-PCR证实CR4中转录量升高。",
+                "en": "qRT-PCR confirmed increased transcript abundance in CR4 immature fruit."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "番茄红素ε-环化酶",
+                "en": "Lycopene epsilon-cyclase"
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlCO-like",
+              "gene_id": "Solyc05g009310",
+              "species": "Solanum lycopersicum",
+              "allele": "CR-Slglk2-4 vs unedited Micro-Tom (u)",
+              "type": "expression",
+              "expression": {
+                "zh": "幼果qRT-PCR证实CR4中转录量升高。",
+                "en": "qRT-PCR confirmed increased transcript abundance in CR4 immature fruit."
+              },
+              "phenotype": null,
+              "function": {
+                "zh": "CONSTANS样转录因子，质体发育功能未验证。",
+                "en": "CONSTANS-like transcription factor; a role in plastid development has not been validated."
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4A–B",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            },
+            {
+              "gene": "SlLHCB2",
+              "gene_id": "Solyc07g047850",
+              "species": "Solanum lycopersicum",
+              "allele": "SlGLK2-CR4 reporter assay in Nicotiana benthamiana",
+              "type": "candidate_association",
+              "expression": null,
+              "phenotype": null,
+              "function": {
+                "zh": "报告实验支持恢复功能的SlGLK2蛋白可激活SlLHCB2启动子；未与功能正常U等位蛋白直接比较。",
+                "en": "A reporter assay supports promoter activation by restored SlGLK2; the protein was not directly compared with the functional U allele."
+              },
+              "source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Results, Figure 4C–D",
+                "kind": "open_text"
+              },
+              "id_source": {
+                "url": "https://link.springer.com/article/10.1007/s00299-026-04024-z",
+                "label": "Gene accession numbers (ITAG4.0 analyses)"
+              }
+            }
+          ],
+          "checked_on": "2027-01-02"
         }
       }
     }
